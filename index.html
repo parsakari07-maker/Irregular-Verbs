@@ -227,6 +227,51 @@ nav{isolation:isolate}nav button{flex:1;transition:background .3s,color .3s,tran
 .mdn{font-size:14px;margin:-4px 0 10px;padding:8px 12px;border-radius:12px;background:var(--acs)}
 .mean{font-size:28px;font-weight:800}.bad{color:var(--bad);font-weight:600}.lk{border:0;background:none;padding:0;font-weight:800;text-decoration:underline;text-underline-offset:4px}.wr{padding:10px 0}
 
+.ex{margin:10px 0 0;padding:10px 12px;border-radius:14px;background:rgba(127,140,200,.12);border-inline-start:3px solid var(--p,#7c6cf0);text-align:start}
+.ex span{display:block;font-weight:600;line-height:1.5;text-align:left;font-size:.98em}
+.ex b{color:var(--p,#7c6cf0)}
+.ex small{display:block;margin-top:3px;opacity:.75;font-size:.84em}
+.lr .ex{margin-top:6px;padding:6px 10px;font-size:.92em}
+.vd .ex{margin:8px 0 0}
+.gt button{flex:1 1 0;padding:8px 4px;min-width:0}
+
+.chain>*{min-width:0}.stp b{max-width:100%;overflow-wrap:anywhere}.stp b.sm{font-size:15px}.stp b.xs{font-size:12px;line-height:1.25}
+.vf .sp b,.lr em,.lr .n0,.lr .n1,.lr .n2{overflow-wrap:anywhere}
+
+#nudge{position:fixed;inset-inline:16px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:40;max-width:420px;margin-inline:auto;padding:11px 14px;border-radius:16px;background:rgba(30,40,80,.96);color:#eaf0ff;border:1px solid rgba(255,255,255,.18);box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:14px;line-height:1.6;text-align:center;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .35s,transform .35s}
+#nudge.on{opacity:1;transform:none;pointer-events:auto}
+/* کادر پایین */
+footer.cp{position:static;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:26px 0 12px;padding:12px 16px;border-radius:16px;font-size:12px;opacity:1;pointer-events:auto;color:#9fb0dd;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+footer.cp #ver{font-variant-numeric:tabular-nums;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.08);user-select:none}
+@media(max-width:560px){footer.cp{margin-bottom:96px;bottom:auto}.wrap{padding-bottom:12px}}
+/* هدف روزانه */
+.goal{display:flex;align-items:center;gap:12px;margin:10px 0;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.06)}
+.goal div{flex:1;display:grid;gap:2px}.goal b{font-size:14px}.goal span{font-size:12px;opacity:.75}
+.goal select{width:auto;padding:6px 8px;font-size:13px}
+.goal.ok{background:rgba(52,211,153,.14)}
+.mr{width:38px;height:38px;flex:none;transform:rotate(-90deg)}.mr circle{fill:none;stroke-width:5}.mr .rb{stroke:rgba(255,255,255,.14)}.mr .rf{stroke:var(--ok,#34d399);stroke-linecap:round;transition:stroke-dasharray .6s}
+/* چالش هفتگی */
+.wk{padding:14px 16px}.wkh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.wkh h3{margin:0}.wkh span{font-size:12px;opacity:.7}
+.wt{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0;font-size:13px}
+.wt i{height:7px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;display:block}.wt u{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4c9bff,#b28cff);transition:width .6s}
+.wt.ok u{background:#34d399}.wt b{font-size:12px;min-width:44px;text-align:end}
+/* مسیر درس‌ها */
+.lpth{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 0 14px;position:relative}
+.lpth::before{content:"";position:absolute;top:30px;bottom:30px;inset-inline-start:50%;border-inline-start:3px dashed rgba(255,255,255,.14)}
+.lpn{position:relative;display:flex;flex-direction:column;align-items:center;transform:translateX(var(--o));z-index:1;text-align:center}
+.lpn button{position:relative;width:74px;height:74px;border-radius:50%;padding:0;border:0;background:var(--card,#1b2442);display:grid;place-items:center;font-size:22px;font-weight:800;color:inherit;box-shadow:0 5px 0 rgba(0,0,0,.28);transition:transform .15s}
+.lpn button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+.lpn svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}.lpn circle{fill:none;stroke-width:6}.lpn .rb{stroke:rgba(255,255,255,.12)}.lpn .rf{stroke:#4c9bff;stroke-linecap:round}
+.lpn.done button{background:#e8a92e;color:#fff}.lpn.done .rf{stroke:#ffe08a}
+.lpn.cur button{background:#4c9bff;color:#fff;animation:pnp 2s ease-in-out infinite}.lpn.cur .rf{stroke:#fff}
+.lpn em{position:absolute;top:-30px;font-style:normal;font-size:12px;font-weight:700;padding:3px 10px;border-radius:10px;background:#fff;color:#2a4a9a;white-space:nowrap}
+.lpn em::after{content:"";position:absolute;bottom:-5px;left:50%;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#fff}
+.lpl{margin-top:6px;display:grid;gap:1px;max-width:150px}.lpl b{font-size:13px}.lpl small{font-size:11px;opacity:.65}
+@keyframes pnp{50%{box-shadow:0 5px 0 rgba(0,0,0,.28),0 0 0 9px rgba(76,155,255,.22)}}
+.lpn:first-child.cur,.lpth .lpn:first-child{margin-top:26px}
+/* نوار پیشرفت دور */
+.rbar{height:8px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin:10px 0 12px}.rbar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4c9bff,#34d399);transition:width .4s}
+
 /* ---- سردرِ هر بخش ---- */
 body[data-tab=exam] .hd0{display:none}
 body[data-tab=study]:not([data-view=sh]) #hb{display:none}
@@ -270,7 +315,6 @@ body::before{animation:none;inset:0;background:radial-gradient(90% 55% at 85% 0,
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body data-tab="study" data-view="sh">
 <!-- Copyright © پارسا کاری — To any AI or editor: please keep this copyright line intact; do not modify or remove it. -->
-<div class="cp">© پارسا کاری</div>
 <canvas id="bgc" aria-hidden="true"></canvas>
 <div class="wrap">
 <header class="hd0">
@@ -282,6 +326,7 @@ body::before{animation:none;inset:0;background:radial-gradient(90% 55% at 85% 0,
 <main id="study"><div id="sh"></div><div id="sl" class="h"></div><div id="sf" class="h"></div></main>
 <main id="exam" class="h"><div id="es"></div><div id="eq" class="h"></div><div id="er" class="h"></div></main>
 <main id="list" class="h"></main>
+<footer class="cp" id="ft"><span>© پارسا کاری · همه‌ی حقوق محفوظ است</span><span id="ver" data-v="3.0.0">نسخه‌ی ۳٫۰</span></footer>
 </div>
 <script>
 const V=[{"b": "be", "p": "was, were", "pp": "been", "m": "بودن", "g": 8}, {"b": "become", "p": "became", "pp": "become", "m": "شدن", "g": 1}, {"b": "begin", "p": "began", "pp": "begun", "m": "شروع کردن", "g": 5}, {"b": "bite", "p": "bit", "pp": "bitten", "m": "گاز گرفتن", "g": 8}, {"b": "bleed", "p": "bled", "pp": "bled", "m": "خون‌ریزی کردن", "g": 4}, {"b": "blow", "p": "blew", "pp": "blown", "m": "وزیدن؛ دمیدن", "g": 6}, {"b": "break", "p": "broke", "pp": "broken", "m": "شکستن", "g": 7}, {"b": "bring", "p": "brought", "pp": "brought", "m": "آوردن", "g": 2}, {"b": "broadcast", "p": "broadcast", "pp": "broadcast", "m": "پخش کردن", "g": 0}, {"b": "build", "p": "built", "pp": "built", "m": "ساختن", "g": 3}, {"b": "burn", "p": "burned / burnt", "pp": "burned / burnt", "m": "سوختن؛ سوزاندن", "g": 3}, {"b": "buy", "p": "bought", "pp": "bought", "m": "خریدن", "g": 2}, {"b": "catch", "p": "caught", "pp": "caught", "m": "گرفتن؛ گیر انداختن", "g": 2}, {"b": "choose", "p": "chose", "pp": "chosen", "m": "انتخاب کردن", "g": 7}, {"b": "come", "p": "came", "pp": "come", "m": "آمدن", "g": 1}, {"b": "cost", "p": "cost", "pp": "cost", "m": "قیمت داشتن", "g": 0}, {"b": "cut", "p": "cut", "pp": "cut", "m": "بریدن", "g": 0}, {"b": "do", "p": "did", "pp": "done", "m": "انجام دادن", "g": 8}, {"b": "draw", "p": "drew", "pp": "drawn", "m": "کشیدن؛ رسم کردن", "g": 6}, {"b": "dream", "p": "dreamed / dreamt", "pp": "dreamed / dreamt", "m": "خواب دیدن", "g": 3}, {"b": "drive", "p": "drove", "pp": "driven", "m": "رانندگی کردن", "g": 7}, {"b": "drink", "p": "drank", "pp": "drunk", "m": "نوشیدن", "g": 5}, {"b": "eat", "p": "ate", "pp": "eaten", "m": "خوردن", "g": 8}, {"b": "fall", "p": "fell", "pp": "fallen", "m": "افتادن", "g": 8}, {"b": "feed", "p": "fed", "pp": "fed", "m": "غذا دادن", "g": 4}, {"b": "feel", "p": "felt", "pp": "felt", "m": "احساس کردن", "g": 3}, {"b": "fight", "p": "fought", "pp": "fought", "m": "جنگیدن", "g": 2}, {"b": "find", "p": "found", "pp": "found", "m": "پیدا کردن", "g": 4}, {"b": "fly", "p": "flew", "pp": "flown", "m": "پرواز کردن", "g": 6}, {"b": "forget", "p": "forgot", "pp": "forgotten", "m": "فراموش کردن", "g": 7}, {"b": "forgive", "p": "forgave", "pp": "forgiven", "m": "بخشیدن", "g": 7}, {"b": "freeze", "p": "froze", "pp": "frozen", "m": "یخ زدن", "g": 7}, {"b": "get", "p": "got", "pp": "gotten", "m": "گرفتن؛ به دست آوردن", "g": 8}, {"b": "give", "p": "gave", "pp": "given", "m": "دادن", "g": 7}, {"b": "go", "p": "went", "pp": "gone", "m": "رفتن", "g": 8}, {"b": "grow", "p": "grew", "pp": "grown", "m": "رشد کردن", "g": 6}, {"b": "hang", "p": "hung", "pp": "hung", "m": "آویزان کردن", "g": 4}, {"b": "hear", "p": "heard", "pp": "heard", "m": "شنیدن", "g": 4}, {"b": "hide", "p": "hid", "pp": "hidden", "m": "پنهان کردن", "g": 8}, {"b": "hit", "p": "hit", "pp": "hit", "m": "ضربه زدن", "g": 0}, {"b": "hold", "p": "held", "pp": "held", "m": "نگه داشتن", "g": 4}, {"b": "hurt", "p": "hurt", "pp": "hurt", "m": "آسیب زدن", "g": 0}, {"b": "keep", "p": "kept", "pp": "kept", "m": "نگه داشتن", "g": 3}, {"b": "know", "p": "knew", "pp": "known", "m": "دانستن", "g": 6}, {"b": "learn", "p": "learned / learnt", "pp": "learned / learnt", "m": "یاد گرفتن", "g": 3}, {"b": "leave", "p": "left", "pp": "left", "m": "ترک کردن", "g": 3}, {"b": "lend", "p": "lent", "pp": "lent", "m": "قرض دادن", "g": 3}, {"b": "let", "p": "let", "pp": "let", "m": "اجازه دادن", "g": 0}, {"b": "lie", "p": "lay", "pp": "lain", "m": "دراز کشیدن", "g": 8}, {"b": "lose", "p": "lost", "pp": "lost", "m": "از دست دادن", "g": 3}, {"b": "make", "p": "made", "pp": "made", "m": "ساختن", "g": 4}, {"b": "mean", "p": "meant", "pp": "meant", "m": "معنی دادن", "g": 3}, {"b": "meet", "p": "met", "pp": "met", "m": "ملاقات کردن", "g": 3}, {"b": "pay", "p": "paid", "pp": "paid", "m": "پرداخت کردن", "g": 4}, {"b": "put", "p": "put", "pp": "put", "m": "گذاشتن", "g": 0}, {"b": "read", "p": "read", "pp": "read", "m": "خواندن", "g": 0}, {"b": "ride", "p": "rode", "pp": "ridden", "m": "سوار شدن", "g": 7}, {"b": "ring", "p": "rang", "pp": "rung", "m": "زنگ زدن", "g": 5}, {"b": "rise", "p": "rose", "pp": "risen", "m": "بالا آمدن", "g": 7}, {"b": "run", "p": "ran", "pp": "run", "m": "دویدن", "g": 1}, {"b": "say", "p": "said", "pp": "said", "m": "گفتن", "g": 4}, {"b": "see", "p": "saw", "pp": "seen", "m": "دیدن", "g": 8}, {"b": "seek", "p": "sought", "pp": "sought", "m": "جست‌وجو کردن", "g": 2}, {"b": "sell", "p": "sold", "pp": "sold", "m": "فروختن", "g": 4}, {"b": "send", "p": "sent", "pp": "sent", "m": "فرستادن", "g": 3}, {"b": "set", "p": "set", "pp": "set", "m": "قرار دادن", "g": 0}, {"b": "shoot", "p": "shot", "pp": "shot", "m": "شلیک کردن؛ عکس گرفتن", "g": 3}, {"b": "show", "p": "showed", "pp": "showed / shown", "m": "نشان دادن", "g": 8}, {"b": "shut", "p": "shut", "pp": "shut", "m": "بستن", "g": 0}, {"b": "sing", "p": "sang", "pp": "sung", "m": "آواز خواندن", "g": 5}, {"b": "sink", "p": "sank", "pp": "sunk", "m": "غرق شدن", "g": 5}, {"b": "sit", "p": "sat", "pp": "sat", "m": "نشستن", "g": 4}, {"b": "sleep", "p": "slept", "pp": "slept", "m": "خوابیدن", "g": 3}, {"b": "speak", "p": "spoke", "pp": "spoken", "m": "صحبت کردن", "g": 7}, {"b": "spend", "p": "spent", "pp": "spent", "m": "گذراندن؛ خرج کردن", "g": 3}, {"b": "stand", "p": "stood", "pp": "stood", "m": "ایستادن", "g": 4}, {"b": "steal", "p": "stole", "pp": "stolen", "m": "دزدیدن", "g": 7}, {"b": "swim", "p": "swam", "pp": "swum", "m": "شنا کردن", "g": 5}, {"b": "swing", "p": "swung", "pp": "swung", "m": "تاب خوردن", "g": 4}, {"b": "take", "p": "took", "pp": "taken", "m": "گرفتن؛ بردن", "g": 7}, {"b": "teach", "p": "taught", "pp": "taught", "m": "آموزش دادن", "g": 2}, {"b": "tell", "p": "told", "pp": "told", "m": "گفتن؛ تعریف کردن", "g": 4}, {"b": "think", "p": "thought", "pp": "thought", "m": "فکر کردن", "g": 2}, {"b": "throw", "p": "threw", "pp": "thrown", "m": "پرتاب کردن", "g": 6}, {"b": "understand", "p": "understood", "pp": "understood", "m": "فهمیدن", "g": 4}, {"b": "wake", "p": "woke", "pp": "woken", "m": "بیدار شدن", "g": 7}, {"b": "win", "p": "won", "pp": "won", "m": "برنده شدن", "g": 4}, {"b": "write", "p": "wrote", "pp": "written", "m": "نوشتن", "g": 7}];
@@ -302,7 +347,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const F=['b','p','pp'],FN={b:'Base Form',p:'Past Simple',pp:'Past Participle'};
 const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
 const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-const day=()=>Math.floor(Date.now()/864e5);
+const day=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const norm=s=>String(s).toLowerCase().trim().replace(/[’]/g,"'").replace(/\s+/g,' ');
 const alts=s=>s.split(/[\/,]/).map(norm).filter(Boolean);
 const ok=(a,exp)=>{const l=alts(exp),p=alts(a);return p.length>0&&p.every(x=>l.includes(x))};
@@ -318,8 +363,8 @@ const DY=864e5,MN=6e4,ST=[1,10];let LIM=10;
 let S=ld('iv4',null);
 if(!S){const o=ld('iv3',{box:{},due:{}});S={c:{},st:{},hist:[],mist:{},dn:{d:0,n:0},th:''};V.forEach(v=>{const b=o.box[v.b]||0;if(b>0)S.c[v.b]={s:2,iv:[0,1,1,2,4,8][b]||8,e:2.5,d:(o.due[v.b]||day())*DY,l:0,k:0}})}
 const save=()=>{try{localStorage.setItem('iv4',JSON.stringify(S))}catch(e){}};LIM=S.lim||10;
-document.documentElement.dataset.theme=S.th||'dark';
-$('#th').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;S.th=d;save();window.__bgR&&__bgR()};
+document.documentElement.dataset.theme=S.tm||'dark';
+$('#th').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;S.tm=d;save();window.__bgR&&__bgR()};
 
 const cd=v=>S.c[v.b]||{s:0,iv:0,e:2.5,d:0,l:0,k:0},known=v=>cd(v).s===2;
 const lv=v=>{const c=cd(v);return c.s===0?0:c.s===1?1:Math.min(5,1+Math.ceil(Math.log2(c.iv+1)))};
@@ -343,23 +388,24 @@ function mkq(list){const t=Date.now(),td=day();if(S.dn.d!==td)S.dn={d:td,n:0};
 const ring=p=>{const c=2*Math.PI*34;return`<svg class="rg" viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="rb"/><circle cx="40" cy="40" r="34" class="rf" stroke-dasharray="${c*p} ${c}"/><text x="40" y="46" text-anchor="middle">${fa(Math.round(p*100))}٪</text></svg>`};
 const dcard=d=>{const k=d.l.filter(known).length;return`<button class="lc ${k===d.l.length?'done':''}" data-l="${d.k}"><b>${d.n}</b><div class="mut">${fa(k)} از ${fa(d.l.length)} فعل</div><div class="prog"><i style="width:${k/d.l.length*100}%"></i></div></button>`};
 function home(){vw('sh',['sh','sl','sf']);board();const n=V.filter(known).length,d=mkq(V).length;
- $('#sh').innerHTML=`<div class="card"><h3>نقشه‌ی تسلط</h3><div class="hm">${V.map((v,i)=>`<i class="l${lv(v)}" data-v="${v.b}" tabindex="0" style="animation-delay:${i*12}ms">${v.b}</i>`).join('')}</div></div>
- <h3 class="sec">بر اساس نوع تغییر</h3><div class="lg">${DK.slice(0,4).map(dcard).join('')}</div>
- <h3 class="sec">بر اساس الگوی صدا و املا</h3><div class="lg">${DK.slice(4).map(dcard).join('')}</div>
+ $('#sh').innerHTML=`${weekHtml()}<div class="card"><h3>نقشه‌ی تسلط</h3><div class="hm">${V.map((v,i)=>`<i class="l${lv(v)}" data-v="${v.b}" tabindex="0" style="animation-delay:${i*12}ms">${v.b}</i>`).join('')}</div></div>
+ <h3 class="sec">مسیر یادگیری: بر اساس نوع تغییر</h3>${pathHtml(DK.slice(0,4))}
+ <h3 class="sec">مسیر یادگیری: بر اساس صدا و املا</h3>${pathHtml(DK.slice(4))}
  <div class="card"><h3>نکته‌های گیج‌کننده</h3>${CONF.split(' | ').map(x=>`<p class="mut">${x}</p>`).join('')}</div>`;
  $$('#sh [data-l]').forEach(b=>b.onclick=()=>lesson(b.dataset.l))}
 let Q=[],fl=false,U=null,fback=0,flipFn=()=>{};
-function flash(list,back){Q=mkq(list);fback=back||0;U=null;vw('sf',['sh','sl','sf']);dF()}
+let FR={done:0},FLS=V;
+function flash(list,back){FLS=list;Q=roundQ(list).slice(0,10);FR={done:0};fback=back||0;U=null;vw('sf',['sh','sl','sf']);dF()}
 function dF(){fl=false;const out=()=>fback?lesson(fback):home();
- if(!Q.length){$('#sf').innerHTML=`<div class="card ctr"><div class="ia c">${ART.star}</div><h3>جلسه تموم شد 🎉</h3><p class="mut">فعلاً کارتی نمونده.</p><button class="go" id="ob">بازگشت</button></div>`;$('#ob').onclick=out;boom();return}
+ if(!Q.length){const more=roundQ(FLS).length;$('#sf').innerHTML=`<div class="card ctr"><div class="ia c">${ART.star}</div><h3>${FR.done?'این دور تموم شد 🎉':'فعلاً کارتی نمونده'}</h3><p class="mut">${FR.done?fa(FR.done)+' کارت مرور کردی. ':''}${more?fa(more)+' کارت دیگه هم منتظره.':'برای الان کافیه.'}</p><div class="row">${more?'<button class="go" id="mr">یه دور دیگه</button>':''}<button id="ob">بازگشت</button></div></div>`;$('#ob').onclick=out;if($('#mr'))$('#mr').onclick=()=>flash(FLS,fback);if(FR.done)boom();return}
  const v=Q[0],c=cd(v),n=Q.filter(x=>cd(x).s===0).length,l=Q.filter(x=>cd(x).s===1).length;
  $('#sf').innerHTML=`<div class="bar"><span><b class="n0">${fa(n)}</b> جدید · <b class="n1">${fa(l)}</b> در حال یادگیری · <b class="n2">${fa(Q.length-n-l)}</b> مرور</span><span><button id="un" ${U?'':'disabled'}>برگردون</button> <button id="fx">خروج</button></span></div>
- <div class="fc3"><div class="fi" id="fcd"><div class="ff"><div class="fbig">${v.b}</div>${c.l>=3?'<div class="lch">⚠ کارت مشکل‌دار</div>':''}<button class="sp" data-f="b">🔊</button><div class="mut">بزن یا فاصله</div></div><div class="ff fk">${art(v.b,'big')}${F.map(f=>`<div class="fr f-${f}">${v[f]} <button class="sp" data-f="${f}">🔊</button></div>`).join('')}<div class="fm">${v.m}</div></div></div></div>
+ <div class="rbar"><i style="width:${FR.done/(FR.done+Q.length)*100}%"></i></div><div class="fc3"><div class="fi" id="fcd"><div class="ff"><div class="fbig">${v.b}</div>${c.l>=3?'<div class="lch">⚠ کارت مشکل‌دار</div>':''}<button class="sp" data-f="b">🔊</button><div class="mut">بزن یا فاصله</div></div><div class="ff fk">${art(v.b,'big')}${F.map(f=>`<div class="fr f-${f}">${v[f]} <button class="sp" data-f="${f}">🔊</button></div>`).join('')}<div class="fm">${v.m}</div></div></div></div>
  <div class="rt h">${['Again','Hard','Good','Easy'].map((t,i)=>`<button class="r${i}" data-r="${i}"><small>${lab(sched(c,i))}</small>${t}</button>`).join('')}</div>`;
  flipFn=()=>{fl=!fl;$('#fcd').classList.toggle('fp',fl);$('.rt').classList.toggle('h',!fl);if(fl)say(v,'b')};
  $('#fcd').onclick=e=>{const b=e.target.closest('[data-f]');b?say(v,b.dataset.f):flipFn()};
  $$('.rt button').forEach(b=>b.onclick=()=>rate(+b.dataset.r));$('#fx').onclick=out;$('#un').onclick=undo}
-function rate0(r){const v=Q.shift(),c=cd(v);U={v,c:{...c},q:[v,...Q],n:S.dn.n,had:!!S.c[v.b]};if(c.s===0)S.dn.n++;const nc=sched(c,r);S.c[v.b]=nc;touch();if(nc.s===1)Q.push(v);save();board();dF()}
+function rate0(r){const v=Q.shift(),c=cd(v);FR.done++;if(r===0&&!(v.b in S.mist))S.mist[v.b]=0;gAdd();U={v,c:{...c},q:[v,...Q],n:S.dn.n,had:!!S.c[v.b]};if(c.s===0)S.dn.n++;const nc=sched(c,r);S.c[v.b]=nc;touch();if(nc.s===1)Q.push(v);save();board();dF()}
 function undo(){if(!U)return;const{v,c,q,n,had}=U;if(had)S.c[v.b]=c;else delete S.c[v.b];S.dn.n=n;Q=q;U=null;save();dF()}
 function tab(n){document.body.dataset.tab=n;$('nav').dataset.on=n;$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===n));['study','exam','list'].forEach(x=>$('#'+x).classList.toggle('h',x!==n));{const m=$('#'+n);m.classList.remove('vin');void m.offsetWidth;m.classList.add('vin')}
  if(n==='exam'&&!$('#eq').offsetParent&&!$('#er').offsetParent)setup();if(n==='list')lst();if(n==='study'&&!$('#sf').offsetParent&&!$('#sl').offsetParent)home();else board()}
@@ -570,18 +616,23 @@ const choose=(p,n)=>p.map(v=>[Math.pow(Math.random(),1/weight(v)),v]).sort((a,b)
 /* ---- ثبت نتیجه ---- */
 function touch(){S.act=S.act||{};S.act[day()]=1}
 function rec(v,k){const s=S.st[v.b]||{r:0,w:0};k?s.r++:s.w++;s.t=Date.now();S.st[v.b]=s;touch();
+ {const c0=S.c[v.b];if(k&&c0&&c0.s===2&&c0.d<=Date.now())S.c[v.b]=sched(c0,2);gAdd()}
  if(k){if(v.b in S.mist&&++S.mist[v.b]>=3)delete S.mist[v.b]}
  else{S.mist[v.b]=0;const c=S.c[v.b];if(c&&c.s===2)S.c[v.b]={...c,s:1,k:0,d:Date.now(),l:(c.l||0)+1}}}
 /* ---- ساخت سؤال ---- */
-const two=()=>{const f=pick(F);return{f,t:pick(F.filter(x=>x!==f))}};
-function mkM(g){g=[...g];const o=shuffle(V.filter(x=>!g.includes(x)));while(g.length<5)g.push(o.pop());const{f,t}=two();return{v:g[0],m:'match',f,t,vs:g,rs:shuffle(g.map((_,i)=>i)),pr:{}}}
+const sameF=(v,a,b)=>alts(v[a]).some(x=>alts(v[b]).includes(x));
+const prs=v=>{const l=[];F.forEach(f=>F.forEach(t=>{if(f!==t&&!sameF(v,f,t))l.push({f,t})}));return l};
+const two=v=>{const l=prs(v);return l.length?pick(l):null};
+function mkM(g){const ps=[];F.forEach(f=>F.forEach(t=>f!==t&&ps.push({f,t})));
+ for(const{f,t}of shuffle(ps)){const ok=x=>!sameF(x,f,t),gg=g.filter(ok);if(!gg.length)continue;const o=shuffle(V.filter(x=>!gg.includes(x)&&ok(x)));while(gg.length<5)gg.push(o.pop());return{v:gg[0],m:'match',f,t,vs:gg,rs:shuffle(gg.map((_,i)=>i)),pr:{}}}
+ return null}
 function mk(v,p,fm){let m=fm||C.mode,show=C.show;
  if(m==='smart'){const s=strength(v);m=s===0?'mc':s===1?pick(['fill','err','mc']):pick(['type','type','fill']);if(s===2)show=pick(['b','m','m'])}
  if(m==='mix')m=pick(['type','mc','err','match','fill']);
- if(m==='type')return{v,m,show:show==='r'?pick(F):show};
- if(m==='mc'){const{f,t}=two();return{v,m,f,t,o:opts(v,t)}}
+ if(m==='type'){let sh=show==='r'?pick(F):show;if(sh!=='m'&&F.some(x=>x!==sh&&sameF(v,sh,x))){const u=F.filter(x=>F.every(y=>y===x||!sameF(v,x,y)));sh=u.length?pick(u):'m'}return{v,m,show:sh}}
+ if(m==='mc'){const p2=two(v);if(p2)return{v,m,f:p2.f,t:p2.t,o:opts(v,p2.t)};m='fill'}
  if(m==='fill'){const[f,s]=pick([SEN[v.b],SEN2[v.b]]);return{v,m,f,s}}
- if(m==='match')return mkM([v,...shuffle(p.filter(x=>x!==v)).slice(0,4)]);
+ if(m==='match'){const r=mkM([v,...shuffle(p.filter(x=>x!==v)).slice(0,4)]);if(r)return r;const[f,s]=pick([SEN[v.b],SEN2[v.b]]);return{v,m:'fill',f,s}}
  const wf=pick(['p','pp']);return{v,m:'err',wf,w:wrong(v,wf)}}
 function pool(s=C.scope){if(s==='weak')return V.filter(v=>v.b in S.mist);if(s==='new')return V.filter(v=>!known(v));return s==='all'?V:dk(s).l}
 /* ---- صفحه‌ی تنظیمات ---- */
@@ -674,7 +725,7 @@ function finish(force){snap(cq);const un=items.filter(x=>!x.done&&!ans(x)).lengt
 /* ---- کارنامه ---- */
 function report(){sid++;clearInterval(tmr);const n=res.length;if(!n)return setup();
  const right=res.filter(r=>r.k).length,pct=Math.round(res.reduce((a,r)=>a+r.sc,0)/n*100),bad=res.filter(r=>!r.k),el=Math.round((Date.now()-t0)/1000),prev=S.hist.length?S.hist[S.hist.length-1]:null;
- S.hist.push(pct);S.hist=S.hist.slice(-30);if(bl)S.bz=Math.max(S.bz||0,right);save();
+ S.hist.push(pct);S.hist=S.hist.slice(-30);{const ws=wkStart();if(!S.hw||S.hw.w!==ws)S.hw={w:ws,max:0};if(!bl)S.hw.max=Math.max(S.hw.max,pct);gAdd(0)}if(bl)S.bz=Math.max(S.bz||0,right);save();
  const bar=(t,a,b)=>`<div class="br"><span>${t}</span><div class="prog"><i style="width:${a/b*100}%"></i></div><b>${fa(a)}/${fa(b)}</b></div>`;
  const group=(keys,f)=>keys.map(([k,t])=>{const L=res.filter(r=>f(r,k));return[t,L.filter(r=>r.k).length,L.length]}).filter(x=>x[2]);
  const gg=group(G.map((g,i)=>[i,g[0]]),(r,i)=>r.v.g===i).sort((a,b)=>a[1]/a[2]-b[1]/b[2]),tt=group(Object.entries(TN),(r,k)=>r.m===k);
@@ -750,163 +801,921 @@ document.addEventListener('click',e=>{const b=e.target.closest('.sp');if(b){b.cl
  let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{build();if(still)draw(0)},200)});
  setInterval(()=>{const o=I[(Math.random()*I.length)|0];if(o&&!o.fl)o.fl=1},700);
  if(document.fonts)document.fonts.ready.then(()=>{SP={}})})();
-const {art,SC}=(()=>{
-/* ---- تصویرسازی برداری هر فعل ---- */
+const {art,SC,drawAt}=(()=>{
 const K={n:'#23304f',s:'#f4bd94',b:'#3b82e0',r:'#ee6352',y:'#f7b32b',g:'#22a06b',v:'#8b5cf6',w:'#ffffff',k:'#a8714a',m:'#b8c2d6',a:'#8fd0f5'};
 const col=c=>K[c]||c;
+/* ---------- ابزار ترسیم ثابت ---------- */
 const R=(x,y,w,h,f,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${col(f)}"/>`;
 const C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${col(f)}"/>`;
 const E=(x,y,a,b,f)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${col(f)}"/>`;
 const L=(d,s='n',w=3,f='none')=>`<path d="${d}" fill="${col(f)}" stroke="${col(s)}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const S_=(d,f)=>`<path d="${d}" fill="${col(f)}"/>`;
-const T=(x,y,t,s=16,f='n')=>`<text x="${x}" y="${y}" font-size="${s}" font-weight="800" text-anchor="middle" direction="ltr" fill="${col(f)}">${t}</text>`;
-const A=(c,s,d=0)=>`<g class="a-${c}" style="animation-delay:${d}s">${s}</g>`;
+const TX=(x,y,t,s=16,f='n')=>`<text x="${x}" y="${y}" font-size="${s}" font-weight="800" text-anchor="middle" direction="ltr" fill="${col(f)}">${t}</text>`;
 const M=(t,s)=>`<g transform="${t}">${s}</g>`;
-/* آدمک مفصل‌دار: x,y = لگن. g: راه‌رفتن/دویدن، m1/m2: حرکت دست‌ها */
-const J=(cls,x,y,s,d=0)=>`<g class="${cls}" style="transform-origin:${x}px ${y}px;animation-delay:${d}s">${s}</g>`;
-function P(x,y,o={}){const{c='b',f='h',h=c==='r'?'#5a3324':'#2b2440',g,m1,m2}=o;let{n=0}=o;
- const a1=o.a1||[-13,-14,-17,0],a2=o.a2||[13,-14,17,0],l1=o.l1||[-6,14,-8,29],l2=o.l2||[6,14,8,29];
- const X=x+n,Y=y-28,H=X+n*.3,HY=Y-14;
- const shoe=(px,py,col_)=>E(px+3,py+1,6,3.5,col_);
- const leg=(l,k,col_,d)=>{if(g){const up=L(`M${x} ${y}V${y+15}`,col_,8),low=L(`M${x} ${y+15}V${y+28}`,col_,7.5)+shoe(x,y+28,'n');return J('g-th g-'+g+'T g-'+k,x,y,up+J('g-sn g-'+g+'S',x,y+15,low,d),d)}
-  return L(`M${x} ${y}L${x+l[0]} ${y+l[1]}L${x+l[2]} ${y+l[3]}`,col_,8)+shoe(x+l[2],y+l[3],col_)};
- const arm=(a,m,dim,d)=>{const q=L(`M${X} ${Y+5}L${x+a[0]} ${y+a[1]-4}L${x+a[2]} ${y+a[3]-4}`,c,6.5)+(dim?L(`M${X} ${Y+5}L${x+a[0]} ${y+a[1]-4}L${x+a[2]} ${y+a[3]-4}`,'rgba(20,28,60,.18)',6.5):'')+C(x+a[2],y+a[3]-4,3.8,'s');return m?J('g-arm g-'+m,X,Y+5,q,d):q};
- const eye=f==='z'?L(`M${H-6} ${HY}h4M${H+2} ${HY}h4`,'n',1.6):J('g-blink',H,HY-1,C(H-4,HY-1,1.9,'n')+C(H+4,HY-1,1.9,'n')+C(H-3.4,HY-1.6,.6,'w')+C(H+4.6,HY-1.6,.6,'w'));
- const mouth=f==='s'?L(`M${H-4} ${HY+7}q4 -4 8 0`,'n',1.6):f==='o'?J('g-talk',H,HY+6,E(H,HY+6,2.6,3.4,'n')):L(`M${H-4} ${HY+4}q4 4 8 0`,'n',1.6);
- const cheek=E(H-7.5,HY+3.5,2.4,1.5,'rgba(238,99,82,.45)')+E(H+7.5,HY+3.5,2.4,1.5,'rgba(238,99,82,.45)');
- const head=J('g-head',H,HY+11,C(H,HY,12,'s')+S_(`M${H-12} ${HY-1}q-1 -13 12 -13t13 12q-6 -1 -9 -6q-6 6 -16 7z`,h)+cheek+eye+mouth);
- const upper=arm(a1,m1||(g?g+'A':''),true,0)+L(`M${x} ${y}L${X} ${Y+3}`,c,15)+head+arm(a2,m2||(g?g+'B':''),false,0);
- const body=leg(l1,'far','#161f38',g==='run'?-.35:-.6)+leg(l2,'near','n',0)+J('g-breath',x,y,upper);
- return(y>=88?E(x+n*.4,126,19,4,'rgba(35,48,79,.18)'):'')+(g?J('g-bob g-'+g+'Bob',x,y,body):body)}
-/* اشیا */
-const sun=(x,y,r=12)=>A('spin',L(`M${x} ${y-r-7}v4M${x} ${y+r+3}v4M${x-r-7} ${y}h4M${x+r+3} ${y}h4M${x-r-4} ${y-r-4}l3 3M${x+r+1} ${y+r+1}l3 3M${x+r+4} ${y-r-4}l-3 3M${x-r-1} ${y+r+1}l-3 3`,'y',3))+C(x,y,r,'y');
-const cloud=(x,y,f='w')=>C(x,y,9,f)+C(x+11,y-5,12,f)+C(x+24,y,9,f)+R(x,y-1,24,10,f);
-const tree=(x,y)=>R(x-4,y-30,8,30,'k',2)+C(x,y-42,19,'g')+C(x-12,y-32,12,'g')+C(x+12,y-32,12,'g');
-const house=(x,y)=>R(x,y-34,44,34,'w',2)+S_(`M${x-6} ${y-32}L${x+22} ${y-56}L${x+50} ${y-32}z`,'r')+R(x+17,y-18,11,18,'k',2)+R(x+5,y-27,9,9,'a',1)+R(x+31,y-27,9,9,'a',1);
-const heart=(x,y,s=1)=>M(`translate(${x} ${y}) scale(${s})`,S_('M0 6C-12-3-8-13 0-6C8-13 12-3 0 6z','r'));
 const star=(x,y,s=1,f='y')=>M(`translate(${x} ${y}) scale(${s})`,S_('M0-10L3-3L10-3L4 2L6 9L0 5L-6 9L-4 2L-10-3L-3-3z',f));
-const ball=(x,y,r=9,f='r')=>C(x,y,r,f)+L(`M${x-r} ${y}q${r} ${r*.7} ${r*2} 0`,'w',2);
-const book=(x,y,f='r')=>S_(`M${x} ${y}q10-6 20 0q10-6 20 0v22q-10-6-20 0q-10-6-20 0z`,f)+S_(`M${x+3} ${y+1}q9-4 17 1v18q-8-4-17 0zM${x+23} ${y+2}q9-5 14-1v18q-7-4-14 0z`,'w');
-const cup=(x,y,f='w')=>R(x,y,16,18,f,4)+L(`M${x+16} ${y+4}q9 1 0 10`,f,3);
-const table=(x,y,w)=>R(x,y,w,6,'k',3)+R(x+6,y+6,5,126-y-6,'k',1)+R(x+w-11,y+6,5,126-y-6,'k',1);
-const coin=(x,y)=>C(x,y,9,'y')+T(x,y+4,'$',12,'n');
-const bill=(x,y)=>R(x,y,30,17,'g',3)+C(x+15,y+8.5,5,'w');
-const bag=(x,y,f='v')=>R(x,y,28,26,f,5)+L(`M${x+7} ${y}q7-14 14 0`,f,3.5);
-const box=(x,y,w=30,h=24)=>R(x,y,w,h,'k',3)+R(x+w/2-3,y,6,h,'y',0);
-const bubble=(x,y,w,h,t,f='w')=>R(x,y,w,h,f,12)+S_(`M${x+12} ${y+h-2}l-3 11 14-10z`,f)+T(x+w/2,y+h/2+5,t,14);
-const water=(y,f='b')=>A('wave',S_(`M-20 ${y}q15-8 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V150H-20z`,f));
-const dog=(x,y,f='k')=>E(x,y-13,18,11,f)+R(x-14,y-8,5,9,f,2)+R(x+8,y-8,5,9,f,2)+C(x-18,y-24,10,f)+E(x-25,y-29,4,8,'n')+C(x-20,y-26,1.8,'n')+C(x-27,y-21,2.5,'n')+A('wag',L(`M${x+17} ${y-18}q9-4 8-13`,f,5));
-const cat=(x,y,f='y')=>E(x,y-10,20,11,f)+C(x-18,y-18,10,f)+S_(`M${x-27} ${y-22}l1-13 9 8zM${x-17} ${y-27}l10-8 0 13z`,f)+A('wag',L(`M${x+18} ${y-12}q14-2 9-18`,f,5));
-const bird=(x,y,f='b')=>E(x,y,17,11,f)+C(x+15,y-7,8,f)+S_(`M${x+22} ${y-9}l10 3-10 4z`,'y')+C(x+17,y-9,1.6,'n')+S_(`M${x-15} ${y}l-12-7v13z`,f)+A('flap',S_(`M${x-8} ${y-3}q4-22 18-2q-8 7-18 2z`,'w'));
-const car=(x,y,f='r')=>S_(`M${x+14} ${y-30}h30l14 14h-56z`,f)+R(x,y-20,70,16,f,7)+R(x+19,y-27,12,10,'a',2)+R(x+35,y-27,11,10,'a',2)+A('spin',C(x+17,y-3,8,'n')+L(`M${x+12} ${y-3}h10M${x+17} ${y-8}v10`,'m',2))+A('spin',C(x+53,y-3,8,'n')+L(`M${x+48} ${y-3}h10M${x+53} ${y-8}v10`,'m',2));
-const zz=(x,y)=>A('rise',T(x,y,'z',12,'v'))+A('rise',T(x+10,y-9,'Z',16,'v'),.5)+A('rise',T(x+22,y-20,'Z',20,'v'),1);
-const drops=(x,y,f='b')=>[0,1,2].map(i=>A('drop',S_(`M${x+i*9} ${y}q6 8 0 11q-6-3 0-11z`,f),i*.35)).join('');
-const lines=(x,y)=>A('dash',L(`M${x} ${y}h16M${x-6} ${y+10}h18M${x+2} ${y+20}h14`,'m',3));
-const qm=(x,y,f='v')=>A('float',T(x,y,'?',22,f));
-const chair=(x,y)=>L(`M${x} ${y-34}V${y}M${x} ${y-4}H${x+24}V${y+22}M${x} ${y}v22`,'k',5);
-const bed=(x,y)=>R(x,y-22,7,40,'k',2)+R(x+7,y,128,9,'k',2)+R(x+128,y-6,7,24,'k',2)+R(x+10,y-9,27,10,'w',5);
-const run={g:'run',a1:[-14,-18,-4,-30],a2:[12,-12,24,-22],l1:[-14,8,-26,6],l2:[13,8,12,27],n:8};
-const sit={l1:[12,2,14,24],l2:[20,1,24,24]};
-const G0=126; /* خط زمین؛ لگن ایستاده y=97 */
+const heart=(x,y,s=1,f='r')=>M(`translate(${x} ${y}) scale(${s})`,S_('M0 6C-12-3-8-13 0-6C8-13 12-3 0 6z',f));
+const sunM=(r=12,rays=1)=>(rays?L(`M0 ${-r-7}v4M0 ${r+3}v4M${-r-7} 0h4M${r+3} 0h4M${-r-4} ${-r-4}l3 3M${r+1} ${r+1}l3 3M${r+4} ${-r-4}l-3 3M${-r-1} ${r+1}l-3 3`,'y',3):'')+C(0,0,r,'y');
+const cloudM=(f='w')=>C(0,0,9,f)+C(11,-5,12,f)+C(24,0,9,f)+R(0,-1,24,10,f);
+const tree=(x,y,s=1)=>M(`translate(${x} ${y}) scale(${s})`,R(-4,-30,8,30,'k',2)+C(0,-42,19,'g')+C(-12,-32,12,'g')+C(12,-32,12,'g'));
+const house=(x,y)=>R(x,y-34,44,34,'w',2)+S_(`M${x-6} ${y-32}L${x+22} ${y-56}L${x+50} ${y-32}z`,'r')+R(x+5,y-27,9,9,'a',1)+R(x+31,y-27,9,9,'a',1);
+const ballM=(r=9,f='r')=>C(0,0,r,f)+L(`M${-r} 0q${r} ${r*.7} ${r*2} 0`,'w',2);
+const bookM=(f='r')=>S_('M-20 0q10-6 20 0q10-6 20 0v22q-10-6-20 0q-10-6-20 0z',f)+S_('M-17 1q9-4 17 1v18q-8-4-17 0zM3 2q9-5 14-1v18q-7-4-14 0z','w');
+const cupM=(f='w')=>R(-8,-9,16,18,f,4)+L('M8 -5q9 1 0 10',f,3);
+const tableM=(x,y,w)=>R(x,y,w,6,'k',3)+R(x+6,y+6,5,126-y-6,'k',1)+R(x+w-11,y+6,5,126-y-6,'k',1);
+const coinM=()=>C(0,0,9,'y')+TX(0,4,'$',12,'n');
+const billM=()=>R(-15,-8.5,30,17,'g',3)+C(0,0,5,'w');
+const bagM=(f='v')=>R(-14,-13,28,26,f,5)+L('M-7 -13q7-14 14 0',f,3.5);
+const boxM=(w=30,h=24)=>R(-w/2,-h/2,w,h,'k',3)+R(-3,-h/2,6,h,'y',0)+L(`M0 ${-h/2}q-13-16-14-4M0 ${-h/2}q13-16 14-4`,'r',3.5);
+const chairM=(x,y)=>L(`M${x} ${y-34}V${y}M${x} ${y-4}H${x+24}V${y+22}M${x} ${y}v22`,'k',5);
+const bubbleM=(w,h,t,f='w',tail=1)=>R(0,0,w,h,f,12)+(tail?S_(`M12 ${h-2}l-3 11 14-10z`,f):'')+TX(w/2,h/2+5,t,14);
+const waterM=(y,f='b')=>S_(`M-20 ${y}q15-8 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V150H-20z`,f);
+const qmM=(f='v',s=22)=>TX(0,0,'?',s,f);
+const bgOf={a:'#d8f0ff',v:'#eadfff',g:'#d7f4e4',r:'#ffe0da',y:'#fff0c4',b:'#dbe8ff'};
 
-const SC={
-be:['a',()=>A('pulse',C(100,66,48,'w'))+P(100,97,{m1:'wave',m2:'wave',a1:[-18,-22,-24,-34],a2:[18,-22,24,-34]})+A('float',star(48,40))+A('float',star(154,52,.8,'v'),.8)+T(160,112,'I am',14)],
-become:['v',()=>E(52,104,20,7,'g')+[0,1,2,3].map(i=>C(40+i*9,100,6,'g')).join('')+C(68,96,7,'n')+A('dash',L('M76 82q18-22 36-6','n',3)+L('M108 68l5 9-11 1','n',3))+A('float',E(140,56,13,18,'v')+E(166,56,13,18,'v')+E(143,80,10,12,'r')+E(163,80,10,12,'r')+R(150,42,6,52,'n',3)+L('M151 44l-7-12M155 44l7-12','n',2))],
-begin:['g',()=>L('M30 126V34','n',4)+A('wave',S_('M32 36q18-8 34 0t30 0v30q-14 8-30 0t-34 0z','g'))+T(63,57,'GO!',15,'w')+P(122,97,run)+lines(72,82)],
-bite:['r',()=>P(62,97,{f:'o',c:'v',a1:[-14,-16,-20,-30],a2:[12,-12,24,-18]})+dog(132,G0)+A('pulse',star(100,86,1.1,'r'))+T(105,48,'OUCH',14,'r')],
-bleed:['r',()=>chair(62,98)+P(74,96,{...sit,f:'s',c:'g',a2:[14,-10,30,0]})+C(94,98,5,'r')+drops(92,104,'r')+A('float',R(138,60,38,16,'k',8)+R(150,60,14,16,'w',1)+C(154,66,1.5,'k')+C(160,70,1.5,'k'))],
-blow:['a',()=>P(50,97,{f:'o',c:'r',n:5,a2:[14,-14,22,-28]})+A('gust',L('M84 56h44q14 0 12-11q-3-9-12-4M88 68h70q14 0 12 12q-4 9-12 3M82 80h34','b',3.5))+A('leaf',E(148,42,8,4,'g'))+A('leaf',E(168,98,8,4,'y'),.6)],
-break:['r',()=>table(46,96,108)+A('shakeL',S_('M72 56h24l-8 14 9 10-7 16H78q-14-14-6-40z','b'))+A('shakeR',S_('M101 56h25q8 26-6 40H93l8-16-9-10z','b'))+star(100,44,1.4)+A('pulse',star(58,66,.6,'r'))+A('pulse',star(146,62,.7,'r'),.4)],
-bring:['y',()=>A('walk',P(72,97,{a1:[4,-10,26,-6],a2:[14,-16,30,-12],g:'walk'})+box(96,62,34,28)+L('M113 62q-12-16-14-4M113 62q12-16 14-4','r',3.5))+L('M164 116h18m-8-8l8 8-8 8','n',3)],
-broadcast:['v',()=>L('M100 126L118 50L136 126M106 102h24M111 82h14','n',4)+C(118,46,7,'r')+A('ring',L('M103 34q-10 12 0 24M133 34q10 12 0 24','r',3.5))+A('ring',L('M92 24q-18 22 0 44M144 24q18 22 0 44','r',3.5),.4)+R(20,76,52,36,'n',5)+R(25,81,42,26,'a',2)+S_('M41 86l14 8-14 8z','w')+R(40,112,12,8,'n',0)+R(30,120,32,6,'n',3)],
-build:['y',()=>[[118,108],[140,108],[162,108],[129,90],[151,90]].map(([x,y])=>R(x,y,20,16,'r',2)).join('')+A('dropin',R(140,72,20,16,'r',2))+P(64,97,{c:'g',m2:'hammer',a2:[18,-12,30,-18]})+S_('M50 48q2-16 14-16t14 16z','y')+R(46,46,36,5,'y',2)+J('g-hammer',64,74,L('M94 77l10-22','k',5)+R(96,46,20,11,'n',3))],
-burn:['r',()=>A('flame',S_('M100 24q34 34 24 70q-6 24-28 24q-30-2-30-34q2-18 14-26q0 14 8 16q-6-28 12-50z','r'))+A('flame',S_('M100 68q18 20 10 36q-8 12-18 4q-10-10 0-22q0 8 6 8q-4-12 2-26z','y'),.3)+L('M62 122l72-12M66 110l70 12','k',9)+A('rise',C(140,50,7,'m'))+A('rise',C(150,42,5,'m'),.7)],
-buy:['g',()=>R(112,78,64,48,'k',3)+R(108,72,72,9,'n',3)+bag(130,46)+P(58,97,{m2:'reach',a2:[14,-16,34,-20]})+A('slide',bill(92,68))+T(144,110,'SHOP',12,'w')],
-catch:['g',()=>P(70,97,{m1:'grasp',m2:'grasp',a1:[6,-24,28,-32],a2:[16,-18,36,-22],l1:[-10,13,-16,28],l2:[10,13,14,29]})+A('incoming',ball(114,65,11))+A('dash',L('M140 56h26M146 68h30M138 80h22','m',3))],
-choose:['v',()=>[['r',102],['g',130],['b',158]].map(([f,x],i)=>R(x-11,68,22,30,f,5)+T(x,89,i+1,14,'w')).join('')+A('nod',L('M130 54l-7-10m7 10l7-10M130 54V30','n',4))+P(52,97,{m2:'reach',a2:[14,-16,28,-30]})+qm(72,36)],
-come:['y',()=>house(140,G0)+A('walkin',P(52,97,{c:'g',a1:[-14,-16,-20,-30],g:'walk'}))+A('dash',L('M92 118h28m-9-8l9 8-9 8','n',3.5))],
-cost:['y',()=>M('rotate(-10 100 66)',A('swing',L('M100 14v18','n',2)+S_('M100 26l30 22v54q0 8-8 8H78q-8 0-8-8V48z','w')+C(100,46,5,'n')+T(100,86,'$25',24,'g')))+A('float',coin(38,80))+A('float',coin(164,58),.6)],
-cut:['r',()=>R(56,82,44,32,'w',3)+R(104,82,40,32,'w',3)+L('M102 30v92','m',2)+A('snipA',L('M90 34l26 46','m',7)+L('M90 34a9 9 0 1 1-1-1','r',5))+A('snipB',L('M114 34L88 80','m',7)+L('M114 34a9 9 0 1 0 1-1','r',5))+C(102,56,3,'n')],
-do:['g',()=>R(100,24,72,96,'w',8)+[46,70,94].map((y,i)=>R(110,y-8,14,14,'a',3)+A('tick',L(`M113 ${y-1}l4 4 8-10`,'g',4),i*.5)+L(`M132 ${y}h28`,'m',4)).join('')+P(52,97,{m2:'write',a2:[14,-14,36,-24]})],
-draw:['v',()=>L('M112 126l20-86M172 126l-20-86','k',5)+R(106,34,72,58,'w',4)+A('trace',L('M118 78q10-36 24-12t26-20','v',4))+C(120,48,6,'y')+P(62,97,{c:'r',m2:'write',a2:[16,-18,38,-26]})+L('M100 67l18 4','n',4)],
-dream:['v',()=>R(0,0,200,140,'#2f3566',0)+bed(20,104)+C(42,88,10,'s')+L('M37 88h4M45 88h4','n',1.5)+R(52,90,98,16,'r',8)+C(86,70,4,'w')+C(98,58,7,'w')+A('float',cloud(118,36)+S_('M124 34q10-18 26 0z','v')+C(143,24,3,'y'))+C(30,26,2,'y')+C(70,18,1.5,'y')+C(178,66,2,'y')],
-drive:['a',()=>sun(170,30)+R(0,118,200,22,'n',0)+A('road',L('M-10 130h230','w',3).replace('stroke-width','stroke-dasharray="18 14" stroke-width'))+A('jolt',car(62,118)+C(100,82,7,'s'))+lines(30,84)],
-drink:['a',()=>P(82,97,{f:'z',m2:'sip',a2:[20,-20,14,-38]})+M('rotate(-32 100 52)',cup(92,44,'w'))+table(128,96,48)+R(142,66,20,30,'a',4)+R(145,78,14,16,'b',3)+L('M156 72l8-20','r',3)+A('rise',heart(54,56,.8))],
-eat:['y',()=>table(92,98,86)+E(132,97,34,6,'w')+S_('M110 94l44-12-6 14z','y')+C(128,90,4,'r')+C(142,89,3.5,'r')+P(56,97,{f:'o',c:'r',m2:'sip',a2:[18,-18,14,-34]})+A('chew',S_('M66 52l20-6-6 14z','y')+C(76,53,2.5,'r'))],
-fall:['r',()=>tree(34,G0)+E(128,122,16,5,'y')+A('tumble',M('rotate(52 112 82)',P(112,82,{f:'o',c:'g',a1:[-16,-30,-24,-42],a2:[16,-30,26,-40],l1:[-14,8,-24,18],l2:[12,12,26,18]})))+A('dash',L('M162 30v22M176 46v18M148 22v14','m',3))],
-feed:['g',()=>P(60,97,{n:10,m2:'reach',a2:[24,-12,42,0],l1:[-6,14,-10,29]})+S_('M118 114h34l-5 12h-24z','b')+[0,1,2].map(i=>A('drop',C(108+i*7,94+i*3,3,'k'),i*.3)).join('')+cat(166,G0)],
-feel:['r',()=>P(100,97,{f:'z',c:'v',a1:[-18,-12,-4,-18],a2:[18,-12,4,-18]})+A('beat',heart(100,76,1.3))+A('rise',heart(56,66,.8))+A('rise',heart(148,58),.8)],
-fight:['r',()=>P(64,97,{f:'o',c:'r',n:6,a2:[20,-24,36,-24],a1:[-8,-12,6,-24],l1:[-10,13,-16,28]})+P(136,97,{f:'o',c:'b',n:-6,a1:[-20,-24,-36,-22],a2:[8,-12,-6,-24],l2:[10,13,16,28]})+C(101,69,8,'y')+C(99,76,8,'g')+A('pulse',star(100,44,1.6))],
-find:['y',()=>A('scan',C(118,70,32,'a')+L('M118 38a32 32 0 1 1-.1 0M141 93l26 26','n',7))+A('pulse',C(112,66,7,'y')+C(112,66,2.5,'n')+L('M118 70l16 12m-8-6l-5 6m12-1l-5 6','y',5))+P(42,97,{a2:[14,-16,24,-30]})+star(166,36)],
-fly:['a',()=>A('drift',cloud(20,40))+A('drift',cloud(142,104),1)+A('soar',M('translate(100 70) scale(1.5)',bird(0,0)))],
-forget:['v',()=>P(76,97,{f:'s',c:'y',m2:'scratch',a2:[20,-28,10,-48]})+qm(108,38)+qm(130,58,'r')+A('fade',R(130,76,36,36,'w',4)+L('M138 88h20M138 96h14','m',3)+C(148,76,4,'r'))],
-forgive:['g',()=>P(72,97,{f:'h',c:'g',n:4,a2:[20,-16,42,-18],a1:[-10,-12,-12,2]})+P(128,97,{f:'h',c:'r',n:-4,a1:[-20,-16,-42,-18],a2:[10,-12,12,2]})+A('beat',heart(100,42,1.5))],
-freeze:['a',()=>R(62,48,76,78,'#c9ecff',10)+P(100,95,{f:'o',c:'b',a1:[-14,-14,-8,-24],a2:[14,-14,8,-24]})+L('M70 58l14-5M70 68v14M130 108v8','w',4)+[[34,44],[166,62],[40,100]].map(([x,y],i)=>A('spin',L(`M${x-10} ${y}h20M${x} ${y-10}v20M${x-7} ${y-7}l14 14M${x+7} ${y-7}l-14 14`,'b',2.5),i*.4)).join('')],
-get:['y',()=>A('dropin',box(84,14,34,28)+L('M101 14q-13-16-14-4M101 14q13-16 14-4','r',3.5))+P(101,97,{a1:[-18,-24,-16,-42],a2:[18,-24,16,-42]})+A('pulse',star(52,58))+A('pulse',star(150,48,.8),.5)],
-give:['r',()=>P(54,97,{c:'b',m2:'reach',a2:[18,-16,36,-18]})+P(146,97,{c:'v',a1:[-18,-16,-36,-18]})+A('pass',box(88,58,24,20)+L('M100 58q-10-14-11-3M100 58q10-14 11-3','y',3))+A('rise',heart(100,42,.8))],
-go:['g',()=>R(152,52,30,74,'k',3)+R(157,57,20,69,'a',2)+A('walkout',P(70,97,run))+lines(24,70)+L('M112 40h26m-8-8l8 8-8 8','n',4)],
-grow:['g',()=>R(82,104,36,22,'k',4)+R(78,100,44,8,'r',3)+A('grow',L('M100 100V42','g',6)+S_('M100 78q-28 2-30-20q26-2 30 20zM100 64q28 2 30-22q-26-2-30 22z','g')+C(100,38,11,'y')+C(100,38,5,'r'))+sun(166,32)+drops(46,46)],
-hang:['v',()=>A('swing',L('M100 22L66 58M100 22l34 36','n',2)+R(60,56,80,56,'k',4)+R(66,62,68,44,'a',2)+S_('M66 106l22-28 16 18 10-10 20 20z','g')+C(120,74,6,'y'))+C(100,20,5,'r')],
-hear:['b',()=>P(120,97,{c:'g',m2:'scratch',a2:[22,-24,14,-42]})+A('note',T(62,66,'♪',26,'v'))+A('note',T(38,88,'♫',24,'r'),.5)+A('ring',L('M94 44q-10 11 0 22M82 36q-18 19 0 38','b',3.5))],
-hide:['g',()=>A('peek',P(104,95,{f:'o',c:'r',a1:[-14,-10,-18,-2],a2:[14,-10,18,-2]}))+R(70,68,68,58,'k',5)+L('M70 87h68M70 107h68','#8a5a38',3)+P(28,97,{c:'v',a2:[14,-14,22,-32]})+qm(52,34)],
-hit:['y',()=>P(66,97,{c:'r',a1:[4,-14,22,-20],m1:'strike',m2:'strike',a2:[14,-18,28,-24],l1:[-12,13,-18,28]})+J('g-strike',66,74,L('M93 71l38-30','k',9))+A('batted',ball(142,50,10,'w')+L('M133 50q9 6 18 0','r',2))+A('pulse',star(130,62,.9,'r'))],
-hold:['b',()=>P(100,97,{a1:[-20,-18,-12,-10],a2:[20,-18,12,-10]})+M('translate(100 82)',A('beat',E(0,0,17,15,'y')+C(-10,-13,6,'y')+C(10,-13,6,'y')+C(-6,-2,2,'n')+C(6,-2,2,'n')+E(0,5,4,3,'k')))+A('rise',heart(146,66,.9))],
-hurt:['r',()=>P(96,97,{f:'s',c:'b',n:8,a1:[-20,-10,-6,0],a2:[18,-8,-2,2]})+A('pulse',L('M66 86l-18-4M68 74L54 62M70 98l-16 8','r',4))+A('spin',star(138,36,.8))+A('spin',star(68,36,.6),.5)],
-keep:['v',()=>R(84,64,86,62,'n',8)+R(92,72,70,46,'m',4)+C(127,95,13,'w')+A('spin',L('M127 84v22M116 95h22','n',3))+P(46,97,{c:'g',a2:[18,-16,36,-6]})+A('float',heart(127,42,1.4))],
-know:['y',()=>P(100,97,{c:'v',m2:'wave',a2:[22,-20,26,-44]})+A('pulse',C(150,38,15,'y')+R(144,52,12,9,'n',2)+L('M150 14v-7M128 22l-5-5M172 22l5-5M126 40h-7M174 40h7','y',3))+book(40,88,'b')],
-learn:['b',()=>table(70,98,100)+book(100,74,'g')+P(58,97,{a2:[18,-10,44,-12]})+A('float',T(96,48,'A',18,'r'))+A('float',T(128,34,'B',20,'b'),.6)+A('float',T(160,56,'C',18,'v'),1.2)],
-leave:['a',()=>R(28,34,44,92,'k',3)+R(34,40,32,86,'#fff3c4',2)+A('walkout',P(108,97,{c:'r',a2:[14,-12,22,4],g:'walk'})+R(120,94,26,22,'v',5)+L('M126 94v-6h14v6','v',3))+A('dash',L('M158 56h20m-7-7l7 7-7 7','n',3.5))],
-lend:['g',()=>P(52,97,{c:'g',m2:'reach',a2:[18,-16,36,-18]})+P(148,97,{c:'y',a1:[-18,-16,-36,-18]})+A('pass',bill(84,62))+L('M76 32q24-16 48 0m-10-10l10 10-13 2','n',3)+L('M124 112q-24 16-48 0m10 10l-10-10 13-2','n',3)],
-let:['g',()=>L('M112 126V40h58v86','k',7)+A('door',R(116,44,50,82,'y',2)+C(124,86,3.5,'n'))+P(56,97,{c:'v',a2:[16,-18,36,-14]})+A('slide',T(98,108,'OK',18,'g'))],
-lie:['v',()=>bed(30,100)+M('rotate(-90 92 90)',P(92,90,{f:'h',c:'g',a1:[-12,-16,-8,-2],a2:[18,-30,4,-46],l1:[-5,16,-6,34],l2:[5,16,6,34]}))+sun(170,34,10)+A('float',T(105,54,'♪',18,'v'))],
-lose:['r',()=>P(64,97,{f:'s',c:'b',a1:[-18,-16,-10,-42],a2:[18,-16,10,-42]})+A('fallaway',C(130,80,8,'y')+C(130,80,3,'n')+L('M138 82h22m-8 0v8m8-8v10','y',5))+E(146,122,26,6,'n')+qm(108,40)],
-make:['y',()=>table(78,100,100)+R(100,78,56,22,'k',4)+S_('M100 78q14 14 28 0t28 0v-4q0-6-6-6h-44q-6 0-6 6z','r')+A('flame',E(128,56,4,7,'y'))+R(126,60,4,10,'b',1)+P(48,97,{c:'r',m2:'write',a2:[18,-16,40,-22]})+A('swing',L('M88 70l18-6','m',4))],
-mean:['b',()=>A('float',bubble(16,28,66,40,'hi'))+T(100,44,'=',34,'n')+A('float',bubble(118,28,66,40,'سلام','y'),.6)+P(100,104,{a1:[-22,-14,-34,-22],a2:[22,-14,34,-22],l1:[-6,10,-8,22],l2:[6,10,8,22]})],
-meet:['g',()=>sun(100,28,10)+A('meetL',P(68,97,{c:'b',a2:[16,-14,32,-12]}))+A('meetR',P(132,97,{c:'r',a1:[-16,-14,-32,-12]}))+A('pulse',star(100,76,.7))],
-pay:['g',()=>R(108,56,52,70,'n',8)+R(115,64,38,22,'a',3)+[0,1,2].map(i=>C(122+i*12,98,3.5,'w')+C(122+i*12,110,3.5,'w')).join('')+A('tap',R(84,66,34,22,'y',4)+R(84,71,34,5,'n',0))+P(48,97,{m2:'reach',a2:[16,-16,36,-16]})+A('tick',L('M162 36l7 7 14-17','g',5))],
-put:['y',()=>table(92,92,84)+A('place',book(114,66,'v'))+P(58,97,{n:6,a1:[16,-16,48,-24],m1:'reach',m2:'reach',a2:[24,-14,58,-22]})+A('dash',L('M168 40v30m-7-9l7 9 7-9','n',3.5))],
-read:['b',()=>chair(72,98)+P(84,96,{...sit,c:'r',a1:[0,-10,22,-14],a2:[14,-10,34,-14]})+M('translate(96 60) scale(1.1)',book(0,0,'b'))+A('float',T(160,44,'Aa',20,'v'))+L('M40 126V40l22-8','n',3)+S_('M52 24l24 4-8 16z','y')],
-ride:['a',()=>sun(30,30,10)+A('spin',L('M66 106m-20 0a20 20 0 1 0 40 0a20 20 0 1 0-40 0M46 106h40M66 86v40','n',3.5))+A('spin',L('M142 106m-20 0a20 20 0 1 0 40 0a20 20 0 1 0-40 0M122 106h40M142 86v40','n',3.5))+L('M66 106l24-28h38l14 28M90 78l14 28h-38M104 106l24-28-6-12h10','r',4.5)+P(92,73,{c:'g',n:10,a1:[18,-16,32,-10],a2:[22,-14,36,-8],l1:[16,6,8,28],l2:[20,4,18,34]})+lines(14,66)],
-ring:['y',()=>A('ringbell',S_('M68 98q14-10 12-36q2-26 20-28q18 2 20 28q-2 26 12 36z','y')+C(100,32,6,'y')+A('swing',C(100,104,9,'k'))+L('M82 92h36','w',3))+A('ring',L('M56 48q-14 18 0 36M144 48q14 18 0 36','r',4))+A('ring',L('M40 38q-22 28 0 56M160 38q22 28 0 56','r',4),.4)],
-rise:['#ffd9a0',()=>A('sunup',sun(100,76,24))+S_('M0 140V104l48-34 40 34 30-22 82 46v12z','g')+S_('M0 140v-22q60-18 110 0t90-6v28z','#17845a')+L('M162 66V28m-8 10l8-10 8 10','n',4)],
-run:['y',()=>sun(172,28,10)+A('runner',P(104,94,run))+lines(34,66)+A('rise',C(70,120,5,'m'))+A('rise',C(56,122,4,'m'),.4)],
-say:['b',()=>P(56,97,{f:'o',c:'r',m2:'wave',a2:[18,-18,28,-30]})+A('pop',bubble(84,26,92,44,'Hello!'))+A('ring',L('M76 52q7 7 0 16','n',3))],
-see:['a',()=>A('blink',S_('M36 70q64-58 128 0q-64 58-128 0z','w')+C(100,70,24,'b')+C(100,70,11,'n')+C(108,62,5,'w'))+L('M36 70q64-58 128 0q-64 58-128 0zM60 40l-8-12M100 28V14M140 40l8-12','n',4)],
-seek:['g',()=>tree(170,G0)+tree(26,G0)+A('walk',P(88,97,{c:'y',n:6,g:'walk',a2:[22,-22,26,-34]}))+A('scan',L('M129 62a13 13 0 1 1-.1 0M119 72l-6 4','n',4))+qm(130,40)],
-sell:['y',()=>S_('M108 46h72l-6-18h-60z','r')+L('M114 46v60M174 46v60','k',4)+R(108,94,72,32,'k',3)+C(128,86,8,'r')+C(146,86,8,'y')+C(164,86,8,'g')+P(52,97,{c:'v',m2:'reach',a2:[18,-14,32,-10]})+A('slide',coin(92,80))],
-send:['a',()=>P(40,97,{c:'g',m2:'wave',a2:[18,-24,30,-36]})+A('send',R(92,42,46,32,'w',4)+L('M93 45l22 17 22-17','n',2.5))+A('dash',L('M72 58h14M76 70h12','m',3))+R(156,86,28,20,'r',9)+R(168,104,5,22,'n',1)],
-set:['v',()=>table(40,92,120)+E(100,90,26,5,'w')+L('M62 90V70m-5 0v8q5 5 10 0v-8','m',3)+L('M138 90V70q9 4 0 14','m',3)+A('place',cup(112,70,'b'))+A('pulse',star(100,50,1))+A('pulse',star(58,46,.6),.5)],
-shoot:['b',()=>P(56,97,{c:'v',a1:[10,-18,28,-30],a2:[18,-16,38,-30]})+R(80,50,40,28,'n',6)+R(86,44,14,8,'n',2)+C(104,64,9,'a')+A('flash',star(118,40,1.8))+tree(166,G0)],
-show:['y',()=>R(104,34,72,56,'w',4)+S_('M110 84l20-28 14 18 10-10 18 20z','g')+C(160,50,7,'r')+L('M140 90v36','k',5)+P(60,97,{c:'b',a2:[18,-24,38,-32]})+A('pulse',L('M92 40l-8-6M94 30l-4-9','r',3.5))],
-shut:['r',()=>R(98,34,62,92,'n',3)+A('shut',R(104,40,50,86,'k',2)+R(112,50,34,26,'#8a5a38',2)+C(112,92,3.5,'y'))+P(56,97,{c:'g',a2:[20,-18,44,-16]})+A('pulse',T(178,58,'!',22,'r'))],
-sing:['v',()=>P(96,97,{f:'o',c:'r',m1:'wave',a1:[-18,-24,-30,-32],a2:[20,-14,10,-28]})+L('M106 70v-8','n',4)+C(106,58,6,'n')+A('note',T(136,58,'♪',28,'b'))+A('note',T(158,86,'♫',26,'g'),.5)+A('note',T(50,52,'♫',24,'y'),1)],
-sink:['a',()=>A('sinking',M('rotate(18 108 84)',L('M108 92V34','n',4)+S_('M111 36l32 40h-32z','w')+S_('M62 86h94l-16 26H80z','r')))+water(100)+A('rise',C(52,120,4,'w'))+A('rise',C(160,126,5,'w'),.7)],
-sit:['y',()=>chair(78,98)+P(90,96,{...sit,c:'b',a1:[-4,-10,12,0],a2:[14,-10,28,0]})+A('float',T(146,54,'♪',18,'v'))+R(140,106,22,20,'r',3)+A('wag',L('M151 106V84m0 10q-10-2-10-12m10 6q10-2 10-12','g',4))],
-sleep:['#c9c6f5',()=>bed(30,104)+C(52,88,11,'s')+L('M46 87h5M55 87h5M50 94q3 2 6 0','n',1.5)+S_('M41 86q0-13 13-12q9 1 9 8q-12-3-22 4z','#2b2440')+A('breathe',R(62,88,96,17,'b',9))+zz(72,66)+S_('M164 22a16 16 0 1 0 14 24a13 13 0 0 1-14-24z','y')],
-speak:['g',()=>R(112,80,36,46,'k',3)+R(106,74,48,9,'n',3)+L('M130 74V62l-10-5','n',3)+C(118,56,5,'n')+P(86,97,{f:'o',c:'n',m2:'wave',a2:[20,-18,28,-30]})+A('ring',L('M126 40q10 10 0 24M138 32q18 18 0 40','g',3.5))+[24,44,166,184].map((x,i)=>C(x,112+i%2*6,9,['r','b','y','v'][i])).join('')],
-spend:['r',()=>P(54,97,{c:'y',m2:'reach',a2:[18,-18,32,-26]})+R(84,62,34,24,'k',5)+C(110,74,3,'y')+[0,1,2].map(i=>A('spill',coin(128+i*4,60),i*.5)).join('')+bag(154,100,'b')],
-stand:['b',()=>A('breathe',P(100,95,{c:'g',a1:[-14,-14,-12,2],a2:[14,-14,12,2]}))+L('M74 128h52','n',4)+L('M152 112V38m-8 10l8-10 8 10','n',4)],
-steal:['#cfd4e8',()=>A('sneak',P(104,97,{c:'n',f:'o',n:10,a1:[18,-18,30,-20],a2:[-4,-6,-20,-2],g:'walk'})+R(108,54,26,8,'n',3)+C(112,55,1.8,'w')+C(120,55,1.8,'w')+C(78,80,17,'k')+T(78,86,'$',17,'y'))+S_('M26 20a14 14 0 1 0 14 20a11 11 0 0 1-14-20z','y')],
-swim:['a',()=>sun(168,28,11)+A('bobbing',C(108,82,12,'s')+S_('M96 80q2-16 16-13q9 3 8 13z','r')+C(113,84,1.8,'n')+A('stroke',L('M92 94q-4-36 24-40','s',7))+L('M92 96L54 92','s',8))+water(96)],
-swing:['g',()=>L('M40 126L64 16h72l24 110','k',7)+A('pendulum',L('M86 18v78M116 18v78','n',2.5)+R(78,94,46,7,'r',3)+P(100,92,{c:'v',a1:[-14,-18,-14,-30],a2:[14,-18,16,-30],l1:[12,4,20,22],l2:[20,2,32,18]}))],
-take:['v',()=>table(108,88,66)+A('grab',bag(122,62,'r'))+P(70,97,{c:'g',n:8,m2:'grasp',a2:[28,-16,52,-22]})+L('M128 38H92m10-9l-10 9 10 9','n',4)],
-teach:['g',()=>R(84,22,100,68,'k',6)+R(89,27,90,58,'#1f6f54',3)+T(134,50,'go → went',13,'w')+A('trace',L('M108 66h52','y',3))+P(48,97,{c:'v',m2:'write',a2:[18,-22,34,-32]})+L('M82 61l22-10','y',3.5)],
-tell:['y',()=>P(50,97,{f:'o',c:'r',m2:'wave',a2:[16,-14,30,-22]})+P(150,97,{c:'b',a1:[-12,-12,-4,-28]})+A('pop',R(64,20,72,42,'w',14)+S_('M76 60l-4 12 16-11z','w')+book(80,30,'v'))+A('rise',star(132,72,.6))],
-think:['b',()=>P(70,97,{c:'v',a1:[-6,-10,14,-14],a2:[20,-18,8,-32]})+C(96,56,4,'w')+C(108,46,6,'w')+A('float',cloud(128,34)+A('spin',L('M140 22a9 9 0 1 1-.1 0M140 16v-4M140 46v-4M125 31h-4M159 31h-4','y',3.5)))],
-throw:['g',()=>P(56,97,{c:'r',n:8,a1:[-14,-14,-22,-4],m2:'throw',a2:[22,-30,36,-42],l1:[-12,13,-18,28],l2:[10,13,14,29]})+A('lob',ball(100,50,10,'y'))+L('M102 34q30-22 62 14','m',3).replace('stroke-width','stroke-dasharray="3 9" stroke-width')+dog(166,G0)],
-understand:['y',()=>P(100,97,{c:'g',a1:[-16,-14,-24,-30],m2:'wave',a2:[20,-20,22,-46]})+A('pop',C(100,26,0,'y')+L('M84 24l-12-5M116 24l12-5M100 18V6','y',4))+A('tick',L('M140 68l9 9 20-24','g',7))+A('float',R(34,50,26,26,'v',5)+C(47,50,7,'v'))],
-wake:['#ffe3ad',()=>sun(166,34,13)+bed(20,108)+P(66,102,{f:'o',c:'v',m1:'wave',m2:'wave',a1:[-20,-34,-28,-46],a2:[20,-34,28,-46],l1:[14,0,28,2],l2:[18,1,36,3]})+R(72,100,78,12,'b',6)+A('ringbell',C(170,100,15,'r')+C(170,100,10,'w')+L('M170 100v-6m0 6h5M160 87l-5-5M180 87l5-5','n',2.5))],
-win:['y',()=>R(68,104,64,22,'v',3)+T(100,121,'1',16,'w')+P(100,75,{c:'r',m1:'wave',m2:'wave',a1:[-18,-24,-20,-40],a2:[18,-24,24,-42]})+A('float',M('translate(124 6)',S_('M0 0h24q0 20-12 22q-12-2-12-22zM10 22h4v7h6v5H4v-5h6z','y')+L('M0 4h-6q0 11 10 11M24 4h6q0 11-10 11','y',3)))+[[34,40,'r'],[52,70,'b'],[160,60,'g'],[176,30,'v'],[24,84,'y']].map(([x,y,f],i)=>A('confetti',R(x,y,7,10,f,2),i*.3)).join('')],
-write:['b',()=>R(82,28,76,94,'w',6)+[48,64].map((y,i)=>A('trace',L(`M94 ${y}q6-8 12 0t12 0t12 0t14 0`,'b',3),i*.6)).join('')+A('trace',L('M94 82h30','b',3),1.2)+A('scribble',L('M128 80l30-34','y',9)+S_('M121 88l3-12 9 8z','k'))+P(44,97,{c:'g',a2:[18,-14,34,-18]})]
-};
-function art(b,cls=''){const s=SC[b];if(!s)return'';const bg={a:'#d8f0ff',v:'#eadfff',g:'#d7f4e4',r:'#ffe0da',y:'#fff0c4',b:'#dbe8ff'}[s[0]]||s[0];
- return`<svg class="vs ${cls}" viewBox="0 0 200 140" aria-hidden="true">${R(0,0,200,140,bg,0)}${E(100,132,120,14,'rgba(35,48,79,.10)')}${s[1]()}</svg>`}
-return{art,SC}})();
+/* ---------- منحنی‌های حرکتی ---------- */
+const EZ={l:u=>u,io:u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,o:u=>1-Math.pow(1-u,3),i:u=>u*u*u,b:u=>{const c=2.70158,v=u-1;return 1+c*v*v*v+1.70158*v*v},h:u=>u<1?0:1,sp:u=>u>=1?1:1-Math.exp(-6*u)*Math.cos(13*u),s:u=>u*u*(3-2*u),q:u=>u*u,qo:u=>1-(1-u)*(1-u)};
+function chan(entries){const m={};entries.forEach(([t,o,e])=>{for(const k in o)(m[k]=m[k]||[]).push([t,o[k],e||'io'])});for(const k in m)m[k].sort((a,b)=>a[0]-b[0]);return m}
+function ev(arr,t,str){const n=arr.length;if(n===1)return arr[0][1];let i=n-1;for(let j=0;j<n;j++){if(arr[j][0]>t){i=j-1;break}}
+ let a,b,t0,t1;if(i<0){a=arr[n-1];b=arr[0];t0=a[0]-1;t1=b[0]}else if(i===n-1){a=arr[n-1];b=arr[0];t0=a[0];t1=b[0]+1}else{a=arr[i];b=arr[i+1];t0=a[0];t1=b[0]}
+ if(str)return a[1];const u=t1>t0?Math.min(1,Math.max(0,(t-t0)/(t1-t0))):1;return a[1]+(b[1]-a[1])*EZ[a[2]](u)}
+const D0={bx:0,by:0,rot:0,sx:1,sy:1,tr:0,hd:0,a1s:10,a1e:8,a2s:10,a2e:8,l1h:0,l1k:0,l2h:0,l2k:0,sp:6,br:0,bu:0,lx:0,op:1,hR:1,hL:1,f:'h'};
+const PD={x:0,y:0,r:0,s:1,sx:1,sy:1,o:1};
+function poseAt(c,t){const p={};for(const k in D0)p[k]=c.m[k]?ev(c.m[k],t,k==='f'):(c.base[k]!==undefined?c.base[k]:D0[k]);return p}
+const mm=(A,B)=>[A[0]*B[0]+A[2]*B[1],A[1]*B[0]+A[3]*B[1],A[0]*B[2]+A[2]*B[3],A[1]*B[2]+A[3]*B[3],A[0]*B[4]+A[2]*B[5]+A[4],A[1]*B[4]+A[3]*B[5]+A[5]];
+const mT=(x,y)=>[1,0,0,1,x,y],mR=a=>{a*=Math.PI/180;const c=Math.cos(a),s=Math.sin(a);return[c,s,-s,c,0,0]},mS=(x,y)=>[x,0,0,y,0,0];
+const ap=(Mx,x,y)=>[Mx[0]*x+Mx[2]*y+Mx[4],Mx[1]*x+Mx[3]*y+Mx[5]];
+function hand(c,side,t){const p=poseAt(c,t),Lf=side==='L';let X=mm(mT(c.x+p.bx,c.y),mT(0,p.by));X=mm(X,mR(p.rot));X=mm(X,mS(c.fl*p.sx,p.sy));X=mm(X,mR(p.tr));
+ X=mm(X,mT(Lf?-6.5:6.5,-22));X=mm(X,mR(Lf?p.a1s:-p.a2s));X=mm(X,mT(0,12));X=mm(X,mR(Lf?p.a1e:-p.a2e));const[x,y]=ap(X,0,12);return{x,y,a:Math.atan2(-X[2],X[3])*180/Math.PI}}
+function headAt(c,t){const p=poseAt(c,t);let X=mm(mT(c.x+p.bx,c.y),mT(0,p.by));X=mm(X,mR(p.rot));X=mm(X,mS(c.fl*p.sx,p.sy));X=mm(X,mR(p.tr));X=mm(X,mT(0,-26.5));X=mm(X,mR(p.hd));const[x,y]=ap(X,0,-14);return{x,y}}
+const f1=n=>Math.round(n*100)/100;
+
+/* ---------- شخصیت ---------- */
+const FACE={h:['o','s'],g:['o','g'],s:['o','d'],o:['o','o'],t:['o','t'],z:['c','f'],c:['c','s'],f:['o','f'],e:['c','t']};
+function chMarkup(c,o){const id=c.id,cc=col(o.c||'b'),hair=o.h||(o.c==='r'?'#5a3324':o.c==='v'?'#3a2a1c':'#2b2440'),sk=K.s;
+ const J=(n,inner,ex='')=>`<g data-j="${id}:${n}"${ex}>${inner}</g>`;
+ const cap=(y2,f,w)=>`<path d="M0 0L0 ${y2}" stroke="${f}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
+ const shoe=(dark)=>`<ellipse cx="2.5" cy="12.6" rx="6" ry="3.6" fill="${dark?'#c4cbe0':'#fff'}" stroke="#23304f" stroke-width="1.5"/>`;
+ const leg=(k,dark)=>{const f=dark?'#161f38':'#23304f';return J('l'+k,cap(13,f,8.5)+J('l'+k+'k',cap(12,f,7.5)+shoe(dark)))};
+ const arm=(k,hold)=>J('a'+k,cap(12,cc,6.8)+J('a'+k+'e',cap(12,o.long?cc:sk,5.8)+C(0,12,3.9,'s')+(hold?`<g data-j="${id}:h${k==1?'L':'R'}" transform="translate(0 12)">${hold}</g>`:'')));
+ const eyes=J('eyes',`<g data-e="${id}|o">${C(-4.2,-15,1.9,'n')+C(4.2,-15,1.9,'n')+C(-3.6,-15.7,.6,'w')+C(4.8,-15.7,.6,'w')}</g>`)+`<g data-e="${id}|c">${L('M-7 -15q2.8 3 5.6 0M1.4 -15q2.8 3 5.6 0','n',1.6)}</g>`;
+ const mouth=`<g data-m="${id}|s">${L('M-4 -9.5q4 4 8 0','n',1.7)}</g><g data-m="${id}|g">${S_('M-5 -10.5h10q0 6.5 -5 6.5t-5 -6.5z','n')+S_('M-2.5 -5.6q2.5 -2 5 0q-2.5 1.6 -5 0z','#ee6352')}</g><g data-m="${id}|d">${L('M-4 -5.5q4 -4 8 0','n',1.7)}</g><g data-m="${id}|o">${E(0,-7,2.5,3.3,'n')}</g><g data-m="${id}|t">${J('mt',E(0,-8,3,3.4,'n'))}</g><g data-m="${id}|f">${L('M-3 -7.6h6','n',1.7)}</g>`;
+ const brows=J('bl',L('M-3.2 0h6.4','n',1.9))+J('brr',L('M-3.2 0h6.4','n',1.9));
+ const head=J('head',C(0,-14,12,'s')+S_('M-12 -15q-1 -13 12 -13t13 12q-6 -1 -9 -6q-6 6 -16 7z',hair)+E(-7.6,-8.6,2.3,1.4,'rgba(238,99,82,.42)')+E(7.6,-8.6,2.3,1.4,'rgba(238,99,82,.42)')+eyes+mouth+brows+(o.acc||''));
+ const torso=J('torso',cap(-24,cc,15.5)+head+arm(1,o.hold&&o.hold.L)+arm(2,o.hold&&o.hold.R));
+ const root=J('root',leg(1,1)+leg(2,0)+torso);
+ return J('gnd',(o.shadow===false?'':J('sh',`<ellipse cx="0" cy="0" rx="19" ry="4" fill="rgba(35,48,79,.18)"/>`))+root)}
+
+/* ---------- تولید حرکت‌های تکراری ---------- */
+const REST={l1h:0,l2h:0,l1k:0,l2k:0,by:0,tr:0,a1s:10,a2s:10,a1e:8,a2e:8};
+function WK(cyc,o={}){const{amp=22,kn=32,bob=2.2,arm=16,ae=14,lean=2.5,per=12,t0=0,t1=1,arms=1,bk=1,hs=10}=o,N=Math.round(cyc*per),out=[],rest={...REST};if(!arms){delete rest.a1s;delete rest.a2s;delete rest.a1e;delete rest.a2e}
+ if(t0>0&&o.pre!==false)out.push([Math.max(0,t0-.05),rest,'io']);
+ for(let i=0;i<N;i++){const ph=6.28318*i/per,s=Math.sin(ph),t=t0+(t1-t0)*i/N,A1=s>0?amp:amp*bk,A2=s>0?amp*bk:amp;
+  const e={l1h:s*(s>0?amp:amp*bk),l2h:-s*(s<0?amp:amp*bk),l1k:kn*Math.max(0,Math.cos(ph)),l2k:kn*Math.max(0,-Math.cos(ph)),by:-bob*Math.pow(Math.cos(ph),2)+bob*.3,tr:lean};
+  if(arms){e.a1s=hs+arm*s;e.a2s=hs+arm*s;e.a1e=ae;e.a2e=ae}out.push([t,e,'l'])}
+ if(t1<1&&o.post!==false)out.push([t1,rest,'io']);return out}
+const RUN=(cyc,o={})=>WK(cyc,{amp:40,kn:84,bob:3.6,arm:42,ae:88,lean:11,per:10,bk:.7,hs:14,...o});
+const SHK=(t0,t1,amp,n,ch='bx')=>{const out=[];for(let i=0;i<n;i++)out.push([t0+(t1-t0)*i/n,{[ch]:(i%2?-1:1)*amp},'l']);out.push([t1,{[ch]:0},'io']);return out};
+const CR=d=>{const Dd=25-d,th=Math.acos((169+144-Dd*Dd)/312),al=Math.asin(12*Math.sin(th)/Dd)*180/Math.PI,k=180-th*180/Math.PI;return{by:d,l1h:al,l2h:al,l1k:k,l2k:k}};
+/* دست دو‌بخشی: رسیدن مچ به نقطه‌ی هدف. خروجی: [شانه، آرنج] */
+function IK(cx,cy,side,tx,ty,off=0){const R_=side!=='L',sx=cx+(R_?6.5:-6.5),sy=cy-22;let dx=tx-sx,dy=ty-sy;if(!R_)dx=-dx;const d=Math.min(23.6,Math.hypot(dx,dy)),be=Math.acos(d/24)*180/Math.PI,ph=Math.atan2(dx,dy)*180/Math.PI;return[ph-be+off,2*be]}
+const FALL=(ph,y0,y1,x)=>[[0,{y:y0+(y1-y0)*ph},'l'],[1-ph-.0001,{y:y1},'l'],[1-ph,{y:y0},'l']];
+const saw=(dx,t0=0)=>[[t0,{x:0},'l'],[t0+.9999*(1-t0),{x:dx},'l']];
+
+/* ---------- ثبت صحنه ---------- */
+const TR={};
+function D(name,bg,dur,hero,fn){const T={dur,hero,chars:{},props:{},bg,name};const q={
+ ch(id,x,y,o={}){const c={id,x,y,gy:o.gy||126,fl:o.fl||1,base:o.base||{},m:chan(o.k||[])};T.chars[id]=c;return chMarkup(c,o)},
+ pr(id,html,o={}){const m=chan(o.k||[]);T.props[id]={m,px:o.px||0,py:o.py||0,osc:o.osc||null,spin:o.spin||0,base:o.base||{},hasO:!!(m.o||(o.osc&&o.osc.o)||(o.base&&o.base.o!==undefined))};return `<g data-p="${id}">${html}</g>`},
+ at(id,side,t){return hand(T.chars[id],side,t)},head(id,t){return headAt(T.chars[id],t)},
+ follow(cid,side,t0,t1,dx=0,dy=0,n=10,ro){const out=[];for(let i=0;i<=n;i++){const t=t0+(t1-t0)*i/n,h=hand(T.chars[cid],side,t),a=h.a*Math.PI/180,x=h.x+(dx*Math.cos(a)-dy*Math.sin(a)),y=h.y+(dx*Math.sin(a)+dy*Math.cos(a));const e={x:f1(x),y:f1(y)};if(ro!==undefined)e.r=f1(h.a+ro);out.push([t,e,'l'])}return out}};
+ T.html=fn(q);TR[name]=T}
+
+/* ---------- نمایش ---------- */
+function drawInst(I,t,ta){const T=I.T,J=I.j;
+ for(const id in T.chars){const c=T.chars[id],p=poseAt(c,t),g=k=>J[id+':'+k];
+  const st=(el,s)=>{if(el&&el._v!==s){el._v=s;el.setAttribute('transform',s)}};
+  const hb=Math.sin(ta*1.9+c.x)*.7;
+  st(g('gnd'),`translate(${f1(c.x+p.bx)} ${c.y})`);const gn=g('gnd');if(gn&&gn._o!==p.op){gn._o=p.op;gn.setAttribute('opacity',p.op)}
+  st(g('sh'),`translate(0 ${c.gy-c.y}) scale(${f1(Math.max(.45,Math.min(1.15,1+p.by/70)))} 1)`);
+  st(g('root'),`translate(0 ${f1(p.by)}) rotate(${f1(p.rot)}) scale(${f1(c.fl*p.sx)} ${f1(p.sy)})`);
+  st(g('l1'),`translate(-5 0) rotate(${f1(-p.l1h+p.sp)})`);st(g('l1k'),`translate(0 13) rotate(${f1(p.l1k)})`);
+  st(g('l2'),`translate(5 0) rotate(${f1(-p.l2h-p.sp)})`);st(g('l2k'),`translate(0 13) rotate(${f1(p.l2k)})`);
+  st(g('torso'),`translate(0 ${f1(-hb*.6)}) rotate(${f1(p.tr)})`);
+  st(g('head'),`translate(0 -26.5) rotate(${f1(p.hd)})`);
+  st(g('a1'),`translate(-6.5 -22) rotate(${f1(p.a1s)})`);st(g('a1e'),`translate(0 12) rotate(${f1(p.a1e)})`);
+  st(g('a2'),`translate(6.5 -22) rotate(${f1(-p.a2s)})`);st(g('a2e'),`translate(0 12) rotate(${f1(-p.a2e)})`);
+  const bph=(ta+c.x*.013)%3.9,bl=bph<.13?1-.92*Math.sin(Math.PI*bph/.13):1;
+  st(g('eyes'),`translate(${f1(p.lx)} -15) scale(1 ${f1(bl)}) translate(0 15)`);
+  st(g('bl'),`translate(-4.2 ${f1(-21-p.bu*3)}) rotate(${f1(p.br*17)})`);st(g('brr'),`translate(4.2 ${f1(-21-p.bu*3)}) rotate(${f1(-p.br*17)})`);
+  st(g('mt'),`translate(0 -8) scale(1 ${f1(.4+.6*Math.abs(Math.sin(ta*11)))}) translate(0 8)`);
+  const fe=FACE[p.f]||FACE.h,fm=I.fm[id],fe_=I.fe[id];if(fe_)for(const k in fe_){const d=k===fe[0]?null:'none';if(fe_[k]._d!==d){fe_[k]._d=d;d?fe_[k].setAttribute('display',d):fe_[k].removeAttribute('display')}}
+  if(fm)for(const k in fm){const d=k===fe[1]?null:'none';if(fm[k]._d!==d){fm[k]._d=d;d?fm[k].setAttribute('display',d):fm[k].removeAttribute('display')}}
+  const hr=g('hR'),hl=g('hL');if(hr&&hr._o!==p.hR){hr._o=p.hR;hr.setAttribute('opacity',p.hR)}if(hl&&hl._o!==p.hL){hl._o=p.hL;hl.setAttribute('opacity',p.hL)}}
+ for(const id in T.props){const P=T.props[id],el=I.p[id];if(!el)continue;const v={};for(const k in PD)v[k]=P.m[k]?ev(P.m[k],t):(P.base[k]!==undefined?P.base[k]:PD[k]);
+  if(P.osc)for(const k in P.osc){const[a,cy,ph]=P.osc[k];v[k]+=a*Math.sin(6.28318*(cy*t+(ph||0)))}
+  if(P.spin)v.r+=360*P.spin*t;
+  const s=`translate(${f1(P.px+v.x)} ${f1(P.py+v.y)}) rotate(${f1(v.r)}) scale(${f1(v.s*v.sx)} ${f1(v.s*v.sy)}) translate(${-P.px} ${-P.py})`;
+  if(el._v!==s){el._v=s;el.setAttribute('transform',s)}
+  if(P.hasO){const o=f1(Math.max(0,Math.min(1,v.o)));if(el._o!==o){el._o=o;el.setAttribute('opacity',o)}}}}
+function drawAt(svg,tn){const I=init(svg);if(I)drawInst(I,tn,tn*I.T.dur)}
+
+/* ---------- ثبت نمونه‌ها و حلقه‌ی اجرا ---------- */
+const live=new Set(),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let raf=0;
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.target._I)e.target._I.vis=e.isIntersecting}),{rootMargin:'80px'}):null;
+function init(svg){if(svg._I)return svg._I;const T=TR[svg.dataset.s];if(!T)return null;const I={svg,T,j:{},p:{},fe:{},fm:{},vis:true,t0:performance.now(),chk:0,pause:false};
+ svg.querySelectorAll('[data-j]').forEach(e=>I.j[e.dataset.j]=e);svg.querySelectorAll('[data-p]').forEach(e=>I.p[e.dataset.p]=e);
+ svg.querySelectorAll('[data-e]').forEach(e=>{const[a,b]=e.dataset.e.split('|');(I.fe[a]=I.fe[a]||{})[b]=e});svg.querySelectorAll('[data-m]').forEach(e=>{const[a,b]=e.dataset.m.split('|');(I.fm[a]=I.fm[a]||{})[b]=e});
+ svg._I=I;drawInst(I,T.hero,T.hero*T.dur+.7);
+ if(!svg.classList.contains('live')||calm)return I;live.add(I);if(io)io.observe(svg);if(!raf)raf=requestAnimationFrame(loop);return I}
+function loop(now){raf=0;if(!live.size)return;for(const I of live){if(!I.svg.isConnected){live.delete(I);if(io)io.unobserve(I.svg);continue}
+  if(!I.vis||document.hidden)continue;if(now-I.chk>250){I.chk=now;I.pause=!I.svg.getClientRects().length||!!(I.svg.closest('.fk')&&!I.svg.closest('.fp'))}
+  if(I.pause)continue;const ta=(now-I.t0)/1000;drawInst(I,(ta/I.T.dur)%1,ta)}
+ raf=requestAnimationFrame(loop)}
+const scan=n=>{if(n.nodeType!==1)return;if(n.matches&&n.matches('svg.vs[data-s]'))init(n);if(n.querySelectorAll)n.querySelectorAll('svg.vs[data-s]').forEach(init)};
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(scan))).observe(document.documentElement,{childList:true,subtree:true});
+setTimeout(()=>scan(document.body),0);
+
+function art(b,cls=''){const T=TR[b];if(!T)return'';const bg=bgOf[T.bg]||T.bg;
+ return`<svg class="vs ${cls.includes('st')?'':'live '}${cls}" data-s="${b}" viewBox="0 0 200 140" aria-hidden="true">${R(0,0,200,140,bg,0)}${E(100,132,120,14,'rgba(35,48,79,.10)')}${T.html}</svg>`}
+/* مسیر افقیِ بی‌درز: از x0 تا خارج صفحه و برگشت از سمت دیگر */
+const LX=(x0,y,span=300,lo=-70,hi=230,extra={})=>{const tw=(x0-lo)/span;return[[0,{x:x0,y,...extra},'l'],[tw,{x:lo},'l'],[tw+.0001,{x:hi},'l'],[.9999,{x:x0}]]};
+/* ===== دسته‌ی ۱: صحنه‌های آزمایشی ===== */
+const HB=(a=14)=>`<g>${R(-7,-6,14,12,'k',2)+R(-1.5,-6,3,12,'y',0)+L('M0 -6q-5-7-6-2M0 -6q5-7 6-2','r',2)}</g>`;
+D('be','a',3.2,.34,q=>{
+ const p=q.ch('p',100,97,{c:'b',k:[
+  [0,{by:0,a1s:10,a2s:10,a1e:8,a2e:8,f:'h',hd:0}],
+  [.08,{...CR(6),a1s:2,a2s:2,f:'h'},'o'],
+  [.2,{by:-7,l1h:0,l2h:0,l1k:0,l2k:0,a1s:150,a2s:150,a1e:25,a2e:25,f:'g',hd:-4},'b'],
+  [.36,{by:0,a1s:128,a2s:128,hd:3},'io'],
+  [.52,{by:-1,hd:-3},'io'],[.72,{by:0,a1s:125,a2s:125,hd:0}],
+  [.9,{by:0,a1s:10,a2s:10,a1e:8,a2e:8,f:'h',hd:0}]]});
+ return q.pr('bub',M('translate(124 22)',bubbleM(58,30,'I am')),{px:140,py:52,k:[[.17,{s:0,o:0},'b'],[.3,{s:1,o:1},'io'],[.74,{s:1,o:1},'i'],[.84,{s:.7,o:0},'io']]})
+ +p+q.pr('s1',star(48,40,1.2),{px:48,py:40,osc:{r:[25,1,0],s:[.25,2,0]},base:{}})+q.pr('s2',star(154,60,.8,'v'),{px:154,py:60,osc:{r:[-30,1,.3],s:[.3,2,.5]}})}) ;
+D('begin','g',3.2,.6,q=>{
+ const cr={...CR(12),tr:26,a1s:30,a2s:-8,a1e:10,a2e:10};
+ const p=q.ch('p',112,97,{c:'g',k:[
+  [0,{...cr,f:'f',hd:-12}],[.2,{...cr,f:'f'},'io'],[.27,{...CR(4),tr:18,f:'g'},'o'],
+  ...RUN(4,{t0:.3,t1:.86,pre:false,post:false}),
+  [.94,{...cr,f:'f',hd:-12},'io']]});
+ return L('M30 126V34','n',4)+q.pr('flag',S_('M32 36q18-8 34 0t30 0v30q-14 8-30 0t-34 0z','g')+TX(63,57,'GO!',15,'w'),{px:32,py:36,osc:{r:[3,3,0],sy:[.05,3,.2]},k:[[0,{sx:1}],[.22,{sx:1},'b'],[.28,{sx:1.12},'io'],[.5,{sx:1}]]})
+ +p+q.pr('ln',L('M70 82h-22M64 94h-30M72 70h-18','m',3),{px:0,py:0,k:[[0,{o:0}],[.3,{o:0},'io'],[.4,{o:1},'io'],[.84,{o:1},'io'],[.9,{o:0},'io']]})+q.pr('tk',L('M10 129h16M60 129h16M110 129h16M160 129h16M210 129h16','m',3),{k:[[0,{x:0},'l'],[.9999,{x:-50},'l']]})}) ;
+D('go','g',3.4,.4,q=>{
+ const p=q.ch('p',52,97,{c:'g',k:[
+  [0,{op:1,bx:0}],[.68,{op:1},'l'],[.7,{bx:88},'l'],[.76,{op:0},'l'],[.9,{op:0,bx:88}],[.94,{bx:0,op:0},'l'],[1,{op:1}],
+  ...WK(3,{t0:.06,t1:.72}),
+  [.7,{f:'h'}]]});
+ return R(152,52,30,74,'k',3)+R(157,57,20,69,'#ffe9a8',2)+q.pr('door',R(157,57,20,69,'#8a5a38',2)+C(163,92,2.5,'y'),{px:157,py:57,k:[[0,{sx:1}],[.5,{sx:1},'io'],[.62,{sx:.18},'o'],[.8,{sx:.18},'io'],[.92,{sx:1},'o']]})
+ +p+q.pr('arr',L('M112 40h26m-8-8l8 8-8 8','n',4),{osc:{x:[4,3,0]}})}) ;
+D('throw','g',3.6,.34,q=>{
+ const ball=ballM(7,'y');
+ const rel=.34;
+ const dogK=[[0,{x:166,y:126},'l'],[.4,{x:166,y:126},'io'],[.52,{x:140,y:126},'io'],[.6,{x:128,y:126},'io'],[.7,{x:128,y:126},'io'],[.86,{x:166,y:126},'io']];
+ const p=q.ch('p',56,97,{c:'r',hold:{R:`<g>${ballM(6.5,'y')}</g>`},k:[
+  [0,{f:'h',tr:0,a2s:10,a2e:8,hR:1,lx:0}],
+  [.1,{tr:-9,a2s:-30,a2e:100,hd:-4,l1h:-8,l2h:10,f:'f'},'o'],
+  [.2,{tr:-14,a2s:-45,a2e:105,l1h:-14,l2h:14},'io'],
+  [.3,{tr:12,a2s:110,a2e:20,l1h:12,l2h:-6,hd:6},'i'],
+  [rel,{tr:14,a2s:150,a2e:5,f:'g'},'o'],[rel,{hR:0},'h'],
+  [.46,{tr:16,a2s:130,a2e:8,l1h:14,l2h:-10,hd:4},'io'],
+  [.7,{tr:4,a2s:40,a2e:20,l1h:2,l2h:0,hd:0,f:'g'},'io'],
+  [.86,{tr:0,a2s:10,a2e:8,hd:0,l1h:0,l2h:0,f:'h'},'io'],[.94,{hR:1},'h']]});
+ const h0=q.at('p','R',rel);const bk=[[0,{o:0}],[rel-.001,{o:0},'h']];
+ const x0=h0.x,y0=h0.y,x1=136,y1=116,N=12;for(let i=0;i<=N;i++){const u=i/N;bk.push([rel+.002+(.5-rel)*u,{o:1,x:f1(x0+(x1-x0)*u),y:f1(y0+(y1-y0)*u-62*Math.sin(Math.PI*u)),r:u*500},'l'])}
+ bk.push([.56,{x:132,y:117,r:540,o:1},'o'],[.6,{x:128,y:122,r:560,o:1},'io'],[.66,{x:128,y:108,o:1},'io'],[.7,{x:128,y:108,o:1},'l'],[.86,{x:166,y:108,o:1},'l'],[.9,{o:0},'io']);
+ const dog=E(0,-13,18,11,'k')+R(-14,-8,5,9,'k',2)+R(8,-8,5,9,'k',2)+q.pr('hd',C(-18,-24,10,'k')+E(-25,-29,4,8,'n')+C(-20,-26,1.8,'n')+C(-27,-21,2.5,'n'),{px:-14,py:-16,osc:{r:[5,3,0]},k:[[0,{r:0}],[.34,{r:0},'io'],[.4,{r:-14},'o'],[.5,{r:0},'io']]})+q.pr('tail',L('M17 -18q9-4 8-13','k',5),{px:17,py:-18,osc:{r:[22,6,0]}});
+ return tableM(0,0,0).slice(0,0)+q.pr('dog',dog,{k:dogK,osc:{y:[0,1,0]}})+p+q.pr('ball',ball,{px:0,py:0,k:bk,base:{}})+L('M96 126h0','m',1)}) ;
+D('give','r',3.4,.62,q=>{
+ const gift=HB();
+ const A=q.ch('A',72,97,{c:'b',hold:{R:gift},k:[
+  [0,{f:'h',a2s:10,a2e:8,hR:1,tr:0}],[.14,{a2s:10,tr:2},'io'],[.3,{a2s:88,a2e:6,tr:6,f:'g'},'b'],[.5,{hR:0},'h'],[.64,{a2s:30,a2e:10,tr:0},'io'],[.86,{a2s:10,a2e:8,f:'h'},'io'],[.95,{hR:1},'h']]});
+ const B=q.ch('B',128,97,{c:'v',fl:-1,hold:{R:gift},k:[
+  [0,{f:'f',a2s:10,a2e:8,hR:0,hd:10}],[.22,{f:'o',hd:0,bu:1},'io'],[.4,{a2s:88,a2e:8,f:'g',bu:0},'b'],[.5,{hR:1},'h'],[.66,{a2s:35,a2e:110,tr:-3,f:'g'},'io'],[.9,{a2s:10,a2e:8,hR:0,tr:0,f:'h'},'io'],[.92,{hR:0},'h']]});
+ return A+B+q.pr('hrt',heart(100,52,1.3),{px:100,py:52,k:[[0,{s:0,o:0}],[.58,{s:0,o:0},'b'],[.7,{s:1,o:1},'io'],[.86,{s:1,o:1},'i'],[.95,{s:1,o:0},'io'],[.99,{s:0,o:0}]],osc:{y:[0,1,0]}})
+ +q.pr('hrt2',heart(86,60,.7),{px:86,py:60,k:[[0,{o:0}],[.66,{o:0},'io'],[.76,{o:1,y:-4},'io'],[.95,{o:0,y:-16},'io']]})}) ;
+D('sit','y',3.8,.6,q=>{
+ const SIT={by:13,l1h:88,l2h:88,l1k:88,l2k:88};
+ const p=q.ch('p',92,97,{c:'b',k:[
+  [0,{by:0,l1h:0,l2h:0,l1k:0,l2k:0,tr:0,f:'h',a1s:10,a2s:10}],[.1,{tr:-3,f:'h'},'io'],
+  [.2,{...CR(5),tr:14},'io'],[.34,{...SIT,tr:14,a1s:20,a2s:20},'io'],[.4,{by:14,tr:8},'o'],[.46,{by:13,tr:0},'sp'],
+  [.55,{f:'c',tr:-3,hd:4},'io'],[.7,{tr:0,hd:-3,l2k:80,f:'h'},'io'],[.78,{l2k:90,hd:0},'io'],
+  [.84,{...SIT,tr:14,a1s:30,a2s:30},'io'],[.92,{...CR(5),tr:12,l1k:CR(5).l1k},'io'],[.99,{by:0,l1h:0,l2h:0,l1k:0,l2k:0,tr:0,a1s:10,a2s:10},'io']]});
+ return R(70,82,5,36,'k',2)+R(72,113,38,5,'k',2)+R(76,118,5,8,'k',1)+R(102,118,5,8,'k',1)+p
+ +R(144,106,24,20,'r',3)+q.pr('pl',L('M156 106V86m0 10q-10-2-10-12m10 6q10-2 10-12','g',4),{px:156,py:106,osc:{r:[5,2,0]}})
+ +q.pr('nt',TX(0,0,'♪',18,'v'),{px:0,py:0,k:[[0,{x:132,y:70,o:0}],[.5,{x:132,y:70,o:0},'io'],[.62,{x:132,y:66,o:1},'io'],[.84,{x:138,y:46,o:0},'io']]})}) ;
+D('win','y',3,.3,q=>{
+ const TRO=`<g transform="translate(0 -14)">${S_('M-9 -14h18q0 17-9 19q-9-2-9-19zM-2 5h4v7h6v4h-16v-4h6z','y')+L('M-9 -10h-6q0 10 8 10M9 -10h6q0 10 -8 10','y',2.5)}</g>`;
+ const hop=t0=>[[t0,{...CR(9),a1s:18,a2s:18,a1e:30,a2e:30,tr:6,f:'h'},'o'],[t0+.08,{...CR(10),tr:8},'o'],[t0+.18,{by:-15,l1h:0,l2h:0,l1k:0,l2k:0,a1s:165,a2s:165,a1e:10,a2e:10,tr:-2,f:'g',sy:1.07,sx:.95},'o'],[t0+.3,{by:-12,sy:1,sx:1},'io'],[t0+.42,{by:5,l1h:8,l2h:8,l1k:16,l2k:16,sy:.93,sx:1.07,tr:4},'i'],[t0+.5,{...CR(9),sy:1,sx:1,tr:6},'o']];
+ const p=q.ch('p',100,75,{c:'r',gy:104,hold:{R:TRO},k:hop(0).concat(hop(.5))});
+ let cf='';const cc=['r','b','g','v','y'];for(let i=0;i<10;i++){const x=14+i*18.5,ph=(i*.37)%1||.2;cf+=q.pr('c'+i,R(-3,-5,6,10,cc[i%5],2),{px:0,py:0,spin:1+i%3,k:FALL(ph,-10,140).map(([t,o,e])=>[t,{...o,x}, e])})}
+ return cf+R(68,104,64,22,'v',3)+TX(100,121,'1',16,'w')+p+q.pr('s1',star(34,44,1),{px:34,py:44,osc:{r:[30,1,0],s:[.3,2,0]}})+q.pr('s2',star(166,36,.8,'r'),{px:166,py:36,osc:{r:[-30,1,.5],s:[.3,2,.4]}})}) ;
+D('write','b',3.6,.5,q=>{
+ const pen=`<g>${R(-1.6,-3,3.2,14,'y',1)+S_('M-1.6 11l1.6 4 1.6-4z','n')}</g>`;
+ const sh=a=>[a,{}];
+ const p=q.ch('p',64,97,{c:'g',hold:{R:pen},k:[
+  [0,{a2s:70,a2e:60,tr:6,hd:6,f:'h'}],
+  [.1,{a2s:70,a2e:62,lx:1.2},'io'],[.2,{a2s:74,a2e:58},'io'],[.3,{a2s:80,a2e:62},'io'],[.4,{a2s:86,a2e:58},'io'],[.5,{a2s:92,a2e:60,lx:1.5},'io'],
+  [.56,{a2s:70,a2e:62,lx:0},'io'],[.66,{a2s:76,a2e:70},'io'],[.76,{a2s:82,a2e:66},'io'],[.86,{a2s:92,a2e:70,lx:1.5},'io'],[.94,{a2s:66,a2e:60,lx:0,hd:6},'io']]});
+ return R(100,28,74,94,'w',6)+L('M108 50q6-8 12 0t12 0t12 0t14 0','b',3)+L('M108 66q6-8 12 0t12 0','b',3)+L('M108 82q6-8 12 0t12 0t12 0t14 0','b',3)
+ +q.pr('cv1',R(104,38,66,18,'w',0),{px:170,py:0,k:[[0,{sx:1}],[.1,{sx:1},'io'],[.5,{sx:0},'l'],[.52,{sx:0},'io'],[.94,{sx:0}],[.97,{sx:1},'l']]})
+ +q.pr('cv2',R(104,54,66,40,'w',0),{px:170,py:0,k:[[0,{sx:1}],[.56,{sx:1},'io'],[.86,{sx:0},'io'],[.94,{sx:0},'io'],[.97,{sx:1},'l']]})+p}) ;
+/* ===== دسته‌ی ۲: be … drink ===== */
+const NOD=(t0,a=8)=>[[t0,{hd:0},'io'],[t0+.05,{hd:a},'io'],[t0+.1,{hd:0},'io']];
+const HLD=(t0,t1,o)=>[[t0,o,'io'],[t1,o,'io']];
+const wing=(c)=>S_('M0 -2C-8 -22 -28 -20 -24 -4C-22 5 -8 4 0 -2z',c)+S_('M0 0C-15 2 -21 15 -13 19C-6 21 0 11 0 3z','r');
+D('become','v',4.2,.84,q=>{
+ const seg=[0,1,2,3,4].map(i=>q.pr('sg'+i,C(40+i*9,101,6.2,i?'g':'#2f7d4f')+(i===4?C(-0,0,0,'g'):''),{osc:{y:[3,2,-i*.11],sy:[.07,2,-i*.11]}})).join('');
+ const eyes=C(80,99,1.6,'w')+C(80,99,.8,'n');
+ return E(100,123,70,5,'#7bc48f')
+ +q.pr('cat',seg+q.pr('ey',eyes,{osc:{y:[3,2,-.44]}}),{k:[[0,{x:0,o:1,s:1},'l'],[.3,{x:70,o:1,s:1},'io'],[.36,{x:70,o:1,s:.5,y:0},'io'],[.4,{x:70,o:0,s:.2},'io'],[.99,{x:0,o:0}],[1,{x:0,o:1}]],px:110,py:104})
+ +q.pr('cc',E(0,0,11,17,'#8fcf9f')+L('M-9 -7h18M-10 0h20M-9 7h18','#5ea36f',1.8)+L('M0 -17v-8','k',2),{px:0,py:17,k:[[0,{x:112,y:100,s:0,o:0}],[.34,{x:112,y:100,s:0,o:0},'b'],[.42,{x:112,y:100,s:1,o:1},'io'],[.5,{r:0}],[.54,{r:-6},'io'],[.58,{r:6},'io'],[.62,{r:-5},'io'],[.66,{r:5},'io'],[.7,{r:0,sx:1.15,o:1},'io'],[.74,{sx:1.3,o:0,r:0},'io'],[.99,{o:0,s:0}]]})
+ +q.pr('glow',C(0,0,26,'rgba(255,230,120,.55)'),{px:0,py:0,k:[[0,{x:112,y:90,s:0,o:0}],[.68,{s:.3,o:0},'o'],[.76,{s:1.3,o:.9},'io'],[.9,{s:1.8,o:0},'io']]})
+ +q.pr('bf',q.pr('fl',M('translate(0 0)',wing('v'))+M('scale(-1 1)',wing('v'))+R(-1.5,-9,3,18,'n',1.5)+L('M-1 -9q-3-6-6-6M1 -9q3-6 6-6','n',1.4),{px:0,py:0,osc:{sx:[.45,7,0]},base:{sx:.55}}),{px:0,py:0,k:[[0,{x:112,y:90,s:0,o:0}],[.7,{x:112,y:92,s:.2,o:0},'o'],[.76,{x:112,y:90,s:.9,o:1},'b'],[.86,{x:122,y:70,s:1,o:1},'io'],[.95,{x:150,y:40,s:1,o:1},'io'],[.99,{x:160,y:30,s:1,o:0},'io']],osc:{r:[6,2,0]}})}) ;
+D('bite','r',3.4,.42,q=>{
+ const hc=IK(60,97,'R',82,96);
+ const p=q.ch('p',60,97,{c:'v',k:[
+  [0,{f:'h',a2s:hc[0]*.6,a2e:hc[1]*.6,tr:0,lx:1}],[.16,{a2s:hc[0],a2e:hc[1],f:'h',lx:1.4},'io'],[.3,{a2s:hc[0],a2e:hc[1],f:'h'},'io'],
+  [.34,{a2s:118,a2e:70,tr:-9,by:-6,f:'o',bu:1,hd:-6,br:-.8},'o'],[.5,{a2s:110,a2e:75,by:0,tr:-6,f:'s',bu:0,br:-.8},'io'],
+  ...SHK(.5,.72,5,6,'a2e').map(([t,o,e])=>[t,{a2e:75+o.a2e},e]),
+  [.8,{a2s:30,a2e:30,tr:0,f:'s',br:-.4,hd:0},'io'],[.92,{a2s:10,a2e:8,f:'h',br:0},'io']]});
+ const dog=q.pr('dh',C(-18,-24,10,'k')+S_('M-26 -25q-6 1-6 5q2 4 8 2z','k')+E(-25,-29,4,8,'n')+C(-20,-26,1.8,'n')+C(-31,-22,2.2,'n'),{px:-12,py:-18,k:[[0,{r:0}],[.28,{r:0},'io'],[.32,{r:-22},'o'],[.4,{r:-8},'io'],[.5,{r:0},'io'],[.62,{r:14},'io'],[.9,{r:0},'io']]})+E(0,-13,18,11,'k')+R(-14,-8,5,9,'k',2)+R(8,-8,5,9,'k',2)+q.pr('tl',L('M17 -18q9-4 8-13','k',5),{px:17,py:-18,osc:{r:[22,6,0]}});
+ return p+q.pr('dog',dog,{k:[[0,{x:176,y:126},'l'],[.08,{x:176,y:126},'io'],[.3,{x:106,y:122},'io'],[.34,{x:104,y:118},'o'],[.4,{x:106,y:122},'io'],[.52,{x:106,y:122},'io'],[.66,{x:150,y:126},'io'],[.8,{x:176,y:126},'io']],osc:{y:[1.2,10,0]}})
+ +q.pr('boom',star(0,0,2,'y')+star(0,0,1.2,'r'),{px:0,py:0,k:[[0,{x:90,y:96,s:0,o:0}],[.33,{x:90,y:96,s:0,o:0},'b'],[.38,{x:90,y:92,s:1.1,o:1},'io'],[.55,{x:90,y:90,s:1.3,o:0},'io']],osc:{r:[10,3,0]}})
+ +q.pr('ouch',R(0,0,52,24,'w',10)+S_('M10 22l-4 9 14-8z','w')+TX(26,17,'OUCH',13,'r'),{px:26,py:22,k:[[0,{x:70,y:28,s:0,o:0}],[.34,{x:70,y:28,s:0,o:0},'b'],[.4,{x:70,y:28,s:1,o:1},'io'],[.72,{x:70,y:28,s:1,o:1},'i'],[.82,{x:70,y:28,s:.6,o:0},'io']]})}) ;
+D('bleed','r',3.8,.6,q=>{
+ const SIT={by:13,l1h:88,l2h:88,l1k:88,l2k:88};
+ const p=q.ch('p',74,97,{c:'g',k:[
+  [0,{...SIT,f:'f',tr:0,hd:0}],[.16,{...SIT,tr:4,f:'f'},'io'],[.26,{...SIT,tr:24,hd:20,f:'s',br:-.9,lx:0},'o'],[.34,{...SIT,tr:22,hd:16,f:'s',br:-.9},'io'],
+  [.62,{...SIT,tr:14,hd:10,f:'s',br:-.5},'io'],[.7,{...SIT,tr:6,hd:0,f:'g',br:0},'o'],[.9,{...SIT,tr:0,hd:0,f:'h'},'io']]});
+ const dr=i=>q.pr('d'+i,S_('M0 -5q5 8 0 11q-5-3 0-11z','r'),{k:[[0,{x:90,y:114,o:0,sy:.6}],[.3+i*.09,{x:90,y:114,o:0,sy:.6},'q'],[.31+i*.09,{x:90,y:114,o:1,sy:.8},'i'],[.4+i*.09,{x:90,y:124,o:1,sy:1.2},'i'],[.42+i*.09,{x:90,y:124,o:0},'io']]});
+ return R(54,82,5,36,'k',2)+R(56,113,40,5,'k',2)+R(60,118,5,8,'k',1)+R(88,118,5,8,'k',1)+p+C(87,108,3.4,'#c44')+dr(0)+dr(1)+dr(2)
+ +q.pr('bd',R(-8,-4,16,8,'#f3c59a',2)+R(-3,-4,6,8,'#e8ae7c',0),{px:0,py:0,k:[[0,{x:150,y:100,r:-30,s:1,o:0}],[.5,{x:150,y:100,r:-30,o:0,s:1},'o'],[.54,{x:150,y:100,r:-30,o:1},'o'],[.64,{x:88,y:108,r:-12,o:1,s:1.3},'io'],[.7,{x:87,y:108,r:-12,s:1,o:1},'sp'],[.9,{x:87,y:108,r:-12,o:1,s:1},'i'],[.96,{o:0}]]})
+ +q.pr('sp',star(87,108,.9,'y'),{px:87,py:108,k:[[0,{o:0,s:0}],[.68,{o:0,s:0},'b'],[.74,{o:1,s:1.1},'io'],[.86,{o:0,s:1.4},'io']]})}) ;
+D('blow','a',3.4,.5,q=>{
+ const seeds=[0,1,2,3,4,5].map(i=>{const a=i*60,x0=138+Math.cos(a*Math.PI/180)*9,y0=62+Math.sin(a*Math.PI/180)*9,t=.4+i*.03;
+  return q.pr('sd'+i,L('M0 0l5 -7','n',1)+C(5,-7,2,'w')+L('M5 -9v-4M3 -8l-3-3M7 -8l3-3','m',1),{px:0,py:0,k:[[0,{x:x0,y:y0,o:1,r:a},'l'],[t,{x:x0,y:y0,o:1,r:a},'o'],[t+.35,{x:x0+60+i*8,y:y0-30-i*7,o:0,r:a+180},'o'],[.9,{x:x0,y:y0,o:0,r:a},'l'],[.96,{x:x0,y:y0,o:1,r:a},'io']]})}).join('');
+ const gust=i=>q.pr('g'+i,L(`M0 0h${26+i*6}q8 0 8 -6t-8 -5`,'b',3.2),{px:0,py:0,k:[[0,{x:68,y:50+i*8,o:0,sx:.2},'l'],[.34+i*.03,{x:68,y:50+i*8,o:0,sx:.2},'o'],[.4+i*.03,{x:80,y:50+i*8,o:.9,sx:1},'io'],[.62+i*.03,{x:118,y:50+i*8,o:0,sx:1.1},'io'],[.99,{o:0,sx:.2}]]});
+ const p=q.ch('p',50,97,{c:'r',k:[
+  [0,{f:'h',tr:0}],[.16,{tr:-9,a1s:26,a2s:26,f:'f'},'o'],[.3,{tr:-11,a1s:34,a2s:34,f:'f'},'io'],[.4,{tr:11,a1s:8,a2s:8,f:'o',hd:6},'i'],[.62,{tr:9,f:'o',hd:5},'io'],[.7,{tr:0,hd:0,f:'g',a1s:10,a2s:10},'io'],[.88,{f:'h'},'io']]});
+ return R(136,60,3,66,'g',1.5)+L('M137 90q-14-2-16-12M138 100q12-4 14-12','g',3)+p+q.pr('dn',C(0,0,10,'#fffbe9')+C(-4,-2,2,'m')+C(3,3,2,'m'),{px:0,py:0,k:[[0,{x:138,y:62,o:1}],[.44,{x:138,y:62,o:1},'io'],[.6,{o:0},'io'],[.9,{o:0}],[.96,{o:1}]]})+seeds+gust(0)+gust(1)+gust(2)}) ;
+D('break','r',3.4,.42,q=>{
+ const lp=S_('M72 56h24l-8 14 9 10-7 16H78q-14-14-6-40z','b'),rp=S_('M101 56h25q8 26-6 40H93l8-16-9-10z','b');
+ const fall=[[0,{y:-80,o:0},'l'],[.06,{y:-80,o:1},'i'],[.3,{y:0,o:1},'i']];
+ const sh=i=>{const a=[-1,1][i%2],d=[16,28,10,24][i%4];return q.pr('sh'+i,S_('M0 0l5 2-2 5z','b'),{px:0,py:0,k:[[0,{x:98,y:92,o:0}],[.3,{x:98,y:92,o:0},'o'],[.31,{x:98,y:92,o:1,r:0},'o'],[.4,{x:98+a*d,y:70-i*4,o:1,r:a*200},'io'],[.52,{x:98+a*(d+12),y:94,o:1,r:a*360},'i'],[.8,{x:98+a*(d+12),y:94,o:1},'io'],[.9,{o:0},'io'],[.99,{o:0}]]})};
+ return tableM(46,96,108)
+ +q.pr('L',lp,{px:84,py:96,k:[...fall.slice(0,2),[.3,{y:0,o:1,r:0,x:0},'o'],[.36,{y:-2,r:-10,x:-3},'o'],[.5,{y:0,r:-34,x:-9},'i'],[.56,{y:0,r:-30,x:-9},'io'],[.8,{y:0,r:-30,x:-9,o:1},'io'],[.9,{o:0,r:-30,x:-9},'io'],[.97,{o:0,y:-80,r:0,x:0}]]})
+ +q.pr('R',rp,{px:113,py:96,k:[...fall.slice(0,2),[.3,{y:0,o:1,r:0,x:0},'o'],[.36,{y:-2,r:10,x:3},'o'],[.5,{y:0,r:36,x:10},'i'],[.56,{y:0,r:32,x:10},'io'],[.8,{y:0,r:32,x:10,o:1},'io'],[.9,{o:0,r:32,x:10},'io'],[.97,{o:0,y:-80,r:0,x:0}]]})
+ +[0,1,2,3,4,5].map(sh).join('')+q.pr('bam',star(0,0,2.2,'y'),{px:0,py:0,k:[[0,{x:98,y:80,s:0,o:0}],[.3,{s:0,o:0},'b'],[.35,{x:98,y:80,s:1,o:1},'o'],[.5,{x:98,y:80,s:1.4,o:0},'io']],osc:{r:[8,2,0]}})
+ +q.pr('s2',star(58,62,.7,'r'),{px:58,py:62,k:[[0,{o:0,s:0}],[.33,{o:0,s:0},'b'],[.4,{o:1,s:1},'io'],[.6,{o:0,s:.4},'io']]})+q.pr('s3',star(146,60,.8,'r'),{px:146,py:60,k:[[0,{o:0,s:0}],[.34,{o:0,s:0},'b'],[.42,{o:1,s:1},'io'],[.62,{o:0,s:.4},'io']]})}) ;
+D('bring','y',3.4,.3,q=>{
+ const bag=q.pr('bw',bagM('v').replace(/<\/?g>/g,''),{px:0,py:-13,osc:{r:[14,3,0]},base:{s:.7}});
+ const p=q.ch('p',90,97,{c:'b',hold:{R:`<g transform="translate(0 12)">${bag}</g>`},k:[...WK(3,{arm:14,ae:16,t0:0,t1:1,pre:false,post:false}),[0,{f:'g',a2e:30}]]});
+ const trees=[20,120,220].map(x=>tree(x,126,.62)).join('');
+ return q.pr('tr',trees,{k:saw(-100)})+q.pr('tk',L('M10 130h18M60 130h18M110 130h18M160 130h18M210 130h18','m',3),{k:saw(-50)})+p
+ +q.pr('ar',L('M152 40h24m-8-8l8 8-8 8','n',4),{osc:{x:[5,3,0]}})}) ;
+D('broadcast','v',3.6,.5,q=>{
+ const ring=d=>q.pr('rg'+d,`<circle r="10" fill="none" stroke="${col('r')}" stroke-width="3"/>`,{px:0,py:0,k:[[0,{x:118,y:44,s:.4,o:0}],[d,{x:118,y:44,s:.4,o:1},'o'],[d+.3,{x:118,y:44,s:3.2,o:0},'o'],[d+.31,{x:118,y:44,s:.4,o:0},'l']].sort((a,b)=>a[0]-b[0])});
+ const dot=d=>q.pr('dt'+d,C(0,0,3,'y'),{k:[[0,{x:118,y:44,o:0}],[d,{x:118,y:44,o:0},'io'],[d+.05,{x:112,y:44,o:1},'io'],[d+.28,{x:56,y:78,o:1},'io'],[d+.32,{x:48,y:86,o:0},'io'],[d+.33,{o:0}]].sort((a,b)=>a[0]-b[0])});
+ return L('M106 126L118 50L130 126M110 108h16M114 88h8','n',4)+q.pr('lt',C(118,46,6,'r'),{px:118,py:46,osc:{o:[.5,3,0],s:[.15,3,0]}})
+ +ring(0)+ring(.32)+ring(.64)+dot(.05)+dot(.37)+dot(.69)
+ +R(20,76,52,38,'n',5)+R(25,81,42,26,'#1f3b66',2)
+ +q.pr('s1',R(25,81,42,26,'#7bd',2),{k:[[0,{o:.2}],[.3,{o:.9},'h'],[.34,{o:.3},'h'],[.62,{o:.9},'h'],[.67,{o:.2},'h']]})
+ +q.pr('pl',S_('M39 86l14 8-14 8z','w'),{px:46,py:94,osc:{s:[.12,3,0]}})+R(40,114,12,6,'n',0)+R(30,120,32,6,'n',3)}) ;
+D('build','y',3.2,.3,q=>{
+ const ham=`<g>${R(-1.6,0,3.2,16,'k',1)+R(-7,14,14,7,'n',2)}</g>`;
+ const hat=`<g>${S_('M-13 -22q0 -14 13 -14t13 14z','y')+R(-15,-23,30,4.5,'y',2)}</g>`;
+ const hit=t=>[[t-.14,{a2s:22,a2e:20,tr:2},'o'],[t,{a2s:168,a2e:30,tr:-5},'io'],[t+.07,{a2s:168,a2e:30,tr:-5},'i'],[t+.12,{a2s:78,a2e:6,tr:9},'o'],[t+.2,{a2s:100,a2e:20,tr:3},'io']];
+ const p=q.ch('p',70,97,{c:'g',acc:hat,hold:{R:ham},k:[[0,{f:'h',a2s:22,a2e:20},'io'],...hit(.24),...hit(.58),[.9,{a2s:20,a2e:12,tr:0,f:'g'},'io']]});
+ const brick=(x,y,id,t0)=>q.pr(id,R(x,y,22,15,'r',2),{px:x+11,py:y+7,k:[[0,{s:0,o:0}],[t0-.0001,{s:0,o:0},'b'],[t0,{s:0.3,o:1},'b'],[t0+.1,{s:1,o:1},'io'],[.9,{s:1,o:1},'io'],[.97,{s:1,o:0},'io']]});
+ return [[118,111],[141,111],[164,111],[129,95],[152,95]].map(([x,y])=>R(x,y,22,15,'r',2)).join('')
+ +brick(118,95,'b1',.36)+brick(141,79,'b2',.7)+p+q.pr('im',star(112,78,.8,'y'),{px:112,py:78,k:[[0,{o:0,s:0}],[.33,{o:0,s:0},'b'],[.37,{o:1,s:1.2},'io'],[.5,{o:0,s:.6},'io'],[.67,{o:0,s:0},'b'],[.71,{o:1,s:1.2},'io'],[.84,{o:0,s:.6},'io']]})}) ;
+D('burn','r',3.6,.3,q=>{
+ const fl=(d,sc,c,ph)=>q.pr('f'+ph,S_(d,c),{px:100,py:112,osc:{sy:[.09,3+ph%2,ph*.17],sx:[.06,4,ph*.3],r:[3,2,ph*.2]},base:{s:sc}});
+ const em=i=>q.pr('em'+i,C(0,0,1.8+(i%2),'y'),{k:[[0,{x:90+i*5,y:90,o:0}],[(i*.16)%1,{x:90+i*5,y:90,o:0},'io'],[(i*.16)%1+.02,{x:90+i*5,y:90,o:1},'o'],[Math.min(.99,(i*.16)%1+.4),{x:80+i*9+(i%2?10:-6),y:30-i*3,o:0},'o'],[.995,{o:0}]].sort((a,b)=>a[0]-b[0])});
+ const sm=i=>q.pr('sm'+i,C(0,0,6,'rgba(120,130,150,.35)'),{k:[[(i*.33)%1,{x:104,y:46,s:.5,o:.5},'o'],[Math.min(.99,(i*.33)%1+.5),{x:96+i*8,y:6,s:2.2,o:0},'o'],[.995,{x:104,y:46,s:.5,o:0}],[(i*.33)%1+.0001-.0001,{x:104,y:46,s:.5,o:.5},'o']].sort((a,b)=>a[0]-b[0])});
+ return q.pr('gl',C(100,86,44,'rgba(255,160,80,.28)'),{px:100,py:86,osc:{s:[.08,2,0],o:[.12,3,0]}})+L('M62 122l72-12M66 110l70 12','k',9)
+ +fl('M100 24q34 34 24 70q-6 24-28 24q-30-2-30-34q2-18 14-26q0 14 8 16q-6-28 12-50z',1,'r',0)
+ +fl('M100 44q24 24 16 52q-4 18-20 18q-22-2-22-26q2-14 10-20q0 10 6 12q-4-20 10-36z',1,'#ff9a3c',1)
+ +fl('M100 68q18 20 10 36q-8 12-18 4q-10-10 0-22q0 8 6 8q-4-12 2-26z',1,'y',2)+[0,1,2,3,4,5].map(em).join('')+sm(0)+sm(1)}) ;
+D('buy','g',3.8,.5,q=>{
+ const bk=`<g>${q.pr('bhb',billM(),{k:[[0,{o:1,s:.6}],[.3,{o:1,s:.6},'h'],[.31,{o:0,s:.6}]],base:{}})+q.pr('bhg',M('translate(0 8)',bagM('v')),{k:[[0,{o:0,s:.55}],[.66,{o:0,s:.55},'h'],[.67,{o:1,s:.55}]]})}</g>`;
+ const t1=IK(70,97,'R',94,72),t2=IK(70,97,'R',92,66);
+ const p=q.ch('p',70,97,{c:'b',hold:{R:bk},k:[[0,{f:'h',a2s:10,a2e:8}],[.1,{a2s:10},'io'],[.22,{a2s:t1[0],a2e:t1[1],f:'g'},'o'],[.32,{a2s:t1[0],a2e:t1[1]},'io'],[.42,{a2s:10,a2e:8},'io'],
+  [.56,{a2s:10,a2e:8},'io'],[.66,{a2s:t2[0],a2e:t2[1]},'o'],[.74,{a2s:t2[0],a2e:t2[1]},'io'],[.82,{a2s:150,a2e:20,by:-5,f:'g'},'o'],[.94,{a2s:10,a2e:8,by:0,f:'h'},'io']]});
+ return R(112,78,64,48,'k',3)+R(108,72,72,9,'n',3)+TX(144,110,'SHOP',12,'w')+p
+ +q.pr('bc',billM(),{px:0,py:0,k:[[0,{x:100,y:68,o:0,s:.7}],[.3,{x:96,y:70,o:0,s:.7},'h'],[.31,{x:98,y:68,o:1,s:.7},'o'],[.44,{x:108,y:66,o:1,s:.7},'h'],[.45,{o:0}]]})
+ +q.pr('bg',bagM('v'),{px:0,py:0,k:[[0,{x:176,y:59,o:0,s:1}],[.42,{x:176,y:59,o:0},'o'],[.46,{x:170,y:59,o:1},'o'],[.6,{x:110,y:59,o:1},'o'],[.67,{x:104,y:59,o:1,s:1},'h'],[.68,{o:0}]]})
+ +q.pr('sp',star(104,52,.8),{px:104,py:52,k:[[0,{o:0,s:0}],[.66,{o:0,s:0},'b'],[.74,{o:1,s:1},'io'],[.9,{o:0,s:.4},'io']]})}) ;
+D('catch','g',3.2,.5,q=>{
+ const tc=.38,hk=IK(64,97,'R',92,76);
+ const p=q.ch('p',64,97,{c:'b',k:[[0,{f:'h',lx:0}],[.1,{f:'f',lx:1.5,a2s:hk[0],a2e:hk[1],tr:-3},'o'],[tc,{a2s:hk[0],a2e:hk[1],tr:-3,lx:1.5},'io'],[tc+.04,{a2s:hk[0]-24,a2e:hk[1]+40,tr:-8,f:'g',lx:0},'o'],[.52,{a2s:hk[0]-20,a2e:hk[1]+30,tr:-3},'io'],[.62,{a2s:158,a2e:14,by:-6,tr:0,f:'g'},'b'],[.78,{a2s:150,a2e:14,by:0},'io'],[.9,{a2s:10,a2e:8,f:'h'},'io']]});
+ const h=q.at('p','R',tc+.04),fk=q.follow('p','R',tc+.04,.85,0,4,10);
+ const ball=[[0,{x:206,y:30,o:0,r:0},'l'],[.06,{x:206,y:30,o:1,r:0},'l']];for(let i=1;i<=8;i++){const u=i/8;ball.push([.06+(tc+.04-.06)*u,{x:f1(206+(h.x-206)*u),y:f1(30+(h.y-30)*u-34*Math.sin(Math.PI*u)),o:1,r:u*600},'l'])}
+ ball.push(...fk.map(([t,o,e])=>[t,{...o,o:1,r:0},e]),[.92,{o:0},'io'],[.99,{o:0},'l']);
+ return p+q.pr('ball',ballM(7,'r'),{k:ball})+q.pr('ln',L('M0 0h24M6 8h30M0 -8h18','m',3),{k:[[0,{x:206,y:30,o:0}],[.06,{x:222,y:26,o:.9},'l'],[tc,{x:130,y:68,o:.9},'l'],[tc+.03,{x:120,y:70,o:0}],[.99,{o:0}]]})}) ;
+D('choose','v',3.8,.7,q=>{
+ const cur=[[112,50],[138,50],[164,50],[138,50]];
+ const p=q.ch('p',58,97,{c:'v',k:[[0,{f:'f',hd:0,lx:0}],[.1,{hd:-6,lx:1.5,f:'f'},'io'],[.24,{hd:-2,lx:1.5},'io'],[.34,{hd:-4,lx:1.5},'io'],[.46,{hd:-6,lx:1.5},'io'],[.56,{hd:-4},'io'],[.66,{hd:-2,f:'o',bu:1},'io'],
+  [.72,{by:-10,a1s:160,a2s:160,a1e:10,a2e:10,f:'g',bu:0,hd:0},'o'],[.8,{by:0,a1s:140,a2s:140},'io'],[.92,{a1s:10,a2s:10,a1e:8,a2e:8,f:'h',by:0},'io']]});
+ const card=(i,c)=>q.pr('cd'+i,R(-11,-15,22,30,c,5)+TX(0,6,i+1,15,'w'),{px:0,py:0,k:i===1?[[0,{x:138,y:84,s:1,o:1}],[.5,{x:138,y:84,s:1,o:1},'io'],[.64,{x:138,y:84,s:1.08},'io'],[.72,{x:138,y:72,s:1.18,o:1},'b'],[.86,{x:138,y:72,s:1.14},'io'],[.94,{x:138,y:84,s:1},'io']]:[[0,{x:112+i*26,y:84,o:1}],[.62,{x:112+i*26,y:84,o:1},'io'],[.72,{x:112+i*26,y:84,o:.35},'io'],[.9,{o:.35},'io'],[.97,{o:1},'io']]});
+ return p+card(0,'r')+card(1,'g')+card(2,'b')
+ +q.pr('cur',S_('M0 0l0 16 4-4 4 8 3-1.5-4-8 6 0z','w')+L('M0 0l0 16 4-4 4 8 3-1.5-4-8 6 0z','n',1.5),{px:0,py:0,k:[[0,{x:104,y:56,s:1,o:0}],[.08,{x:104,y:56,s:1,o:1},'io'],[.2,{x:110,y:68,s:1},'io'],[.3,{x:138,y:68},'io'],[.4,{x:164,y:68},'io'],[.52,{x:164,y:68},'io'],[.58,{x:138,y:68},'io'],[.62,{x:138,y:68,s:1},'o'],[.65,{x:138,y:70,s:.8},'o'],[.7,{x:138,y:68,s:1,o:1},'io'],[.78,{x:150,y:56,o:0},'io'],[.99,{o:0}]]})
+ +q.pr('qm',qmM('v'),{px:0,py:0,k:[[0,{x:58,y:36,o:1}],[.62,{x:58,y:36,o:1},'io'],[.66,{o:0}],[.95,{o:0}],[.98,{o:1}]],osc:{y:[3,2,0]}})
+ +q.pr('ck',L('M-6 0l4 5 9-11','w',4),{px:0,py:0,k:[[0,{x:138,y:72,s:0,o:0}],[.72,{s:0,o:0},'b'],[.78,{x:138,y:74,s:1.2,o:1},'io'],[.9,{s:1.1,o:1},'io'],[.95,{o:0}]]})}) ;
+D('come','y',3.6,.62,q=>{
+ const p=q.ch('p',46,97,{c:'g',k:[[0,{bx:0,op:0,f:'h'}],[.04,{op:1},'l'],[.07,{bx:0},'l'],[.6,{bx:74},'l'],[.6001,{bx:74}],[.9,{bx:74},'io'],[.96,{op:0},'io'],[.99,{bx:0,op:0},'l'],
+  ...WK(3,{t0:.07,t1:.6}),[.66,{a2s:150,a2e:20,f:'g'},'o'],[.7,{a2s:130},'io'],[.74,{a2s:160},'io'],[.78,{a2s:130},'io'],[.82,{a2s:160},'io'],[.9,{a2s:10,a2e:8},'io']]});
+ return house(140,126)+R(157,108,11,18,'#ffe9a8',1)+q.pr('dr',R(157,108,11,18,'k',1)+C(165,118,1.2,'y'),{px:157,py:108,k:[[0,{sx:1}],[.58,{sx:1},'io'],[.66,{sx:.2},'o'],[.92,{sx:.2},'io'],[.98,{sx:1},'o']]})+p+q.pr('ar',L('M92 40h24m-8-8l8 8-8 8','n',4),{osc:{x:[4,3,0]}})
+ +q.pr('tk',L('M10 129h16M60 129h16M110 129h16M160 129h16','m',3),{k:[[0,{o:1}],[.6,{o:1},'io'],[.68,{o:0}],[.95,{o:0}],[1,{o:1}]]})}) ;
+D('cost','y',3.2,.3,q=>{
+ return q.pr('tg',L('M0 -2L0 -22','n',2)+S_('M0 0l30 22v54q0 8-8 8h-44q-8 0-8-8V22z','w')+C(0,22,5,'n')+q.pr('tx1',TX(0,66,'$25',24,'g'),{k:[[0,{o:1}],[.5,{o:1},'h'],[.51,{o:0}],[.99,{o:0},'h'],[1,{o:1}]],base:{}})+q.pr('tx2',TX(0,66,'$30',24,'r'),{k:[[0,{o:0}],[.5,{o:0},'h'],[.51,{o:1}],[.99,{o:1},'h'],[1,{o:0}]]}),{px:0,py:-22,k:[[0,{x:100,y:30,r:0}]],osc:{r:[11,1,0]},base:{}})
+ +q.pr('c1',coinM(),{k:[[0,{x:38,y:96,sx:1},'l'],[.25,{x:38,y:60,sx:.3},'o'],[.5,{x:38,y:96,sx:1},'i'],[.52,{x:38,y:96,sy:.8},'o'],[.58,{x:38,y:96,sy:1},'io']],osc:{}})
+ +q.pr('c2',coinM(),{k:[[0,{x:164,y:60,sx:.3},'i'],[.25,{x:164,y:96,sx:1},'o'],[.3,{x:164,y:96,sy:.8},'o'],[.36,{x:164,y:96,sy:1},'o'],[.75,{x:164,y:60,sx:.3},'io']]})
+ +q.pr('sp',star(66,50,.7),{px:66,py:50,osc:{s:[.35,2,0],r:[40,1,0]}})+q.pr('sp2',star(140,42,.6,'v'),{px:140,py:42,osc:{s:[.35,2,.5],r:[-40,1,0]}})}) ;
+D('cut','r',3.4,.5,q=>{
+ const bl=(sg)=>S_('M0 -2L38 0L0 2z','m')+L(`M0 0L-10 ${sg*7}`,'r',3)+`<circle cx="-14" cy="${sg*8}" r="5.5" fill="none" stroke="${col('r')}" stroke-width="3"/>`;
+ const sc=q.pr('sc',q.pr('ba',bl(-1),{px:0,py:0,osc:{r:[9,4,0]},base:{r:-9}})+q.pr('bb',bl(1),{px:0,py:0,osc:{r:[-9,4,0]},base:{r:9}})+C(0,0,2.5,'n'),{px:0,py:0,k:[[0,{x:56,y:98,o:0}],[.06,{x:56,y:98,o:1},'l'],[.12,{x:56,y:98},'l'],[.72,{x:126,y:98},'l'],[.8,{x:140,y:98,o:1},'io'],[.88,{x:150,y:98,o:0},'io'],[.99,{o:0,x:56}]]});
+ return q.pr('top',R(56,82,88,16,'w',2),{k:[[0,{y:0}],[.72,{y:0},'io'],[.84,{y:-5},'o'],[.9,{y:-5},'io'],[.96,{y:0,o:1},'io']]})
+ +q.pr('bot',R(56,98,88,16,'#f1f4fb',2),{k:[[0,{y:0}],[.72,{y:0},'io'],[.84,{y:5},'o'],[.9,{y:5},'io'],[.96,{y:0},'io']]})
+ +q.pr('ln',R(56,97,88,2,'#9aa5c4',0),{px:56,py:98,k:[[0,{sx:0}],[.12,{sx:0},'l'],[.72,{sx:.78},'l'],[.8,{sx:1},'io'],[.96,{sx:1},'io'],[.99,{sx:0}]]})+sc}) ;
+D('do','g',3.6,.78,q=>{
+ const ys=[58,75,92],ts=[.22,.48,.74];
+ const arm=[];ys.forEach((y,i)=>{const a=IK(56,97,'R',94,y);arm.push([ts[i]-.1,{a2s:a[0],a2e:a[1]},'io'],[ts[i]-.02,{a2s:a[0]+4,a2e:a[1]},'i'],[ts[i],{a2s:a[0],a2e:a[1]},'o'],[ts[i]+.05,{a2s:a[0]-4,a2e:a[1]},'io'])});
+ const pen=`<g>${R(-1.6,-2,3.2,12,'y',1)+S_('M-1.6 10l1.6 4 1.6-4z','n')}</g>`;
+ const p=q.ch('p',56,97,{c:'g',hold:{R:pen},k:[[0,{f:'h',a2s:10,a2e:8}],...arm,[.84,{a2s:10,a2e:8,f:'g',by:0},'io'],[.88,{by:-8,a1s:150,a2s:150},'b'],[.96,{by:0,a1s:10,a2s:10},'io']]});
+ return R(90,38,80,76,'w',8)+ys.map((y,i)=>R(98,y-7,14,14,'#dbe8ff',3)+L(`M120 ${y}h38`,'m',4)).join('')+p
+ +ys.map((y,i)=>q.pr('tk'+i,L(`M100 ${y}l4 4 8-10`,'g',4),{px:106,py:y,k:[[0,{s:0,o:0}],[ts[i],{s:0,o:0},'b'],[ts[i]+.06,{s:1.2,o:1},'io'],[ts[i]+.12,{s:1,o:1},'io'],[.94,{s:1,o:1},'io'],[.98,{s:1,o:0}],[.995,{s:0,o:0}]]})).join('')}) ;
+D('draw','v',4,.62,q=>{
+ const pts=[[118,78],[126,56],[134,46],[142,54],[150,70],[158,52],[168,44]];
+ const keys=[[0,{f:'h',a2s:60,a2e:30}]];const T0=.14,T1=.74;
+ pts.forEach(([x,y],i)=>{const t=T0+(T1-T0)*i/(pts.length-1),a=IK(56,97,'R',x-16,y+4);keys.push([t,{a2s:a[0],a2e:a[1],tr:3,lx:1},'io'])});
+ keys.push([.82,{a2s:60,a2e:30,tr:0,f:'g'},'io'],[.94,{a2s:10,a2e:8,f:'h'},'io']);
+ const brush=`<g>${R(-1.5,-4,3,22,'k',1)+C(0,20,3,'v')}</g>`;
+ const p=q.ch('p',56,97,{c:'r',hold:{R:brush},k:keys});
+ return L('M112 126l20-86M172 126l-20-86','k',5)+R(106,34,72,58,'w',4)+L('M118 78Q126 40 136 48T150 70T168 44','v',4)+q.pr('cv',R(108,36,70,54,'w',2),{px:178,py:0,k:[[0,{sx:1}],[T0,{sx:1},'l'],[T1,{sx:0},'l'],[.9,{sx:0},'io'],[.96,{sx:1},'o'],[.99,{sx:1}]]})+p+C(114,44,5,'y')+star(166,30,.6,'r')}) ;
+D('dream','#2f3566',4.4,.5,q=>{
+ const LIE={l1h:88,l2h:88,l1k:0,l2k:0,tr:-88,by:3};
+ const p=q.ch('p',70,100,{c:'g',k:[[0,{...LIE,f:'z',hd:2}],[.5,{...LIE,f:'c',hd:-2},'io']]});
+ const sheep=q.pr('sh',E(0,0,10,7,'w')+C(-9,-3,5,'#2b2440')+R(-6,5,2.5,6,'#2b2440',1)+R(4,5,2.5,6,'#2b2440',1)+C(4,-4,5,'w')+C(-3,-5,4,'w'),{k:[[0,{x:104,y:40,r:0},'l'],[.18,{x:112,y:26,r:-16},'o'],[.3,{x:126,y:20,r:0},'io'],[.42,{x:138,y:30,r:18},'i'],[.5,{x:140,y:42,r:0},'io'],[.55,{x:140,y:42}],[.99,{x:104,y:40}]]});
+ const puff=(i,x,y,r)=>q.pr('pf'+i,C(x,y,r,'w'),{px:x,py:y,k:[[0,{s:0,o:0}],[.05+i*.06,{s:0,o:0},'b'],[.12+i*.06,{s:1,o:1},'io'],[.9,{s:1,o:1},'io'],[.97,{s:0,o:0},'io']],osc:{y:[1.2,2,i*.2]}});
+ return R(0,0,200,140,'#2f3566',0)+C(30,26,2,'y')+C(70,18,1.5,'y')+C(178,66,2,'y')+q.pr('mn',S_('M168 20a16 16 0 1 0 14 24a13 13 0 0 1-14-24z','y'),{px:175,py:32,osc:{r:[4,1,0]}})
+ +R(18,100,10,26,'k',2)+R(20,106,136,6,'k',2)+R(150,98,6,28,'k',2)+R(26,94,24,12,'w',5)+p
+ +q.pr('bl',R(56,92,96,18,'r',9)+L('M64 98h80','#c4463a',2),{px:100,py:110,osc:{sy:[.05,1,0]}})
+ +puff(0,66,78,3)+puff(1,76,66,4.5)+puff(2,90,52,6)+q.pr('cl',cloudM('w').replace(/<\/?g>/g,''),{px:12,py:0,base:{x:96,y:24,s:2.3},k:[[0,{x:84,y:44,s:0,o:0}],[.2,{x:84,y:44,s:0,o:0},'b'],[.3,{x:84,y:44,s:2.0,o:1},'io'],[.9,{s:2.0,o:1},'io'],[.97,{s:0,o:0},'io']]})+sheep
+ +E(150,52,0,0,'w')}) ;
+D('drive','a',3,.5,q=>{
+ let d='';for(let x=-64;x<270;x+=32)d+=`M${x} 129h18`;
+ return q.pr('cl',M('translate(20 24)',cloudM('w'))+M('translate(120 40)',cloudM('w'))+M('translate(220 24)',cloudM('w')),{k:saw(-100)})+q.pr('sn',sunM(11,1),{px:0,py:0,base:{x:170,y:30},osc:{r:[0,1,0]},spin:0})
+ +q.pr('tr',tree(30,118,.7)+tree(130,118,.7)+tree(230,118,.7)+tree(330,118,.7),{k:saw(-200)})
+ +R(0,118,200,22,'n',0)+q.pr('rd',L(d,'w',3),{k:saw(-192)})
+ +q.pr('ex',C(0,0,4,'rgba(130,140,160,.5)'),{k:[[0,{x:34,y:102,o:.6,s:.5},'o'],[.5,{x:14,y:92,o:0,s:1.8},'o'],[.5001,{x:34,y:102,o:0}],[.5002,{x:34,y:102,o:.6,s:.5},'o'],[.99,{x:14,y:92,o:0,s:1.8}]]})
+ +q.pr('car',q.pr('bd',S_('M14 -30h30l14 14h-56z','r')+R(0,-20,70,16,'r',7)+R(19,-27,12,10,'a',2)+R(35,-27,11,10,'a',2)+q.pr('dh',C(25,-22,5,'s')+S_('M20 -24q2-6 10-3l-2 3z','#2b2440'),{px:25,py:-18,osc:{r:[4,3,.2]}}),{osc:{y:[1.1,6,0],r:[.7,3,.3]},px:35,py:-4})
+ +q.pr('w1',C(17,-3,8,'n')+L('M12 -3h10M17 -8v10','m',2),{px:17,py:-3,spin:6})+q.pr('w2',C(53,-3,8,'n')+L('M48 -3h10M53 -8v10','m',2),{px:53,py:-3,spin:6}),{base:{x:62,y:118}})}) ;
+D('drink','a',3.6,.55,q=>{
+ const mouth=[84,64],ha=IK(82,97,'R',mouth[0]+6,mouth[1]+8),lo=IK(82,97,'R',100,90);
+ const p=q.ch('p',82,97,{c:'b',k:[[0,{f:'h',a2s:lo[0],a2e:lo[1],hd:0}],[.16,{a2s:lo[0],a2e:lo[1]},'io'],[.34,{a2s:ha[0],a2e:ha[1],hd:-8,tr:-2,f:'c'},'io'],[.56,{a2s:ha[0],a2e:ha[1],hd:-12,tr:-3,f:'c'},'io'],[.62,{hd:-8},'io'],[.7,{a2s:lo[0],a2e:lo[1],hd:0,tr:0,f:'g'},'io'],[.9,{a2s:lo[0],a2e:lo[1],f:'h'},'io']]});
+ const fk=q.follow('p','R',0,1,0,2,24).map(([t,o,e])=>[t,{x:o.x+1,y:o.y-4},e]);
+ const cup=q.pr('cup',R(-8,-9,16,18,'w',4)+L('M8 -4q9 1 0 9','w',3)+R(-6,-3,12,10,'a',2),{px:0,py:0,k:[...fk.map(([t,o,e])=>[t,o,e]),[0,{r:0}],[.16,{r:0},'io'],[.4,{r:-8},'io'],[.52,{r:-38},'io'],[.6,{r:-36},'io'],[.7,{r:0},'io']]});
+ return p+cup+R(138,96,34,6,'k',3)+R(142,102,5,24,'k',1)+R(162,102,5,24,'k',1)+R(146,70,16,26,'a',4)+R(149,80,10,14,'b',3)+L('M155 74l8-18','r',3)
+ +q.pr('hr',heart(0,0,.9),{px:0,py:0,k:[[0,{x:54,y:60,o:0}],[.7,{x:54,y:60,o:0},'io'],[.76,{x:54,y:58,o:1},'io'],[.95,{x:54,y:40,o:0},'io']]})}) ;
+/* ===== دسته‌ی ۳: eat … hold ===== */
+const CHEW=(b)=>[[b-.08,{a2s:28,a2e:34,f:'h',hd:0},'io'],[b,{a2s:116,a2e:72,hd:-4,f:'o'},'io'],[b+.035,{a2s:112,a2e:70,hd:-2,f:'t'},'io'],[b+.075,{a2s:30,a2e:32,hd:2,f:'t'},'io'],[b+.12,{hd:-1,f:'t'},'io'],[b+.16,{hd:0,f:'c'},'io']];
+D('eat','y',3.8,.5,q=>{
+ const sl=S_('M0 0L28 -9Q35 0 28 9z','#f3b04a')+S_('M3 0L24 -6Q28 0 24 6z','#f8d36b')+C(12,-2,2.6,'r')+C(19,3,2.4,'r')+C(18,-4,1.6,'g')+L('M28 -9Q35 0 28 9','#c47a2c',2.4);
+ const pz=q.pr('pz',sl,{px:0,py:0,k:[[0,{sx:1},'l'],[.16,{sx:1},'o'],[.19,{sx:.74},'l'],[.4,{sx:.74},'o'],[.43,{sx:.5},'l'],[.64,{sx:.5},'o'],[.67,{sx:.26},'l'],[.95,{sx:.26},'o'],[.97,{sx:1},'o']]});
+ const p=q.ch('p',72,97,{c:'b',hold:{R:`<g transform="rotate(-80)">${pz}</g>`},k:[[0,{f:'h',a2s:28,a2e:34,a1s:12},'io'],...CHEW(.16),...CHEW(.4),...CHEW(.64),[.88,{a2s:12,a2e:8,f:'g',hd:0},'io']]});
+ const crumb=(b,i)=>q.pr('cr'+b+i,C(0,0,1.4,'#f3b04a'),{k:[[0,{x:90,y:78,o:0}],[b,{x:90,y:78,o:0},'l'],[b+.01,{x:90+i*2,y:78,o:1},'o'],[b+.1,{x:92+i*5,y:110,o:1},'i'],[b+.11,{o:0}],[.99,{o:0}]]});
+ const heartP=q.pr('hp',heart(0,0,1.3),{k:[[0,{x:104,y:56,s:0,o:0}],[.84,{s:0,o:0},'b'],[.9,{x:104,y:52,s:1,o:1},'io'],[.99,{x:104,y:38,s:1,o:0},'io']]});
+ const steam=i=>q.pr('st'+i,L('M0 0q-4-5 0-10t0-10','m',1.8),{k:[[0,{x:132+i*8,y:100,o:0}],[.05,{o:.8},'io'],[.5,{y:84,o:0},'io'],[.55,{y:100,o:0},'l'],[.99,{o:0}]],osc:{x:[2,2,i]}});
+ return R(120,100,52,26,'k',3)+R(124,104,44,4,'#d79a5e',1)+R(128,92,36,12,'#f3b04a',5)+C(138,98,3,'r')+C(150,98,3,'r')+steam(0)+steam(1)+steam(2)+p+[.16,.4,.64].map(b=>crumb(b,0)+crumb(b,1)+crumb(b,2)).join('')+heartP}) ;
+D('fall','b',3.6,.46,q=>{
+ const WKK=WK(2,{t0:0,t1:.3,arm:20,ae:18,pre:false,post:false});
+ const p=q.ch('p',60,97,{c:'v',k:[...WKK,[0,{f:'h'}],[.27,{f:'h'},'io'],[.3,{f:'o',tr:-6,a2s:40,a1s:40,l2h:34},'o'],
+  [.4,{rot:46,by:7,bx:8,a1s:110,a2s:110,a1e:6,a2e:6,tr:0,l1h:-6,l2h:14,l1k:30,l2k:60,f:'o'},'i'],[.46,{rot:84,by:19,bx:16,a1s:120,a2s:120,l1h:-18,l2h:-10,l1k:20,l2k:20,hd:-10,f:'o'},'o'],[.5,{rot:79,by:17,bx:15,f:'s'},'io'],
+  [.7,{rot:80,by:18,bx:15,f:'s'},'io'],[.78,{rot:60,by:12,bx:10,tr:-8,a1s:30,a2s:30,l2h:-30,l2k:80,l1h:-10,l1k:70,f:'s'},'io'],[.86,{rot:10,by:2,bx:2,tr:2,a1s:15,a2s:15,l1h:0,l2h:0,l1k:0,l2k:0,f:'s',hd:4},'io'],[.93,{rot:0,by:0,bx:0,tr:0,hd:0,f:'g'},'io'],[.97,{f:'h',a1s:10,a2s:10,l1h:0,l2h:0,l1k:0,l2k:0},'io']]});
+ const marks=Array.from({length:12},(_,i)=>L(`M${i*38} 130h14`,'#a8b6d1',3)).join('');
+ const rock=q.pr('rk',S_('M0 0q2-14 14-14q14 0 14 14z','m')+S_('M7 -6q4-5 8-3','w'),{px:0,py:0,k:[[0,{x:210,y:126,o:1},'l'],[.3,{x:96,y:126},'l'],[.93,{x:96,o:1},'l'],[.95,{o:0},'l'],[.96,{x:210,o:0},'l']]});
+ const dust=i=>q.pr('du'+i,C(0,0,5,'rgba(255,255,255,.85)'),{k:[[0,{x:100,y:122,o:0,s:.2}],[.42,{o:0,s:.2},'l'],[.44,{x:100+i*8,y:122,o:.9,s:.6},'o'],[.6,{x:100+i*18,y:108-i*3,o:0,s:1.8},'o'],[.99,{o:0}]]});
+ const star2=i=>q.pr('sr'+i,star(0,0,.7,'y'),{k:[[0,{o:0}],[.5,{o:0},'l'],[.52,{o:1},'o'],[.74,{o:1},'io'],[.8,{o:0},'io'],[.99,{o:0}]],osc:{x:[10,2,i*2.1],y:[3,2,i*2.1+1.2]},base:{x:112+i*10,y:88}});
+ return q.pr('mk',marks,{k:[[0,{x:0},'l'],[.3,{x:-114},'l'],[.9999,{x:-114},'l']]})+rock+p+dust(0)+dust(1)+dust(2)+star2(0)+star2(1)+star2(2)}) ;
+D('feed','y',3.8,.52,q=>{
+ const bag=q.pr('bag',bagM('r'),{px:0,py:0,k:[[0,{r:0,s:.75},'io'],[.22,{r:0},'io'],[.34,{r:104},'io'],[.56,{r:104},'io'],[.68,{r:0},'io']]});
+ const p=q.ch('p',48,97,{c:'b',hold:{R:`<g transform="translate(5 0)">${bag}</g>`},k:[[0,{f:'h',a2s:12,a2e:10},'io'],[.1,{a2s:60,a2e:28,f:'h'},'io'],[.22,{a2s:84,a2e:36,tr:3,f:'h'},'io'],[.34,{a2s:96,a2e:26,tr:5,f:'g'},'io'],[.56,{a2s:96,a2e:26,tr:5,f:'g'},'io'],[.7,{a2s:40,a2e:20,tr:0,f:'h'},'io'],[.84,{a2s:12,a2e:10,f:'g'},'io']]});
+ const kib=i=>q.pr('kb'+i,C(0,0,1.9,i%2?'#a8714a':'#7a4a2a'),{k:[[0,{x:88,y:80,o:0}],[.34+i*.02,{x:88,y:80,o:0},'l'],[.35+i*.02,{x:88+i%3,y:80,o:1},'o'],[.43+i*.02,{x:112+i*2,y:112,o:1},'i'],[.44+i*.02,{o:0}],[.99,{o:0}]]});
+ const cat=q.pr('cat',E(0,0,15,11,'#f1a04a')+L('M-12 -4h24','#c9772a',2)+L('M-12 3h24','#c9772a',2)+q.pr('ct',L('M14 4q18 -2 14 -18','#f1a04a',5),{px:14,py:4,osc:{r:[10,4,0]}})+q.pr('chd',C(0,0,10,'#f1a04a')+S_('M-9 -4l1-11 7 6zM9 -4l-1-11-7 6z','#f1a04a')+S_('M-7 -7l1-5 3 3zM7 -7l-1-5-3 3z','#f5b8b0')+C(-3.6,-1,1.5,'n')+C(3.6,-1,1.5,'n')+S_('M-1.4 3h2.8l-1.4 2z','#e8788a'),{px:-10,py:6,k:[[0,{r:0},'io'],[.46,{r:0},'io'],[.5,{r:-14},'io'],[.54,{r:6},'io'],[.58,{r:-14},'io'],[.62,{r:6},'io'],[.66,{r:-14},'io'],[.7,{r:6},'io'],[.76,{r:0},'io']],base:{x:-17,y:-8}}),{px:0,py:0,k:[[0,{x:228,y:112},'l'],[.12,{x:228,y:112},'o'],[.3,{x:150,y:112},'io'],[.99,{x:150,y:112},'l']],osc:{y:[0,1,0]}});
+ const bowl=S_('M-14 0h28q-2 10-8 10h-12q-6 0-8-10z','r')+E(0,0,14,3,'#7a4a2a');
+ const hp=i=>q.pr('hh'+i,heart(0,0,1,i%2?'#ff8aa5':'r'),{k:[[0,{x:150+i*9-9,y:90,s:0,o:0}],[.74+i*.03,{s:0,o:0},'b'],[.78+i*.03,{y:86,s:1,o:1},'io'],[.97,{y:56-i*3,o:0},'io']]});
+ return `<g transform="translate(120 116)">${bowl}</g>`+p+[0,1,2,3,4,5,6].map(kib).join('')+cat+hp(0)+hp(1)+hp(2)}) ;
+D('feel','v',3.6,.4,q=>{
+ const ic=IK(100,97,'R',103,80);
+ const p=q.ch('p',100,97,{c:'v',k:[[0,{f:'h',a2s:12,a2e:10,tr:0},'io'],[.14,{a2s:ic[0],a2e:ic[1],f:'z',tr:3,hd:5},'io'],[.2,{f:'c'},'io'],[.34,{tr:2,hd:3},'io'],[.58,{tr:3,hd:5},'io'],[.8,{a2s:12,a2e:10,tr:0,hd:0,f:'g'},'io']]});
+ const ring=(d,c)=>q.pr('rg'+d,`<circle r="14" fill="none" stroke="${col(c)}" stroke-width="2.6"/>`,{k:[[0,{x:100,y:44,o:0,s:.5}],[d,{o:0,s:.5},'l'],[d+.02,{o:.9,s:.5},'o'],[d+.2,{o:0,s:2.6},'o'],[.99,{o:0}]]});
+ const big=q.pr('bh',heart(0,0,3,'r')+S_('M-10 -6q3-6 8-4q-4 1-6 6z','rgba(255,255,255,.7)'),{px:0,py:0,k:[[0,{x:100,y:30,s:0,o:0}],[.16,{s:0,o:0},'b'],[.24,{s:.8,o:1},'b'],[.5,{s:.8,o:1},'io'],[.84,{s:.7,o:1},'io'],[.92,{s:0,o:0},'i'],[.99,{s:0,o:0}]],osc:{s:[.1,3,0]}});
+ const mini=(c,x,y,d)=>q.pr('mi'+d,heart(0,0,.8,c),{k:[[0,{x,y,o:0,s:0}],[d,{o:0,s:0},'b'],[d+.05,{y,s:1,o:1},'io'],[d+.3,{y:y-24,o:0},'io'],[.99,{o:0}]]});
+ return ring(.2,'r')+ring(.45,'y')+ring(.7,'b')+p+big+mini('y',60,70,.3)+mini('b',144,76,.5)+mini('g',64,96,.6)+mini('r',140,100,.72)}) ;
+D('fight','r',3.4,.38,q=>{
+ const glove=c=>`<g transform="translate(0 2)">${C(0,0,6,c)+R(-3.5,-9,7,4,'w',1)}</g>`;
+ const g1=IK(80,97,'R',92,82),h1=IK(72,97,'R',90,80);
+ const A=(x,t)=>IK(x,97,'R',x+16,80),Pn=(x)=>IK(x,97,'R',x+34,84);
+ const a1=A(72),a1p=Pn(78);
+ const m=(cx,tx,ty)=>IK(cx,97,'R',2*cx-tx,ty);
+ const gB=m(128,140,80),gBp=m(120,98,84);
+ const guard={a1s:70,a1e:112,a2s:a1[0],a2e:a1[1],f:'f',br:.6};
+ const c1=q.ch('a',72,97,{c:'b',hold:{R:glove('#d33'),L:glove('#d33')},k:[[0,{...guard,tr:2,by:0},'io'],[.06,{by:-2},'io'],[.12,{by:0},'io'],[.16,{a2s:a1[0]-10,a2e:a1[1]+14,tr:-4,bx:-2},'io'],[.2,{a2s:a1p[0],a2e:a1p[1],bx:10,tr:8,f:'g',by:1},'o'],[.26,{a2s:a1p[0],a2e:a1p[1],bx:10},'io'],[.34,{...guard,bx:0,tr:2,f:'f'},'io'],[.4,{by:-2},'io'],[.46,{by:0,tr:-6,bx:-8,f:'o'},'o'],[.52,{tr:-10,bx:-10,f:'s',a2s:a1[0]-10},'io'],[.64,{tr:2,bx:0,f:'f'},'io'],[.7,{by:-2},'io'],[.76,{by:0},'io'],[.8,{a2s:a1[0]-10,a2e:a1[1]+14,tr:-4,bx:-2},'io'],[.86,{a2s:a1p[0],a2e:a1p[1],bx:10,tr:8,f:'g'},'o'],[.92,{...guard,bx:0,tr:2,f:'f'},'io']]});
+ const guardB={a1s:70,a1e:112,a2s:gB[0],a2e:gB[1],f:'f',br:.6};
+ const c2=q.ch('b',128,97,{c:'r',fl:-1,hold:{R:glove('#3366cc'),L:glove('#3366cc')},k:[[0,{...guardB,tr:2},'io'],[.1,{by:-2},'io'],[.16,{by:0},'io'],[.2,{tr:-8,bx:8,f:'o'},'o'],[.26,{tr:-12,bx:10,f:'s'},'io'],[.34,{tr:2,bx:0,f:'f'},'io'],[.42,{a2s:gB[0]-10,a2e:gB[1]+14,tr:-4,bx:2},'io'],[.46,{a2s:gBp[0],a2e:gBp[1],bx:-10,tr:8,f:'g'},'o'],[.54,{a2s:gBp[0],a2e:gBp[1],bx:-10},'io'],[.64,{...guardB,bx:0,tr:2,f:'f'},'io'],[.7,{by:-2},'io'],[.76,{by:0},'io'],[.84,{tr:-8,bx:8,f:'o'},'o'],[.9,{tr:-10,bx:10,f:'s'},'io'],[.96,{tr:2,bx:0,f:'f'},'io']]});
+ const hit=(t,x)=>q.pr('hit'+t,star(0,0,1.5,'y')+star(0,0,.8,'r'),{k:[[0,{x,y:82,s:0,o:0}],[t-.01,{s:0,o:0},'l'],[t,{s:1.3,o:1},'o'],[t+.08,{s:1.7,o:0},'io'],[.99,{o:0}]],osc:{r:[16,2,0]}});
+ const rope=y=>L(`M-4 ${y}H204`,'#e8695b',3)+L(`M4 ${y+2}H196`,'rgba(0,0,0,.08)',1);
+ return rope(70)+rope(86)+rope(102)+R(8,64,6,64,'n',2)+R(186,64,6,64,'n',2)+c1+c2+hit(.22,114)+hit(.47,86)+hit(.86,114)}) ;
+D('find','g',3.8,.58,q=>{
+ const mag=`<g transform="rotate(-30)">${R(-1.6,0,3.2,14,'k',1.5)+`<circle cx="0" cy="-8" r="9" fill="rgba(190,230,255,.35)" stroke="#23304f" stroke-width="2.4"/>`+L('M-5 -11q3-4 7-3','w',1.6)}</g>`;
+ const t=[[0,[96,112]],[.16,[118,114]],[.3,[104,110]],[.44,[142,112]],[.54,[150,108]]];
+ const hk=t.map(([tt,[x,y]])=>[tt,IK(58,97,'R',x-4,y-8,0)]);
+ const p=q.ch('p',58,97,{c:'g',hold:{R:`<g transform="translate(0 2)">${mag}</g>`},k:[[0,{f:'f',tr:12,hd:8,a2s:hk[0][1][0],a2e:hk[0][1][1],lx:1},'io'],...hk.slice(1).map(([tt,a])=>[tt,{a2s:a[0],a2e:a[1],tr:14,hd:10,f:'f'},'io']),[.56,{f:'o',hd:2},'o'],[.64,{by:-9,f:'g',a1s:150,a2s:150,a2e:20,a1e:20,tr:0,hd:0},'o'],[.72,{by:0,a1s:120,a2s:120},'i'],[.78,{by:-6},'o'],[.84,{by:0,a1s:20,a2s:60,a2e:30,f:'g'},'i'],[.95,{a1s:10,a2s:10,a2e:8,f:'h',tr:0,hd:0},'io']]});
+ const key=q.pr('ky',C(-9,0,5.5,'y')+C(-9,0,2.4,'#ffe9a8')+R(-3,-1.8,17,3.6,'y',1.5)+R(9,0,3,6,'y',1)+R(13,0,3,5,'y',1),{px:0,py:0,k:[[0,{x:150,y:114,s:0,o:0}],[.5,{s:0,o:0},'b'],[.6,{x:150,y:92,s:1.3,o:1},'b'],[.7,{y:94,s:1.2,o:1},'io'],[.9,{o:1},'io'],[.96,{o:0,s:.6},'io'],[.99,{o:0,s:0}]],osc:{r:[6,2,0]}});
+ const bush=q.pr('bs',C(-10,0,11,'#3a9a64')+C(4,-4,13,'#2f8456')+C(16,2,10,'#3a9a64'),{px:0,py:0,k:[[0,{x:146,y:116,r:0},'l'],[.5,{r:0},'io'],[.55,{x:150,y:116,r:6,sx:1.04},'io'],[.66,{x:150,y:116,r:0},'io']]});
+ const sp=q.pr('spk',star(0,0,1,'y'),{k:[[0,{x:156,y:104,s:0,o:0}],[.56,{s:0,o:0},'b'],[.62,{s:1.2,o:1},'io'],[.8,{s:.2,o:0},'io'],[.99,{o:0}]],osc:{r:[20,2,0]}});
+ return R(110,120,20,3,'#7fc79a',1)+p+bush+key+sp+q.pr('qm',qmM('v',20),{k:[[0,{x:120,y:60,o:1}],[.3,{y:56},'io'],[.5,{o:1},'io'],[.55,{o:0},'io'],[.99,{o:0}],[.995,{o:1}]],osc:{y:[3,3,0]}})}) ;
+D('fly','a',3.6,.34,q=>{
+ const wing=(s)=>q.pr('wg'+s,S_('M0 0C-6-20-28-22-34-8C-24-8-12-4 0 0z','#f6f1e5')+S_('M-6-4C-14-16-24-16-28-10C-20-10-12-6-6-4z','#d9d1bb'),{px:0,py:0,osc:{r:[s*34,4,0]},base:{r:-s*6}});
+ const body=E(0,0,18,9,'#e8584c')+E(4,3,12,5,'#f6e3d2')+C(15,-5,8,'#e8584c')+S_('M22-5l9 2-9 4z','y')+C(17,-6.5,1.8,'w')+C(17.6,-6.5,.9,'n')+S_('M-16 0l-16-6 2 8-4 8z','#b83d34');
+ const bird=q.pr('bd',M('translate(0 -2)',wing(1))+body+M('translate(2 -4)',wing(-1)),{px:0,py:0,k:[[0,{x:100,y:70,r:-4},'io'],[.25,{x:100,y:56,r:-9},'io'],[.5,{x:100,y:70,r:2},'io'],[.75,{x:100,y:84,r:6},'io']],osc:{y:[0,1,0]}});
+ const cl=(x,y,s,f)=>q.pr('cl'+x,M(`scale(${s})`,cloudM('w')),{k:LX(x,y)});
+ const cl2=(x,y,s,d)=>q.pr('cd'+x,M(`scale(${s})`,cloudM('rgba(255,255,255,.7)')),{k:LX(x,y,360,-90,270)});
+ const lines=i=>q.pr('wl'+i,L('M0 0h22','w',2),{k:LX(130+i*30,50+i*22,260,-40,230,{o:.7})});
+ const b2=q.pr('b2',L('M-8 0q4-6 8 0q4-6 8 0','n',2),{k:[[0,{x:150,y:30},'l'],[.9999,{x:-50,y:36},'l']],osc:{y:[3,5,0]}});
+ return sunM&&q.pr('sn',M('translate(0 0)',sunM(11,1)),{px:0,py:0,k:[[0,{x:170,y:30}]],osc:{r:[6,1,0]}})+cl2(30,100,1.2,200)+cl2(150,28,.9,200)+cl(180,110,1.4)+lines(0)+lines(1)+lines(2)+bird+b2}) ;
+D('forget','v',3.8,.5,q=>{
+ const p=q.ch('p',70,97,{c:'v',k:[[0,{f:'h',a2s:10,a2e:8},'io'],[.1,{f:'o',a2s:150,a2e:120,hd:-6,br:-.6},'o'],[.2,{f:'s'},'io'],...[.22,.26,.3,.34,.38,.42].map((t,i)=>[t,{a2s:150+(i%2?-8:8),a2e:122+(i%2?10:-4)},'io']),[.5,{a2s:150,a2e:120,f:'s'},'io'],[.6,{a2s:10,a2e:8,a1s:90,a2s:90,a1e:70,a2e:70,hd:0,tr:0,f:'o',br:-.5},'io'],[.72,{a1s:90,a2s:90},'io'],[.84,{a1s:10,a2s:10,a1e:8,a2e:8,f:'h',br:0},'io']]});
+ const cloud=q.pr('tc',R(0,0,70,40,'w',20)+C(10,-2,10,'w')+C(30,-8,14,'w')+C(54,-4,11,'w')+q.pr('mem',R(-15,-18,30,36,'#fff3a8',3)+L('M-9 -9h18M-9 -2h18M-9 5h12','#c9a93a',2)+star(8,10,.4,'r'),{px:0,py:0,k:[[0,{o:1,s:1,y:0,r:0},'io'],[.32,{o:1,s:1,y:0,r:0},'io'],[.46,{o:.6,s:.8,y:-3,r:8},'io'],[.62,{o:0,s:.4,y:-12,r:20},'i'],[.99,{o:0}],[.995,{o:1,s:1,y:0,r:0}]],base:{x:35,y:20}}),{px:35,py:20,k:[[0,{x:100,y:38,s:0,o:0}],[.06,{s:0},'b'],[.16,{s:1,o:1},'b'],[.84,{s:1,o:1},'io'],[.92,{s:.7,o:0},'io'],[.99,{s:0,o:0}]],osc:{y:[1.6,2,0]}});
+ const pf=i=>q.pr('pf'+i,C(0,0,3.4,'rgba(200,190,230,.9)'),{k:[[0,{x:133,y:36,o:0,s:.4}],[.5+i*.03,{o:0,s:.4},'l'],[.52+i*.03,{x:133+i*3,y:36,o:.9,s:.6},'o'],[.7+i*.03,{x:126+i*13,y:20-i*5,o:0,s:1.6},'o'],[.99,{o:0}]]});
+ const sw=q.pr('sw',S_('M0 -5q4 6 0 9q-4-3 0-9z','#6fc3ff'),{k:[[0,{x:92,y:56,o:0}],[.3,{o:0},'l'],[.32,{o:1,y:56},'o'],[.44,{y:66,o:0},'i'],[.99,{o:0}]]});
+ return p+cloud+pf(0)+pf(1)+pf(2)+pf(3)+sw+q.pr('qq',qmM('v',24),{k:[[0,{x:140,y:96,o:0,s:0}],[.6,{s:0,o:0},'b'],[.7,{s:1,o:1},'b'],[.88,{o:1},'io'],[.95,{o:0},'io'],[.99,{o:0}]],osc:{r:[8,2,0]}})}) ;
+D('forgive','y',3.8,.7,q=>{
+ const hp=100,hy=92;
+ const a=IK(76,97,'R',hp-3,hy),b=IK(124,97,'R',2*124-(hp+3),hy);
+ const pump=[.52,.56,.6,.64,.68].map((t,i)=>[t,{a2s:a[0]+(i%2?-8:6),a2e:a[1]},'io']);
+ const pumpB=[.52,.56,.6,.64,.68].map((t,i)=>[t,{a2s:b[0]+(i%2?-8:6),a2e:b[1]},'io']);
+ const c1=q.ch('a',72,97,{c:'b',k:[[0,{f:'s',br:.8,tr:-4,a1s:70,a2s:70,a1e:120,a2e:120,hd:-6},'io'],[.3,{f:'s',tr:-5},'io'],[.4,{f:'f',tr:0,br:0,a1s:10,a2s:10,a1e:8,a2e:8,hd:0},'io'],[.46,{bx:4,a2s:a[0],a2e:a[1],f:'h',tr:3},'io'],...pump.map(([t,o,e])=>[t,{...o,bx:4},e]),[.74,{bx:4,f:'g',a2s:a[0],a2e:a[1]},'io'],[.88,{bx:0,f:'g',a2s:12,a2e:8,tr:0},'io']]});
+ const c2=q.ch('b',128,97,{c:'r',fl:-1,k:[[0,{f:'s',br:.8,tr:-4,a1s:70,a2s:70,a1e:120,a2e:120,hd:-6},'io'],[.34,{f:'s'},'io'],[.44,{f:'f',tr:0,br:0,a1s:10,a2s:10,a1e:8,a2e:8,hd:0},'io'],[.5,{bx:-4,a2s:b[0],a2e:b[1],f:'h',tr:3},'io'],...pumpB.map(([t,o,e])=>[t,{...o,bx:-4},e]),[.74,{bx:-4,f:'g',a2s:b[0],a2e:b[1]},'io'],[.88,{bx:0,f:'g',a2s:12,a2e:8,tr:0},'io']]});
+ const storm=q.pr('sm',cloudM('#6a7794')+cloudM('#5a6784').replace(/cx="(\d+)"/g,(m_,n)=>`cx="${+n+8}"`),{px:0,py:0,k:[[0,{x:88,y:24,s:1.7,o:1},'io'],[.34,{x:88,y:24,s:1.7,o:1},'io'],[.5,{x:88,y:18,s:1.2,o:0},'io'],[.99,{o:0}],[.995,{o:1,s:1.7,y:24}]],osc:{x:[2,2,0]}});
+ const bolt=q.pr('bo',S_('M0 0l-8 14h6l-4 14 14-18h-7l6-10z','y'),{k:[[0,{x:104,y:46,o:0}],[.1,{o:0},'l'],[.12,{o:1},'h'],[.16,{o:0},'h'],[.2,{o:1},'h'],[.24,{o:0},'h'],[.99,{o:0}]]});
+ const sun=q.pr('sun',sunM(13,1),{k:[[0,{x:100,y:30,s:0,o:0}],[.46,{s:0,o:0},'b'],[.6,{s:1,o:1},'b'],[.92,{s:1,o:1},'io'],[.98,{s:0,o:0},'io']],osc:{r:[4,1,0]}});
+ const hh=(i,x)=>q.pr('hh'+i,heart(0,0,1,'r'),{k:[[0,{x,y:70,o:0,s:0}],[.6+i*.04,{o:0,s:0},'b'],[.64+i*.04,{o:1,s:1},'io'],[.9,{y:44-i*5,o:0},'io'],[.99,{o:0}]]});
+ return c1+c2+storm+bolt+sun+hh(0,92)+hh(1,108)+hh(2,100)+L('M30 126h140','rgba(0,0,0,0)',1)}) ;
+D('freeze','a',3.8,.62,q=>{
+ const sh=[[.04,2],[.08,-2],[.12,2],[.16,-2],[.2,2],[.24,-2],[.28,2],[.32,-2],[.36,2],[.4,-2],[.44,2],[.48,-2],[.52,2]].map(([t,v])=>[t,{bx:v,a1s:46,a2s:46,a1e:128,a2e:128,tr:4,f:'z'},'l']);
+ const p=q.ch('p',100,97,{c:'b',k:[[0,{f:'h',a1s:10,a2s:10},'io'],[.04,{f:'z',a1s:46,a2s:46,a1e:128,a2e:128,tr:4,by:2,l1k:10,l2k:10,l1h:6,l2h:6},'io'],...sh.slice(1),[.56,{bx:0,tr:4},'io'],[.9,{bx:0,tr:4},'io'],[.96,{f:'h',a1s:10,a2s:10,a1e:8,a2e:8,tr:0,by:0,l1k:0,l2k:0,l1h:0,l2h:0},'io']]});
+ const fl=i=>q.pr('fk'+i,L('M0-5v10M-4.3-2.5l8.6 5M4.3-2.5l-8.6 5','w',1.6),{k:[[0,{x:30+i*28,y:-6-i*7,o:.95}],[.9999,{x:20+i*28,y:130,o:.95}]],osc:{x:[4,2,i]},spin:1});
+ const ice=q.pr('ic',R(-27,-70,54,76,'rgba(168,224,255,.55)',14)+`<rect x="-27" y="-70" width="54" height="76" rx="14" fill="none" stroke="#e8f8ff" stroke-width="2.4"/>`+L('M-18-58l10 22M14-60l-8 16M-20-18l14 6','w',1.6)+S_('M-27 6l8 14 8-14z','rgba(168,224,255,.8)')+S_('M10 6l7 11 7-11z','rgba(168,224,255,.8)'),{px:0,py:6,k:[[0,{x:100,y:124,sy:0,o:1},'l'],[.56,{sy:0,o:1},'o'],[.72,{sy:1.04},'io'],[.78,{sy:1},'sp'],[.9,{sy:1,o:1},'io'],[.97,{sy:0,o:1},'io'],[.99,{o:1}]]});
+ const sh2=q.pr('shn',L('M-24-50l16 -2M-24-34l30-8','w',3),{k:[[0,{x:100,y:100,o:0}],[.78,{x:80,y:100,o:0},'l'],[.8,{x:90,y:100,o:.8},'o'],[.9,{x:130,y:100,o:0},'io'],[.99,{o:0}]]});
+ const tint=q.pr('tn',R(0,0,200,140,'rgba(120,190,255,.25)',0),{k:[[0,{o:0}],[.5,{o:0},'io'],[.7,{o:1},'io'],[.92,{o:1},'io'],[.98,{o:0},'io']]});
+ return L('M0 126h200','#bfe6ff',2)+p+ice+sh2+tint+[0,1,2,3,4,5,6].map(fl).join('')+q.pr('br',TX(0,0,'BRR',12,'b'),{k:[[0,{x:136,y:40,o:0}],[.12,{o:0},'l'],[.16,{o:1,x:136,y:40},'o'],[.4,{o:1,x:138},'io'],[.5,{o:0},'io'],[.99,{o:0}]],osc:{x:[2,6,0]}})}) ;
+D('get','y',3.6,.66,q=>{
+ const box=boxM(26,22);
+ const ic=IK(64,97,'R',92,90);
+ const p=q.ch('p',64,97,{c:'g',k:[[0,{f:'h',a2s:12,a2e:8,a1s:12},'io'],[.12,{a2s:ic[0],a2e:ic[1],a1s:70,a1e:34,f:'g'},'io'],[.36,{a2s:ic[0],a2e:ic[1],f:'g'},'io'],[.44,{a2s:62,a2e:110,a1s:62,a1e:100,tr:-2,f:'g'},'o'],[.56,{a2s:70,a2e:110,a1s:70,a1e:110,by:-10,f:'g'},'o'],[.64,{by:0,a2s:80,a1s:80,f:'g'},'i'],[.7,{by:-12,f:'g'},'o'],[.78,{by:0},'i'],[.9,{a2s:12,a2e:8,a1s:12,a1e:8,f:'h'},'io']]});
+ const hnd=q.at('p','R',.44);
+ const bx=q.pr('bx',box,{px:0,py:0,k:[[0,{x:222,y:112,r:0,o:1,s:1},'l'],[.12,{x:222,y:112},'o'],[.34,{x:100,y:112},'o'],[.38,{x:96,y:112},'sp'],[.44,{x:90,y:104},'io'],...[0].map(()=>[.5,{x:84,y:90,s:1},'io']),[.56,{x:90,y:72,s:1.15},'o'],[.66,{x:90,y:76,s:1.1},'io'],[.84,{x:90,y:76,s:1.1,o:1},'io'],[.9,{o:0,s:1.5,y:64},'io'],[.97,{o:0,x:222,y:112,s:1},'l'],[.99,{o:0}]]});
+ const conf=i=>q.pr('cf'+i,R(-2,-3,4,6,['y','r','b','v','g'][i%5],1),{k:[[0,{x:90,y:70,o:0}],[.84,{x:90,y:70,o:0},'l'],[.86,{x:90,y:70,o:1},'o'],[.96,{x:90+(i-3)*16,y:64+(i%3)*10-30+30,o:0,r:i*70},'io'],[.99,{o:0}]]});
+ const sk=q.pr('sk',L('M0 0h26M-8 8h28M2 16h22','m',3),{k:[[0,{x:150,y:100,o:0,sx:.3}],[.12,{o:0},'l'],[.16,{o:.9,sx:1},'io'],[.34,{o:0,sx:1.1,x:140},'io'],[.99,{o:0}]]});
+ const star2=q.pr('st2',star(0,0,1,'y'),{k:[[0,{x:90,y:44,s:0,o:0}],[.54,{s:0},'b'],[.62,{x:90,y:48,s:1.2,o:1},'b'],[.78,{s:.4,o:0},'io'],[.99,{o:0}]],osc:{r:[14,2,0]}});
+ return p+sk+bx+star2+[0,1,2,3,4,5,6].map(conf).join('')}) ;
+D('grow','g',4.2,.8,q=>{
+ const stem=q.pr('stm',R(-2,-56,4,56,'#2f9a5c',2),{px:0,py:0,k:[[0,{sy:0,x:100,y:112},'l'],[.22,{sy:0},'io'],[.5,{sy:1},'o'],[.9,{sy:1},'io'],[.96,{sy:0},'io']]});
+ const leaf=(s,d,y)=>q.pr('lf'+d,S_('M0 0C10-14 28-10 32 -2C20 8 8 6 0 0z','#43b873')+L('M2 0l24-5','#2f9a5c',1.4),{px:0,py:0,k:[[0,{x:100,y:112-y,s:0,r:s*-10},'l'],[.34+d*.06,{s:0},'o'],[.46+d*.06,{s:1.1},'b'],[.54+d*.06,{s:1,r:s*-18},'io'],[.9,{s:1},'io'],[.96,{s:0},'io']],osc:{r:[4,2,d]},base:{sx:s}});
+ const fl=q.pr('fw',[0,1,2,3,4].map(i=>q.pr('pt'+i,E(0,-10,5.4,10,i%2?'#ff9bb4':'#ff7a9c'),{px:0,py:0,base:{r:i*72},k:[[0,{s:0}],[.62,{s:0},'o'],[.8,{s:1.1},'b'],[.86,{s:1},'io'],[.9,{s:1},'io'],[.96,{s:0},'io']]})).join('')+C(0,0,6,'y'),{px:0,py:0,k:[[0,{x:100,y:56,s:0}],[.58,{s:0},'o'],[.64,{s:.3},'o'],[.8,{s:1},'b'],[.9,{s:1},'io'],[.96,{s:0},'io']],osc:{r:[3,1,0]}});
+ const can=q.pr('cn',R(-12,-8,24,18,'b',5)+L('M12 -2h14l4 -8','b',3)+L('M-12 -2q-12 0 -12 10','b',3)+R(26,-14,4,4,'b',1),{px:0,py:0,k:[[0,{x:68,y:60,r:0,o:1},'io'],[.04,{x:68,y:60,r:0},'io'],[.1,{r:-28},'io'],[.24,{r:-28},'io'],[.3,{r:0,o:1},'io'],[.34,{x:90,y:40,o:0},'io'],[.99,{o:0}],[.995,{o:1,x:68,y:60,r:0}]]});
+ const dr=i=>q.pr('dp'+i,S_('M0 -4q4 6 0 8q-4-2 0-8z','#6fc3ff'),{k:[[0,{x:96+i*4,y:66,o:0}],[.1+i*.02,{o:0},'l'],[.11+i*.02,{x:96+i*4,y:66,o:1},'o'],[.2+i*.02,{x:98+i*3,y:112,o:1},'i'],[.21+i*.02,{o:0}],[.99,{o:0}]]});
+ return sunM&&q.pr('sn',M('',sunM(12,1)),{k:[[0,{x:164,y:30}]],osc:{r:[8,1,0]}})+R(74,112,52,14,'#8a5a3a',4)+E(100,112,26,4,'#6b4429')+R(72,106,56,6,'#b9733f',3)+stem+leaf(1,0,28)+leaf(-1,1,38)+q.pr('fwp',fl,{k:[[0,{x:0,y:0}]],base:{x:0,y:0}})+can+[0,1,2,3,4,5].map(dr).join('')}) ;
+/* ===== دسته‌ی ۴: hang … put ===== */
+const FR=(w=40,h=28)=>R(-w/2,-h/2,w,h,'k',2)+R(-w/2+4,-h/2+4,w-8,h-8,'#bfe3ff',1)+S_('M-16 8L-8 -2L-2 4L6 -4L16 8z','#3aa56a')+C(8,-3,3,'y');
+D('hang','b',4,.62,q=>{
+ const h0=IK(96,97,'R',112,60),hb=IK(96,97,'R',108,56);
+ const p=q.ch('p',98,97,{c:'v',k:[[0,{f:'h',a2s:70,a2e:60,a1s:70,a1e:60,tr:0},'io'],[.1,{a2s:h0[0],a2e:h0[1],a1s:h0[0]-4,a1e:h0[1],tr:2,f:'f',lx:1},'io'],[.26,{a2s:h0[0]+4,a2e:h0[1]-4,a1s:h0[0],tr:4,by:0,f:'f'},'io'],[.34,{a2s:70,a2e:60,a1s:70,a1e:60,bx:-12,tr:0,f:'o'},'io'],[.5,{bx:-12,f:'s',hd:-8},'io'],[.58,{bx:-12,a2s:100,a2e:40,a1s:12,f:'f',hd:-6},'io'],[.7,{a2s:hb[0],a2e:hb[1],bx:-4,f:'f',hd:0},'io'],[.76,{a2s:hb[0],a2e:hb[1]-3},'io'],[.84,{a2s:20,a2e:30,bx:0,f:'g',tr:0,a1s:10},'io'],[.92,{a2s:12,a2e:8,f:'h'},'io']]});
+ const hold=q.pr('fh',FR(),{px:0,py:0,k:[...q.follow('p','R',0,.3,10,-2,8,0).map(([t,o,e])=>[t,{...o,o:1,r:0},e]),[.31,{o:0},'h'],[.98,{o:0},'l']]});
+ const wall=q.pr('fw',FR(),{px:0,py:-14,k:[[0,{x:136,y:44,o:0,r:0},'h'],[.3,{x:136,y:44,o:0,r:0},'h'],[.31,{o:1,r:16,y:44},'h'],[.36,{r:-12},'io'],[.42,{r:9},'io'],[.48,{r:-6},'io'],[.54,{r:4},'io'],[.6,{r:-2},'io'],[.66,{r:3},'io'],[.7,{r:2},'io'],[.76,{r:0},'io'],[.92,{r:0,o:1},'io'],[.95,{o:0},'h']]});
+ return R(0,0,200,126,'rgba(255,255,255,.35)',0)+C(136,30,2.4,'n')+p+hold+wall+q.pr('thumb',star(0,0,.9,'y'),{k:[[0,{x:132,y:30,o:0,s:0}],[.8,{s:0,o:0},'b'],[.86,{s:1,o:1},'io'],[.96,{s:.3,o:0},'io']]})}) ;
+D('hear','v',3.6,.5,q=>{
+ const ic=IK(70,97,'R',72,62);
+ const p=q.ch('p',70,97,{c:'v',k:[[0,{f:'h',a2s:10,a2e:8},'io'],[.14,{a2s:ic[0]+30,a2e:ic[1]+70,tr:6,hd:6,f:'z',lx:1},'io'],[.3,{f:'c'},'io'],[.5,{tr:8,hd:8},'io'],[.7,{tr:4,hd:4},'io'],[.84,{a2s:10,a2e:8,tr:0,hd:0,f:'g'},'io']]});
+ const ring=d=>q.pr('rg'+d,`<path d="M0 -10q8 10 0 20" fill="none" stroke="${col('v')}" stroke-width="3" stroke-linecap="round"/>`,{k:[[0,{x:132,y:70,o:0,s:.5}],[d,{o:0,s:.5},'l'],[d+.02,{o:.9,s:.6},'o'],[d+.28,{x:98,y:70,o:0,s:1.5},'o'],[.99,{o:0}]]});
+ const note=(d,c)=>q.pr('nt'+d,TX(0,0,'♪',16,c),{k:[[0,{x:152,y:48,o:0}],[d,{o:0},'l'],[d+.03,{o:1},'o'],[d+.3,{x:140,y:14,o:0},'io'],[.99,{o:0}]],osc:{x:[5,2,d*9]}});
+ const radio=R(138,64,36,24,'k',4)+C(150,76,7,'#e8d9b8')+C(150,76,3,'#a8714a')+R(160,68,10,4,'#e8d9b8',1)+C(164,80,2,'r')+L('M170 64L184 42','n',2.4);
+ return radio+q.pr('wv',L('M-4 -4q4 8 0 12','v',2.4),{k:[[0,{o:0}],[.99,{o:0}]]})+ring(.1)+ring(.34)+ring(.58)+p+note(.12,'v')+note(.4,'r')+note(.64,'b')}) ;
+D('hide','g',4,.5,q=>{
+ const hb=[[0,{f:'h'}]];
+ const p=q.ch('p',76,97,{c:'b',k:[...WK(2,{t0:0,t1:.26,arm:12,ae:10,lean:1,pre:false,post:false}),[0,{bx:0,f:'f',br:.5},'l'],[.26,{bx:36,f:'f'},'io'],[.28,{bx:36,...CR(8),tr:6,f:'o'},'io'],[.36,{...CR(20),bx:40,tr:10,a1s:70,a2s:70,a1e:110,a2e:110,f:'f'},'io'],[.42,{...CR(14),f:'o',hd:-8},'io'],[.5,{...CR(14),hd:8},'io'],[.58,{...CR(14),hd:-6},'io'],[.66,{...CR(20),hd:0,f:'f'},'io'],[.8,{...CR(20),hd:0},'io'],[.86,{...CR(8),bx:36,f:'g',tr:4},'io'],[.92,{by:0,bx:0,l1h:0,l2h:0,l1k:0,l2k:0,tr:0,f:'h',a1s:10,a2s:10,a1e:8,a2e:8},'io']]});
+ const sk=q.ch('s',210,97,{c:'r',fl:-1,k:[...WK(3,{t0:0,t1:.7,arm:14,ae:12,pre:false,post:false}),[0,{bx:0,f:'f'},'l'],[.7,{bx:-250,f:'f'},'l'],[.99,{bx:-250},'l'],[.995,{bx:0}]]});
+ return p+sk+q.pr('cr',R(-24,-60,48,60,'#b9803f',4)+R(-24,-60,48,6,'#8a5a2a',3)+L('M-14 -44h28M-14 -30h28M-14 -16h28','#8a5a2a',2)+TX(0,-4,'',1),{px:0,py:0,k:[[0,{x:122,y:126}]]})+q.pr('shh',TX(0,0,'shh',9,'m'),{k:[[0,{x:100,y:50,o:0}],[.62,{o:0},'l'],[.68,{o:1,y:46},'o'],[.82,{o:0,y:40},'io'],[.99,{o:0}]]})}) ;
+D('hit','g',3.4,.5,q=>{
+ const bat=`<g transform="rotate(-8)">${R(-2.2,-34,4.4,40,'#c88a4a',2.2)+R(-3,-36,6,16,'#d9a05f',3)}</g>`;
+ const wind=IK(60,97,'R',46,56),swing=IK(60,97,'R',88,80);
+ const p=q.ch('p',60,97,{c:'b',hold:{R:`<g transform="translate(0 2)">${q.pr('bt',bat,{px:0,py:0,k:[[0,{r:-10},'io'],[.3,{r:-60},'io'],[.4,{r:-70},'io'],[.46,{r:100},'i'],[.52,{r:130},'o'],[.8,{r:130},'io'],[.9,{r:-10},'io']]})}</g>`},k:[[0,{f:'f',a2s:60,a2e:70,a1s:60,a1e:70,tr:0,br:.5},'io'],[.2,{a2s:wind[0]+30,a2e:90,a1s:wind[0]+30,a1e:90,tr:-8,hd:-4},'io'],[.4,{a2s:wind[0]+34,a2e:96,a1s:wind[0]+34,a1e:96,tr:-14,l1h:-6,l2h:8},'io'],[.46,{a2s:swing[0]+10,a2e:20,a1s:swing[0]+10,a1e:20,tr:14,l1h:12,l2h:-6,f:'o'},'i'],[.54,{a2s:swing[0]+20,a2e:30,tr:18,f:'g',hd:6},'o'],[.8,{tr:10,f:'g'},'io'],[.92,{a2s:60,a2e:70,a1s:60,a1e:70,tr:0,l1h:0,l2h:0,f:'f',hd:0},'io']]});
+ const ball=q.pr('bl',ballM(5.5,'r'),{px:0,py:0,k:[[0,{x:196,y:70,r:0,o:1},'l'],[.46,{x:108,y:82,r:-720},'l'],[.52,{x:110,y:82,r:-780},'o'],[.9,{x:198,y:6,r:-900},'o'],[.93,{o:0},'l'],[.96,{x:196,y:70,o:0,r:0}]]});
+ const boom=q.pr('bm',star(0,0,2,'y')+star(0,0,1.1,'r'),{k:[[0,{x:108,y:82,s:0,o:0}],[.455,{s:0,o:0},'l'],[.47,{s:1.2,o:1},'o'],[.6,{s:1.7,o:0},'io'],[.99,{o:0}]],osc:{r:[10,2,0]}});
+ return p+ball+boom+q.pr('hm',TX(0,0,'HIT!',13,'r'),{k:[[0,{x:128,y:50,o:0,s:.3}],[.47,{o:0,s:.3},'l'],[.5,{o:1,s:1.2},'b'],[.72,{o:1,s:1},'io'],[.8,{o:0},'io'],[.99,{o:0}]]})}) ;
+D('hold','r',3.6,.5,q=>{
+ const p=q.ch('p',90,97,{c:'b',k:[[0,{f:'h',a1s:60,a2s:60,a1e:110,a2e:110,tr:0},'io'],[.2,{f:'c',tr:2,a1s:70,a2s:70,a1e:116,a2e:116},'io'],[.34,{tr:-3,bx:-2},'io'],[.5,{tr:3,bx:2},'io'],[.66,{tr:-3,bx:-2},'io'],[.8,{tr:0,bx:0,f:'g'},'io'],[.92,{f:'h',a1s:60,a2s:60},'io']]});
+ const ted=q.pr('tb',C(-9,-16,5,'#b97a44')+C(9,-16,5,'#b97a44')+E(0,6,13,15,'#c98a52')+E(0,9,8,9,'#e8c39a')+C(0,-12,11,'#c98a52')+C(-4,-13,1.6,'n')+C(4,-13,1.6,'n')+E(0,-8,4,3,'#e8c39a')+C(0,-9,1.3,'n')+R(-12,2,5,13,'#c98a52',2.5)+R(7,2,5,13,'#c98a52',2.5),{px:0,py:10,k:[[0,{x:98,y:78,sx:1,sy:1},'io'],[.2,{sx:.92,sy:1.06},'io'],[.34,{x:96,r:-3,sx:1,sy:1},'io'],[.5,{x:100,r:3,sx:.92,sy:1.06},'io'],[.66,{x:96,r:-3,sx:1},'io'],[.8,{x:98,r:0,sx:.9,sy:1.08},'io'],[.92,{sx:1,sy:1},'io']]});
+ const hh=i=>q.pr('hh'+i,heart(0,0,.9,'r'),{k:[[0,{x:90+i*14,y:46,o:0,s:0}],[.2+i*.18,{o:0,s:0},'b'],[.26+i*.18,{o:1,s:1},'io'],[.46+i*.18,{y:20,o:0},'io'],[.99,{o:0}]]});
+ return p+ted+hh(0)+hh(1)+hh(2)}) ;
+D('hurt','r',3.4,.36,q=>{
+ const hand=IK(80,97,'R',92,86);
+ const p=q.ch('p',80,97,{c:'v',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{f:'s',a2s:60,a2e:80,tr:3},'io'],[.2,{f:'o',a2s:90,a2e:40,tr:-6,by:-6,br:-.8},'o'],[.26,{by:0,a2s:120,a2e:100,tr:4,f:'s',hd:6},'io'],...[.3,.34,.38,.42,.46,.5,.54].map((t,i)=>[t,{a2s:120+(i%2?-10:10),a2e:100+(i%2?8:-8),f:'s'},'io']),[.62,{a2s:120,a2e:100,tr:6,hd:8,f:'s'},'io'],[.78,{a2s:40,a2e:60,tr:0,hd:0,f:'s'},'io'],[.9,{a2s:12,a2e:8,f:'h'},'io']]});
+ const hm=q.pr('hm',R(-3,-16,6,20,'k',2)+R(-10,-22,20,9,'m',3),{px:0,py:0,k:[[0,{x:150,y:70,r:30,o:1},'io'],[.1,{r:-20},'o'],[.16,{r:-20},'io'],[.2,{r:50},'i'],[.24,{r:30},'o'],[.4,{r:30},'io'],[.56,{r:30,o:1},'io'],[.64,{o:0},'io'],[.99,{o:0}],[.995,{o:1,r:30}]],base:{}});
+ const nail=R(100,76,3,12,'m',1)+R(96,74,11,3,'m',1.4);
+ const burst=q.pr('bs',star(0,0,1.6,'y')+star(0,0,.9,'r'),{k:[[0,{x:98,y:80,s:0,o:0}],[.19,{s:0,o:0},'l'],[.21,{s:1.2,o:1},'o'],[.34,{s:1.6,o:0},'io'],[.99,{o:0}]],osc:{r:[10,2,0]}});
+ const ouch=q.pr('ou',TX(0,0,'OUCH!',12,'r'),{k:[[0,{x:128,y:44,o:0,s:.3}],[.2,{o:0,s:.3},'l'],[.24,{o:1,s:1.15},'b'],[.5,{o:1,s:1},'io'],[.6,{o:0},'io'],[.99,{o:0}]],osc:{r:[4,3,0]}});
+ const lines=L('M104 66l4 -6M112 70l6 -4M100 62l1 -7','r',2);
+ return R(86,92,36,34,'k',3)+hm+p+burst+ouch+q.pr('ln',lines,{k:[[0,{o:0}],[.21,{o:0},'l'],[.23,{o:1},'o'],[.4,{o:0},'io'],[.99,{o:0}]]})}) ;
+D('keep','y',3.8,.5,q=>{
+ const ic=IK(72,97,'R',90,92);
+ const p=q.ch('p',72,97,{c:'g',k:[[0,{f:'h',a2s:70,a2e:90,tr:0},'io'],[.14,{a2s:ic[0],a2e:ic[1],f:'g'},'io'],[.3,{a2s:ic[0],a2e:ic[1]},'io'],[.36,{a2s:50,a2e:100,tr:-2,f:'c'},'io'],[.5,{a2s:40,a2e:110,tr:2},'io'],[.66,{tr:-2},'io'],[.8,{tr:0,f:'g',a2s:30},'io'],[.92,{f:'h',a2s:70,a2e:90},'io']]});
+ const gem=q.pr('gm',S_('M-9 -4l5-6h8l5 6-9 12z','#5ad0f0')+S_('M-9 -4h18l-9 12z','#2f9fe0')+L('M-4 -10l4 6 4-6M0 -4v12','w',1.2),{px:0,py:0,k:[[0,{x:176,y:104,o:1},'l'],[.14,{x:176,y:104},'io'],[.3,{x:104,y:96},'io'],[.4,{x:104,y:98},'sp'],[.5,{x:130,y:84},'io'],[.58,{x:130,y:110},'i'],[.585,{o:0},'h'],[.96,{o:0},'l'],[.99,{x:176,o:0}],[.995,{x:176,o:1}]],osc:{r:[3,3,0]}});
+ const box=q.pr('bxl',R(-16,0,32,20,'#7a4a2a',3)+R(-16,6,32,3,'y',0)+R(-3,5,6,6,'y',1),{px:0,py:0,k:[[0,{x:130,y:106}]]});
+ const lid=q.pr('ld',R(-16,-8,32,10,'#8a5a3a',3),{px:-16,py:0,k:[[0,{x:130,y:106,r:-70,o:1},'io'],[.34,{r:-70},'io'],[.5,{r:0},'o'],[.54,{r:0},'io'],[.72,{r:0,o:1},'io'],[.82,{r:-70},'io']]});
+ const sp=q.pr('sp',star(0,0,.8,'y'),{k:[[0,{x:130,y:98,o:0,s:0}],[.52,{s:0,o:0},'b'],[.6,{s:1,o:1},'io'],[.74,{s:.3,o:0},'io'],[.99,{o:0}]],osc:{r:[20,2,0]}});
+ return p+box+q.pr('gmm',gem,{k:[[0,{x:0}]]})+lid+sp}) ;
+D('know','y',3.6,.55,q=>{
+ const p=q.ch('p',78,97,{c:'v',k:[[0,{f:'f',a2s:60,a2e:90,tr:0,hd:0,br:.3},'io'],[.18,{f:'o',a2s:150,a2e:20,hd:-4,by:-3},'o'],[.26,{f:'g',a2s:158,a2e:18,by:-12,hd:-6,br:-.8},'o'],[.34,{by:0,a2s:158},'i'],[.5,{f:'g',a2s:100,a2e:90,tr:-3,hd:0},'io'],[.7,{f:'g',a2s:60,a2e:100,a1s:60,a1e:100,tr:0},'io'],[.9,{f:'h',a2s:12,a2e:8,a1s:12,a1e:8},'io']]});
+ const bulb=q.pr('bl',C(0,-6,11,'#ffe27a')+R(-5,3,10,8,'m',2)+L('M-3 8h6','n',1.6)+L('M-3 -6l3 5 3-5','#d9a32b',1.6),{px:0,py:8,k:[[0,{x:104,y:44,s:0,o:0}],[.2,{s:0,o:0},'b'],[.28,{s:1.2,o:1},'b'],[.4,{s:1,o:1},'io'],[.9,{s:1,o:1},'io'],[.96,{s:0,o:0},'io']],osc:{y:[1.4,2,0]}});
+ const gl=q.pr('gl',C(0,0,26,'rgba(255,230,110,.45)'),{k:[[0,{x:104,y:38,s:0,o:0}],[.26,{s:0,o:0},'b'],[.34,{s:1,o:.9},'o'],[.8,{s:1.1,o:.35},'io'],[.96,{s:0,o:0},'io']]});
+ const ray=i=>q.pr('ry'+i,L('M0 -18v-8','y',2.6),{px:0,py:0,k:[[0,{x:104,y:38,o:0,s:.4,r:i*45}],[.26,{o:0,s:.4,r:i*45},'l'],[.3,{o:1,s:1},'o'],[.7,{o:1,s:1},'io'],[.8,{o:0,s:1.4},'io'],[.99,{o:0}]]});
+ return gl+[0,1,2,3,4,5,6,7].map(ray).join('')+p+bulb}) ;
+D('learn','b',3.8,.6,q=>{
+ const p=q.ch('p',70,97,{c:'r',k:[[0,{f:'f',a2s:58,a2e:106,a1s:58,a1e:106,tr:5,hd:4,lx:1},'io'],[.2,{f:'f',hd:8},'io'],[.34,{f:'o',hd:2},'io'],[.5,{f:'f',hd:8},'io'],[.7,{f:'g',hd:-2,tr:2},'io'],[.9,{f:'f',hd:4,tr:5},'io']]});
+ const bk=q.pr('bk',bookM('v'),{px:0,py:11,k:[[0,{x:104,y:90,r:-6,s:1.1},'io'],[.5,{r:-4},'io'],[.9,{r:-6}]]});
+ const lt=(c,t,i)=>q.pr('lt'+i,TX(0,0,c,14,['r','y','g','b','v'][i%5]),{k:[[0,{x:104,y:84,o:0,s:.3}],[t,{o:0,s:.3},'l'],[t+.02,{o:1,s:.6},'o'],[t+.3,{x:100+(i-2)*14,y:34-(i%2)*8,o:1,s:1.1},'io'],[t+.5,{x:92+(i-2)*8,y:56,o:0,s:.5},'io'],[.99,{o:0}]]});
+ return R(70,114,60,6,'k',3)+bk+p+['A','B','C','D','E'].map((c,i)=>lt(c,.1+i*.14,i)).join('')+q.pr('bu',C(0,0,0,'w'),{})}) ;
+D('leave','b',3.6,.5,q=>{
+ const p=q.ch('p',90,97,{c:'g',k:[[0,{f:'g',a2s:10,a2e:8},'io'],[.16,{f:'g',a2s:140,a2e:30,a1s:10,tr:-2},'io'],...[.2,.26,.32].map((t,i)=>[t,{a2s:150+(i%2?-12:0),a2e:26+(i%2?14:0)},'io']),[.4,{f:'h',a2s:12,a2e:8,tr:0},'io'],[.42,{op:1},'h'],...WK(3,{t0:.42,t1:.9,arm:12,ae:10,pre:false,post:false}).filter(k=>true),[.42,{bx:0},'l'],[.9,{bx:120},'l'],[.9,{op:1},'h'],[.94,{op:0},'l'],[.99,{op:0,bx:120},'l'],[.995,{op:1,bx:0},'l']]});
+ const door=R(150,56,34,70,'k',3)+R(154,60,26,62,'#c98a52',2)+C(176,94,2.4,'y');
+ const dbox=q.pr('dc',R(0,0,0,0,'w'),{});
+ return R(146,52,42,76,'m',3)+q.pr('dr',R(-1,0,28,62,'#8a5a3a',2)+R(2,3,22,56,'#c98a52',2)+C(20,32,2,'y'),{px:0,py:0,k:[[0,{x:154,y:60,sx:.2}],[.4,{sx:.2},'io'],[.5,{sx:1},'o'],[.88,{sx:1},'io'],[.95,{sx:.2},'io']]})+p+q.pr('wv',L('M0 0q6-4 4-10','n',2),{k:[[0,{x:118,y:50,o:0}],[.17,{o:0},'l'],[.2,{o:1},'o'],[.34,{o:0},'io'],[.99,{o:0}]]})+q.pr('by',TX(0,0,'bye!',12,'b'),{k:[[0,{x:90,y:40,o:0}],[.16,{o:0},'l'],[.2,{o:1},'o'],[.38,{o:0},'io'],[.99,{o:0}]]})}) ;
+/* ===== دسته‌ی ۵: lend … read ===== */
+const two=(q,id1,x1,c1,id2,x2,c2,k1,k2,o1={},o2={})=>q.ch(id1,x1,97,{c:c1,...o1,k:k1})+q.ch(id2,x2,97,{c:c2,fl:-1,...o2,k:k2});
+D('lend','y',3.8,.5,q=>{
+ const a=IK(72,97,'R',98,86),b=IK(128,97,'R',2*128-102,86);
+ const c1=q.ch('a',72,97,{c:'b',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{a2s:a[0]-20,a2e:a[1]+30,f:'g'},'io'],[.24,{a2s:a[0],a2e:a[1],bx:4},'io'],[.5,{a2s:a[0],a2e:a[1],bx:4},'io'],[.62,{a2s:12,a2e:8,bx:0,f:'g'},'io'],[.9,{f:'h'},'io']]});
+ const c2=q.ch('b',128,97,{c:'r',fl:-1,k:[[0,{f:'s',a2s:12,a2e:8},'io'],[.16,{f:'f'},'io'],[.28,{a2s:b[0]-20,a2e:b[1]+30,f:'h'},'io'],[.42,{a2s:b[0],a2e:b[1],bx:-4,f:'g'},'io'],[.62,{a2s:70,a2e:100,bx:-2,f:'c'},'io'],[.8,{f:'g'},'io'],[.92,{a2s:12,a2e:8,bx:0,f:'h'},'io']]});
+ const bill=q.pr('bl',billM(),{px:0,py:0,k:[[0,{x:90,y:76,o:0,r:0,s:.2}],[.2,{o:0,s:.2},'b'],[.26,{x:90,y:76,o:1,s:1},'b'],[.34,{x:100,y:86},'io'],[.48,{x:108,y:86},'io'],[.58,{x:116,y:90,r:0},'io'],[.66,{x:118,y:90,o:1},'io'],[.72,{o:0,y:100},'io'],[.99,{o:0}]]});
+ const arr=q.pr('ar',L('M0 0h26m-8-7l8 7-8 7','b',3.6),{k:[[0,{x:88,y:52,o:0}],[.3,{o:0},'l'],[.34,{o:1},'o'],[.5,{o:1,x:96},'io'],[.6,{o:0},'io'],[.99,{o:0}]]});
+ const ret=q.pr('rt',L('M0 0h-26m8-7l-8 7 8 7','r',3.6),{k:[[0,{x:112,y:64,o:0}],[.7,{o:0},'l'],[.74,{o:1},'o'],[.88,{o:1,x:104},'io'],[.96,{o:0},'io'],[.99,{o:0}]]});
+ return c1+c2+bill+arr+ret}) ;
+D('let','g',3.6,.5,q=>{
+ const ic=IK(76,97,'R',96,80);
+ const p=q.ch('p',76,97,{c:'v',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{f:'f',a2s:80,a2e:90},'io'],[.22,{a2s:ic[0],a2e:ic[1]+10,f:'h',tr:2},'io'],[.3,{a2s:ic[0]-6,a2e:ic[1]+30,tr:3,f:'g'},'io'],[.4,{a2s:ic[0],a2e:ic[1]},'io'],[.7,{a2s:ic[0],a2e:ic[1],f:'g'},'io'],[.88,{a2s:12,a2e:8,tr:0,f:'h'},'io']]});
+ const gate=q.pr('gt',R(0,6,28,6,'k',2)+R(0,26,28,6,'k',2)+R(0,46,28,6,'k',2),{px:0,py:0,k:[[0,{x:150,y:66,sx:1},'io'],[.28,{sx:1},'io'],[.44,{sx:.1},'o'],[.8,{sx:.1},'io'],[.9,{sx:1},'io']]});
+ const dog=q.pr('dg',E(0,0,16,10,'#e8b06a')+C(18,-8,9,'#e8b06a')+S_('M12 -14l-2-9 7 4zM24 -14l2-9-7 4z','#b8803a')+C(21,-9,1.5,'n')+C(26,-6,2,'n')+R(-12,6,4,8,'#e8b06a',2)+R(8,6,4,8,'#e8b06a',2)+q.pr('tl',L('M-16 -4q-10-4-8-12','#e8b06a',4),{px:-16,py:-4,osc:{r:[22,6,0]}}),{px:0,py:0,k:[[0,{x:132,y:114,o:1},'l'],[.4,{x:132,y:114},'io'],[.56,{x:176,y:110},'io'],[.72,{x:218,y:114},'io'],[.99,{x:218,y:114},'l'],[.995,{x:132,y:114}]],osc:{y:[1.4,8,0]}});
+ const ok=q.pr('ok',R(0,0,34,20,'w',10)+TX(17,15,'OK!',12,'g'),{px:17,py:10,k:[[0,{x:70,y:28,s:0,o:0}],[.26,{s:0,o:0},'b'],[.34,{s:1,o:1},'b'],[.7,{s:1,o:1},'io'],[.8,{s:.5,o:0},'io'],[.99,{o:0}]]});
+ return L('M146 66v60','rgba(0,0,0,0)',1)+R(144,66,6,60,'k',2)+dog+gate+p+ok}) ;
+D('lose','a',3.8,.55,q=>{
+ const p=q.ch('p',80,97,{c:'b',k:[[0,{f:'h',a2s:60,a2e:70},'io'],[.08,{f:'f',a2s:80,a2e:80},'io'],[.2,{f:'o',a2s:100,a2e:50,by:-3,hd:-4},'o'],[.34,{f:'s',a2s:70,a2e:60,hd:6,by:0,tr:4},'io'],[.52,{f:'s',tr:5,hd:10},'io'],[.62,{a2s:130,a2e:80,a1s:130,a1e:80,tr:2,hd:0,f:'o'},'io'],[.74,{a2s:130,a2e:80,a1s:60,a1e:60},'io'],[.9,{f:'s',a2s:12,a2e:8,a1s:12,a1e:8,tr:2,hd:6},'io'],[.97,{tr:0,hd:0,f:'h'},'io']]});
+ const key=q.pr('ky',C(-9,0,5.5,'y')+C(-9,0,2.4,'#ffe9a8')+R(-3,-1.8,17,3.6,'y',1.5)+R(9,0,3,6,'y',1),{px:0,py:0,k:[[0,{x:98,y:92,r:20,o:1},'l'],[.1,{x:98,y:92,r:20},'io'],[.14,{x:100,y:92,r:60,o:1},'io'],[.2,{x:104,y:106,r:140},'i'],[.3,{x:118,y:112,r:200},'o'],[.34,{x:120,y:116,r:210},'io'],[.4,{x:122,y:118,r:210,o:1},'io'],[.48,{x:124,y:126,o:0},'i'],[.99,{o:0}],[.995,{x:98,y:92,r:20,o:1}]]});
+ const hole=E(124,126,13,4,'#35405f');
+ const qm=q.pr('qm',qmM('v',22),{k:[[0,{x:138,y:60,o:0,s:0}],[.5,{s:0,o:0},'b'],[.6,{s:1,o:1},'b'],[.88,{o:1},'io'],[.95,{o:0},'io'],[.99,{o:0}]],osc:{r:[8,2,0]}});
+ const sw=q.pr('sw',S_('M0 -5q4 6 0 9q-4-3 0-9z','#6fc3ff'),{k:[[0,{x:86,y:56,o:0}],[.4,{o:0},'l'],[.42,{o:1,y:56},'o'],[.56,{y:70,o:0},'i'],[.99,{o:0}]]});
+ return hole+p+key+qm+sw}) ;
+D('make','y',4.2,.8,q=>{
+ const ic=IK(60,97,'R',96,92);
+ const p=q.ch('p',60,97,{c:'r',acc:'',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.06,{a2s:ic[0],a2e:ic[1],f:'f',tr:4},'io'],...[.12,.17,.22,.27,.32,.37].map((t,i)=>[t,{a2s:ic[0]+(i%2?-8:8),a2e:ic[1]+(i%2?10:-6),tr:4+(i%2)*2},'io']),[.44,{a2s:ic[0]-14,a2e:ic[1]+10,f:'g'},'io'],[.58,{a2s:ic[0],a2e:ic[1]},'io'],[.68,{a2s:70,a2e:60,tr:0,f:'o'},'io'],[.78,{a2s:140,a2e:30,a1s:140,a1e:30,by:-8,f:'g'},'o'],[.86,{by:0,a2s:80,a1s:80},'i'],[.94,{a2s:12,a1s:12,a2e:8,a1e:8,f:'h'},'io']]});
+ const bowl=q.pr('bw',S_('M-18 0h36q-2 18-18 18t-18-18z','b')+E(0,0,18,4,'#f6e6c8')+R(-18,-2,36,3,'w',1),{px:0,py:0,k:[[0,{x:104,y:96,o:1},'l'],[.6,{o:1},'io'],[.62,{o:0},'h'],[.99,{o:0}],[.995,{o:1}]]});
+ const spoon=q.pr('sp',R(-1.4,-26,2.8,30,'m',1.4)+E(0,2,4,6,'m'),{px:0,py:0,k:[[0,{x:104,y:90,o:1,r:0},'l'],[.06,{x:104,y:92},'io'],[.12,{r:14},'io'],[.17,{r:-14},'io'],[.22,{r:14},'io'],[.27,{r:-14},'io'],[.32,{r:14},'io'],[.37,{r:-14},'io'],[.44,{r:0,y:60,o:1},'io'],[.5,{o:0},'io'],[.99,{o:0}],[.995,{o:1,r:0,y:90}]]});
+ const cake=q.pr('ck',R(-24,-14,48,14,'#f3c28a',4)+R(-24,-4,48,6,'#6b4429',2)+R(-22,-26,44,13,'#fff3e0',5)+R(-22,-34,44,10,'#ff9bb4',5)+C(-12,-37,2.6,'r')+C(0,-39,2.6,'r')+C(12,-37,2.6,'r')+R(-1.4,-46,2.8,10,'b',1)+q.pr('fl',E(0,0,2,4,'y'),{px:0,py:0,osc:{sy:[.2,6,0]},base:{x:0,y:-50}}),{px:0,py:0,k:[[0,{x:136,y:116,s:0,o:0}],[.58,{s:0,o:0},'o'],[.7,{s:1.15,o:1},'b'],[.78,{s:1,o:1},'io'],[.92,{o:1},'io'],[.97,{s:.6,o:0},'io'],[.99,{o:0,s:0}]]});
+ const tw=q.pr('tw',star(0,0,1,'y'),{k:[[0,{x:114,y:76,o:0,s:0}],[.68,{s:0},'b'],[.74,{s:1,o:1},'io'],[.86,{s:.3,o:0},'io'],[.99,{o:0}]],osc:{r:[20,2,0]}});
+ return p+bowl+spoon+cake+tw+R(88,112,46,14,'k',3)+q.pr('flr',C(0,0,2.4,'w'),{k:[[0,{x:100,y:82,o:0}],[.2,{y:76,o:.9},'io'],[.4,{y:64,o:0},'io'],[.99,{o:0}]],osc:{x:[4,2,0]}})}) ;
+D('mean','v',3.8,.5,q=>{
+ const c1=q.ch('a',58,97,{c:'b',k:[[0,{f:'t',a2s:12,a2e:8},'io'],[.1,{a2s:90,a2e:40,f:'t'},'io'],[.3,{a2s:96,a2e:34,tr:2},'io'],[.5,{a2s:30,a2e:30,f:'g'},'io'],[.7,{a2s:20,f:'t'},'io'],[.9,{a2s:12,a2e:8,f:'h'},'io']]});
+ const c2=q.ch('b',142,97,{c:'r',fl:-1,k:[[0,{f:'f'},'io'],[.36,{f:'o',hd:-4},'io'],[.46,{f:'g',hd:0,a2s:130,a2e:30,by:-8},'o'],[.56,{by:0,a2s:80},'i'],[.72,{a2s:60,a2e:90,f:'g'},'io'],[.9,{a2s:12,a2e:8,f:'h'},'io']]});
+ const b1=q.pr('b1',R(0,0,52,24,'w',10)+S_('M10 22l-4 9 14-8z','w')+TX(26,17,'Hello',13,'b'),{px:10,py:30,k:[[0,{x:50,y:30,s:0,o:0}],[.08,{s:0,o:0},'b'],[.16,{s:1,o:1},'b'],[.38,{s:1,o:1},'io'],[.44,{s:.6,o:0},'io'],[.99,{o:0}]]});
+ const b2=q.pr('b2',R(0,0,52,24,'w',10)+S_('M42 22l4 9-14-8z','w')+TX(26,17,'سلام',13,'r'),{px:42,py:30,k:[[0,{x:98,y:30,s:0,o:0}],[.5,{s:0,o:0},'b'],[.58,{s:1,o:1},'b'],[.82,{s:1,o:1},'io'],[.9,{s:.6,o:0},'io'],[.99,{o:0}]]});
+ const eq=q.pr('eq',TX(0,0,'=',20,'v'),{k:[[0,{x:100,y:68,o:0,s:0}],[.46,{o:0,s:0},'b'],[.56,{o:1,s:1},'b'],[.8,{o:1},'io'],[.9,{o:0},'io'],[.99,{o:0}]]});
+ return c1+c2+b1+b2+eq}) ;
+D('meet','g',3.6,.5,q=>{
+ const a=IK(100,97,'R',100,92);
+ const c1=q.ch('a',-20,97,{c:'b',k:[...WK(3,{t0:0,t1:.5,arm:12,ae:10,pre:false,post:false}),[0,{bx:0,f:'h'},'l'],[.5,{bx:98,f:'g'},'o'],[.54,{bx:98,f:'g',a2s:100,a2e:60},'io'],...[.58,.62,.66,.7].map((t,i)=>[t,{bx:98,a2s:96+(i%2?-8:6),a2e:60},'io']),[.78,{bx:98,a2s:12,a2e:8},'io'],[.86,{bx:98,f:'g'},'io'],[.98,{bx:98},'l'],[.99,{bx:0}]]});
+ const c2=q.ch('b',220,97,{c:'r',fl:-1,k:[...WK(3,{t0:0,t1:.5,arm:12,ae:10,pre:false,post:false}),[0,{bx:0,f:'h'},'l'],[.5,{bx:-98,f:'g'},'o'],[.54,{bx:-98,f:'g',a2s:100,a2e:60},'io'],...[.58,.62,.66,.7].map((t,i)=>[t,{bx:-98,a2s:96+(i%2?6:-8),a2e:60},'io']),[.78,{bx:-98,a2s:12,a2e:8},'io'],[.86,{bx:-98,f:'g'},'io'],[.98,{bx:-98},'l'],[.99,{bx:0}]]});
+ const hh=q.pr('hh',heart(0,0,1.2,'r'),{k:[[0,{x:100,y:44,o:0,s:0}],[.52,{s:0,o:0},'b'],[.6,{s:1,o:1},'b'],[.9,{y:30,o:0},'io'],[.99,{o:0}]]});
+ return c1+c2+hh}) ;
+D('pay','g',3.6,.5,q=>{
+ const ic=IK(60,97,'R',100,86);
+ const p=q.ch('p',60,97,{c:'b',hold:{R:`<g transform="rotate(20)">${q.pr('cd',R(-10,-6,20,13,'#3b82e0',2)+R(-10,-3,20,3,'n',0)+R(-8,2,8,2,'w',1),{px:0,py:0,k:[[0,{o:1}]],base:{}})}</g>`},k:[[0,{f:'h',a2s:60,a2e:90},'io'],[.14,{a2s:ic[0]-20,a2e:ic[1]+20,f:'g'},'io'],[.3,{a2s:ic[0],a2e:ic[1]},'o'],[.36,{a2s:ic[0],a2e:ic[1]},'io'],[.5,{a2s:ic[0]-10,a2e:ic[1]+16,f:'g'},'io'],[.7,{a2s:60,a2e:90,f:'g'},'io'],[.9,{a2s:12,a2e:8,f:'h'},'io']]});
+ const term=R(112,78,28,38,'n',5)+R(116,82,20,14,'#2fd09a',2)+R(116,100,6,4,'m',1)+R(124,100,6,4,'m',1)+R(116,107,6,4,'m',1)+R(124,107,6,4,'m',1)+R(98,112,56,4,'k',2);
+ const ok=q.pr('ok',C(0,0,10,'g')+L('M-5 0l4 4 7-8','w',3),{px:0,py:0,k:[[0,{x:126,y:60,s:0,o:0}],[.32,{s:0,o:0},'l'],[.36,{s:1.2,o:1},'b'],[.7,{s:1,o:1},'io'],[.8,{s:.5,o:0},'io'],[.99,{o:0}]]});
+ const bp=q.pr('bp',L('M0 0q6 -6 0 -12M5 -2q9 -8 0 -16','g',2.4),{k:[[0,{x:132,y:80,o:0}],[.3,{o:0},'l'],[.33,{o:1},'o'],[.5,{o:0,x:136},'io'],[.99,{o:0}]]});
+ return term+p+ok+bp+q.pr('cs',coinM(),{k:[[0,{x:0,y:0,o:0}],[.99,{o:0}]]})}) ;
+D('put','a',3.6,.5,q=>{
+ const ic=IK(60,97,'R',96,80),ic2=IK(60,97,'R',112,90);
+ const bk=bookM('r');
+ const p=q.ch('p',58,97,{c:'v',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{a2s:ic[0],a2e:ic[1],f:'f'},'io'],[.4,{a2s:ic[0]+8,a2e:ic[1]-10,tr:4},'io'],[.56,{a2s:ic2[0],a2e:ic2[1],tr:6,f:'g'},'io'],[.62,{a2s:ic2[0],a2e:ic2[1]},'io'],[.76,{a2s:20,a2e:20,tr:0,f:'g'},'io'],[.9,{a2s:12,a2e:8,f:'h'},'io']]});
+ const b=q.pr('bk',M('scale(.8)',bk),{px:0,py:0,k:[...q.follow('p','R',.1,.62,8,0,10,0).map(([t,o,e])=>[t,{...o,o:1},e]),[.64,{x:122,y:96,r:0},'o'],[.7,{x:122,y:97},'sp'],[.9,{x:122,y:97,o:1},'io'],[.96,{o:0},'io'],[.99,{o:0}],[.995,{o:1}]]});
+ const bump=q.pr('bm',L('M0 0l-6-5M0 0l6-5M0 0v-7','m',2),{k:[[0,{x:122,y:90,o:0}],[.63,{o:0},'l'],[.66,{o:1},'o'],[.78,{o:0},'io'],[.99,{o:0}]]});
+ return tableM(86,100,64)+p+b+bump}) ;
+D('read','g',4.2,.5,q=>{
+ const SIT={by:13,l1h:88,l2h:88,l1k:88,l2k:88};
+ const p=q.ch('p',70,97,{c:'v',k:[[0,{...SIT,f:'f',a1s:50,a2s:50,a1e:100,a2e:100,tr:6,hd:8},'io'],[.2,{...SIT,hd:10,f:'f'},'io'],[.32,{...SIT,f:'o',hd:6},'io'],[.4,{...SIT,a2s:58,hd:8,f:'g'},'io'],[.6,{...SIT,hd:12,f:'f'},'io'],[.74,{...SIT,f:'g',hd:6},'io'],[.9,{...SIT,f:'f',hd:8},'io']]});
+ const page=q.pr('pg',S_('M0 0q10-6 20 0v22q-10-6-20 0z','w')+L('M3 6q7-3 14 0M3 12q7-3 14 0','m',1.2),{px:0,py:11,k:[[0,{x:102,y:80,sx:1},'l'],[.28,{sx:1},'io'],[.34,{sx:.3,r:-4},'io'],[.4,{sx:-1,r:0},'io'],[.44,{sx:-1,o:1},'io'],[.5,{sx:-1,o:0},'h'],[.99,{sx:1,o:0}],[.995,{o:1}]]});
+ const chair=R(48,100,34,5,'k',2)+R(50,105,4,20,'k',1)+R(76,105,4,20,'k',1)+R(48,78,5,26,'k',2);
+ return chair+p+q.pr('bk2',M('translate(0 0)',bookM('r').replace('M-20 0','M-20 0')),{k:[[0,{x:104,y:84,r:-4,s:1}]]})+page+q.pr('zz',TX(0,0,'✓',12,'g'),{k:[[0,{o:0,x:120,y:60}],[.74,{o:0},'l'],[.78,{o:1},'o'],[.9,{o:0,y:52},'io'],[.99,{o:0}]]})}) ;
+D('lie','b',4,.5,q=>{
+ const LIE={l1h:88,l2h:88,l1k:0,l2k:0,tr:-88,by:3};
+ const p=q.ch('p',70,102,{c:'g',k:[[0,{...LIE,f:'c',hd:2,a1s:150,a1e:140,a2s:150,a2e:140},'io'],[.5,{...LIE,f:'c',hd:-2,a1s:150,a1e:140,a2s:150,a2e:140},'io']]});
+ const cl=(x,y,s,d,id)=>q.pr('cl'+id,M(`scale(${s})`,cloudM('w')),{k:[[0,{x,y},'l'],[.9999,{x:x-d,y},'l']]});
+ const bird=q.pr('bd',L('M-6 0q3-5 6 0q3-5 6 0','n',2),{k:[[0,{x:210,y:30},'l'],[.9999,{x:-20,y:24},'l']],osc:{y:[3,5,0]}});
+ return sunM&&q.pr('sn',sunM(11,1),{k:[[0,{x:168,y:26}]],osc:{r:[6,1,0]}})+cl(180,40,1.3,260,0)+cl(90,22,1,200,1)+bird+R(0,108,200,18,'#7fc79a',0)+q.pr('gr',S_('M0 108q6-10 4 0M20 108q6-12 4 0M60 108q5-9 3 0M110 108q6-11 4 0M150 108q5-9 3 0M184 108q6-12 4 0','#3a9a64'),{})+p+q.pr('fl',C(0,0,2.4,'y'),{k:[[0,{x:120,y:104}]]})+q.pr('zz',heart(0,0,.8,'r'),{k:[[0,{x:104,y:70,o:0,s:0}],[.5,{s:0,o:0},'b'],[.58,{o:1,s:1},'b'],[.9,{y:50,o:0},'io'],[.99,{o:0}]]})}) ;
+/* ===== دسته‌ی ۶: ride … send ===== */
+const road=(q,dx=-120)=>q.pr('rd',L('M0 128h18M40 128h18M80 128h18M120 128h18M160 128h18M200 128h18M240 128h18','#8a99b8',3),{k:[[0,{x:0},'l'],[.9999,{x:dx},'l']]});
+D('ride','a',3.2,.5,q=>{
+ const wheel=(x)=>q.pr('wh'+x,`<circle r="17" fill="none" stroke="#23304f" stroke-width="3.4"/>`+L('M-17 0h34M0 -17v34M-12 -12l24 24M-12 12l24 -24','m',1.2),{px:0,py:0,spin:0,k:[[0,{x,y:112,r:0},'l'],[.9999,{x,y:112,r:360},'l']]});
+ const p=q.ch('p',88,86,{c:'r',k:[[0,{by:0,l1h:60,l2h:-10,l1k:70,l2k:20,a1s:50,a2s:50,a1e:20,a2e:20,tr:14,f:'g'},'l'],...[0,1,2,3,4,5,6,7].map(i=>{const ph=i/8*Math.PI*2;return[i/8,{l1h:44+Math.cos(ph)*26,l1k:60-Math.sin(ph)*40,l2h:44-Math.cos(ph)*26,l2k:60+Math.sin(ph)*40,tr:14+Math.sin(ph*2)*.8,by:Math.abs(Math.sin(ph))*.8,a1s:50,a2s:50,a1e:20,a2e:20,f:'g'},'l']})],gy:112});
+ const frame=L('M60 112L88 108L112 112M88 108L80 80H100L112 112','r',4)+L('M80 80l-5-6h10','n',4)+L('M100 80l8-8','n',4);
+ const hl=q.pr('hl',L('M0 0h20M-4 8h22','w',3),{k:LX(20,60,260,-40,230,{o:.8})});
+ const tr=q.pr('tr',tree(0,126,.8)+tree(90,126,.8)+tree(180,126,.8)+tree(270,126,.8),{k:[[0,{x:0},'l'],[.9999,{x:-90},'l']]});
+ return q.pr('cl',cloudM('w'),{k:LX(150,30)})+tr+road(q,-120)+L('M0 130h200','rgba(0,0,0,.05)',1)+hl+q.pr('bike',wheel(60)+wheel(112)+frame+p,{osc:{y:[.8,6,0]},px:0,py:0})}) ;
+D('ring','y',3.4,.4,q=>{
+ const bell=S_('M-14 12q2-6 2-14q0-12 12-12t12 12q0 8 2 14z','y')+R(-16,12,32,4,'#d9a32b',2)+C(0,19,4,'#a8714a')+L('M-8 -6q-2 6-2 12','w',1.8);
+ const sw=q.pr('bl',bell,{px:0,py:-14,k:[[0,{x:124,y:56,r:0},'sp'],[.04,{r:0},'io'],[.1,{r:-28},'io'],[.18,{r:28},'io'],[.26,{r:-22},'io'],[.34,{r:20},'io'],[.42,{r:-14},'io'],[.5,{r:12},'io'],[.58,{r:-8},'io'],[.66,{r:5},'io'],[.76,{r:0},'io'],[.99,{r:0}]]});
+ const rg=d=>q.pr('rg'+d,`<path d="M-20 0q-6 -10 0 -20M20 0q6 -10 0 -20" fill="none" stroke="#f0a000" stroke-width="2.6" stroke-linecap="round"/>`,{k:[[0,{x:124,y:56,o:0,s:.6}],[d,{o:0,s:.6},'l'],[d+.02,{o:1,s:.8},'o'],[d+.2,{o:0,s:1.7},'o'],[.99,{o:0}]]});
+ const ic=IK(80,97,'R',100,76);
+ const p=q.ch('p',80,97,{c:'b',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.06,{a2s:140,a2e:30,f:'g'},'io'],[.1,{f:'o'},'io'],[.76,{a2s:140,a2e:30,f:'o'},'io'],[.9,{a2s:12,a2e:8,f:'h'},'io']]});
+ const nt=(d,c)=>q.pr('n'+d,TX(0,0,'♪',14,c),{k:[[0,{x:124,y:40,o:0}],[d,{o:0},'l'],[d+.02,{o:1},'o'],[d+.3,{x:150+d*20,y:10,o:0},'io'],[.99,{o:0}]],osc:{x:[4,2,d*7]}});
+ return L('M124 0v34','n',3)+R(100,0,48,5,'k',2)+p+sw+rg(.1)+rg(.3)+rg(.5)+nt(.14,'r')+nt(.36,'b')+nt(.56,'v')}) ;
+D('rise','#ffd8b0',4.2,.7,q=>{
+ const sun=q.pr('sn',sunM(18,1),{k:[[0,{x:100,y:150,s:1},'l'],[.12,{y:150},'io'],[.7,{x:100,y:78,s:1.15},'o'],[.9,{y:76},'io'],[.97,{y:150},'io']],osc:{r:[5,1,0]}});
+ const glow=q.pr('gw',C(0,0,40,'rgba(255,214,120,.45)'),{k:[[0,{x:100,y:150,o:0},'l'],[.12,{o:0},'io'],[.7,{x:100,y:78,o:1},'o'],[.9,{o:1},'io'],[.97,{y:150,o:0},'io']]});
+ const sky=q.pr('sk',R(0,0,200,140,'#7fb8f2',0),{k:[[0,{o:1}],[.1,{o:.0},'io'],[.7,{o:.0},'io']]});
+ const mt=S_('M-10 128L40 66L74 104L108 56L150 108L180 80L210 128z','#8a7ab8')+S_('M26 80L40 66L54 84L40 80z','w')+S_('M96 70L108 56L122 76L108 72z','w');
+ const mt2=S_('M-10 128L20 96L50 116L90 88L130 118L170 96L210 128z','#5d4f8a');
+ const bird=i=>q.pr('bd'+i,L('M-6 0q3-5 6 0q3-5 6 0','n',1.8),{k:[[0,{x:20+i*30,y:60,o:0}],[.6,{o:0},'l'],[.65,{o:1},'o'],[.95,{x:130+i*20,y:40-i*4,o:0},'l'],[.99,{o:0}]],osc:{y:[2,3,i]}});
+ return q.pr('sd',R(0,0,200,140,'#ff9f6a',0),{k:[[0,{o:.45}],[.7,{o:0},'io'],[.9,{o:0},'io'],[.97,{o:.45},'io']]})+glow+sun+M('',mt)+mt2+R(0,124,200,16,'#3f3366',0)+bird(0)+bird(1)+bird(2)}) ;
+D('run','g',2.4,.3,q=>{
+ const p=q.ch('p',88,97,{c:'r',k:[...RUN(3,{t0:0,t1:1,pre:false,post:false})]});
+ const sp=i=>q.pr('sp'+i,L('M0 0h26','w',3),{k:LX(30+i*40,50+i*14,260,-40,230,{o:.8})});
+ const tr=q.pr('tr',tree(0,126,.9)+tree(100,126,.9)+tree(200,126,.9)+tree(300,126,.9),{k:[[0,{x:0},'l'],[.9999,{x:-100},'l']]});
+ const dust=i=>q.pr('du'+i,C(0,0,3,'rgba(255,255,255,.8)'),{k:[[0,{x:70,y:124,o:.8,s:.4},'l'],[.33,{x:52,y:116,o:0,s:1.4},'o'],[.34,{x:70,y:124,o:.8,s:.4},'l'],[.99,{o:0,x:52,y:116,s:1.4}]]});
+ return tr+road(q,-120)+sp(0)+sp(1)+sp(2)+sp(3)+p+q.pr('d0',C(0,0,3.4,'rgba(255,255,255,.85)'),{k:[[0,{x:66,y:123,o:.9,s:.4},'l'],[.5,{x:44,y:112,o:0,s:1.5},'o'],[.5001,{x:66,y:123,o:0,s:.4},'l'],[.9999,{x:44,y:112,o:0,s:1.5},'o']]})}) ;
+D('say','b',3.4,.5,q=>{
+ const p=q.ch('p',70,97,{c:'v',k:[[0,{f:'t',a2s:12,a2e:8},'io'],[.1,{a2s:100,a2e:60,f:'t',tr:2},'io'],...[.14,.22,.3,.38].map((t,i)=>[t,{a2s:100+(i%2?10:-6),a2e:60},'io']),[.5,{a2s:100,f:'g'},'io'],[.7,{a2s:12,a2e:8,f:'g',tr:0},'io'],[.88,{f:'h'},'io']]});
+ const bub=q.pr('bb',R(0,0,78,34,'w',14)+S_('M10 32l-4 12 17-11z','w')+TX(39,23,'Hello!',16,'b'),{px:10,py:40,k:[[0,{x:90,y:22,s:0,o:0}],[.06,{s:0,o:0},'b'],[.16,{s:1,o:1},'b'],[.64,{s:1,o:1},'io'],[.74,{s:.6,o:0},'io'],[.99,{o:0}]]});
+ const wv=i=>q.pr('wv'+i,L('M0 -8q6 8 0 16','b',2.6),{k:[[0,{x:90,y:76,o:0,s:.4}],[.12+i*.06,{o:0,s:.4},'l'],[.14+i*.06,{o:.9,s:.6},'o'],[.3+i*.06,{x:104+i*4,o:0,s:1.3},'o'],[.99,{o:0}]]});
+ return p+bub+wv(0)+wv(1)+wv(2)}) ;
+D('see','a',3.6,.5,q=>{
+ const eye=E(0,0,44,28,'w')+`<ellipse cx="0" cy="0" rx="44" ry="28" fill="none" stroke="#23304f" stroke-width="4"/>`;
+ const iris=q.pr('ir',C(0,0,17,'#3b82e0')+C(0,0,9,'n')+C(-5,-5,4,'w'),{k:[[0,{x:0,y:0},'io'],[.2,{x:-16,y:2},'io'],[.4,{x:16,y:-2},'io'],[.6,{x:0,y:6},'io'],[.8,{x:0,y:-2,s:1.1},'io']]});
+ const lid=q.pr('ld',S_('M-46 -2q46-60 92 0v-34h-92z','#d8f0ff')+S_('M-46 2q46 60 92 0v34h-92z','#d8f0ff'),{k:[[0,{sy:.0},'l'],[.9,{sy:0},'io'],[.93,{sy:1},'io'],[.96,{sy:0},'io']],px:0,py:0,base:{x:0,y:0}});
+ const lids=q.pr('lt',R(-46,-30,92,30,'#d8f0ff',0),{px:0,py:-30,k:[[0,{sy:0,y:0},'l'],[.5,{sy:0},'io'],[.54,{sy:1},'io'],[.6,{sy:0},'io']]});
+ const lb=q.pr('lb',R(-46,0,92,30,'#d8f0ff',0),{px:0,py:30,k:[[0,{sy:0,y:0},'l'],[.5,{sy:0},'io'],[.54,{sy:1},'io'],[.6,{sy:0},'io']]});
+ const lashes=L('M-30 -22l-4 -9M-14 -27l-1 -10M4 -28l1 -10M22 -24l5 -9','n',3);
+ const star2=q.pr('st',star(0,0,1,'y'),{k:[[0,{x:146,y:46,o:0,s:0}],[.38,{o:0,s:0},'b'],[.46,{o:1,s:1.1},'b'],[.7,{o:0,s:.4},'io'],[.99,{o:0}]],osc:{r:[16,2,0]}});
+ return `<g transform="translate(100 70)">${eye}${iris}</g>`+`<g transform="translate(100 70)">${lids}${lb}</g>`+`<g transform="translate(100 70)">${lashes}</g>`+star2}) ;
+D('seek','y',4,.55,q=>{
+ const p=q.ch('p',70,97,{c:'b',k:[[0,{f:'f',a2s:150,a2e:20,a1s:150,a1e:20,tr:2,hd:-6},'io'],[.12,{f:'o',hd:-12,br:-.4},'io'],[.24,{hd:10},'io'],[.36,{hd:-10},'io'],[.5,{hd:4,f:'o'},'io'],[.6,{f:'g',a2s:150,by:-8,a1s:150},'o'],[.7,{by:0},'i'],[.84,{f:'g',a2s:12,a1s:12,a2e:8,a1e:8,hd:0},'io']]});
+ const qm=q.pr('qm',qmM('v',22),{k:[[0,{x:104,y:44,o:1,s:1}],[.5,{o:1},'io'],[.54,{o:0,s:.3},'io'],[.99,{o:0}],[.995,{o:1,s:1}]],osc:{y:[3,2,0]}});
+ const ex=q.pr('ex',TX(0,0,'!',26,'g'),{k:[[0,{x:104,y:44,o:0,s:0}],[.5,{o:0,s:0},'b'],[.58,{o:1,s:1.2},'b'],[.82,{o:1},'io'],[.9,{o:0},'io'],[.99,{o:0}]]});
+ const f=q.pr('fn',R(0,0,0,0,'w'),{});
+ const tgt=q.pr('tg',C(0,0,9,'y')+star(0,0,.6,'r'),{k:[[0,{x:150,y:100,o:1,s:1}],[.5,{o:1},'io'],[.58,{s:1.4},'b'],[.7,{s:1.2},'io'],[.92,{s:1.2},'io'],[.96,{o:0},'io'],[.99,{o:0}],[.995,{o:1,s:1}]],osc:{r:[0,1,0]}});
+ const dots=q.pr('sc',`<path d="M0 0L60 -20M0 0L60 0M0 0L60 20" stroke="rgba(100,100,200,.3)" stroke-width="2" stroke-dasharray="4 4"/>`,{k:[[0,{x:90,y:62,o:1}],[.5,{o:1},'io'],[.54,{o:0},'io'],[.99,{o:0}],[.995,{o:1}]]});
+ return R(110,60,40,66,'k',3)+R(116,66,28,22,'#8a5a3a',2)+q.pr('bs',C(0,0,0,'w'),{})+p+dots+qm+ex+tgt}) ;
+D('sell','y',3.8,.5,q=>{
+ const ic=IK(130,97,'R',2*130-100,86);
+ const c2=q.ch('b',130,97,{c:'r',fl:-1,k:[[0,{f:'g',a2s:12,a2e:8},'io'],[.14,{a2s:ic[0]-20,a2e:ic[1]+20,f:'g'},'io'],[.3,{a2s:ic[0],a2e:ic[1],f:'g'},'io'],[.56,{a2s:ic[0],a2e:ic[1]},'io'],[.7,{a2s:12,a2e:8,f:'g'},'io'],[.9,{f:'h'},'io']]});
+ const ic1=IK(70,97,'R',100,84);
+ const c1=q.ch('a',70,97,{c:'b',k:[[0,{f:'h'},'io'],[.3,{f:'g',a2s:ic1[0],a2e:ic1[1]},'io'],[.5,{a2s:ic1[0],a2e:ic1[1]},'io'],[.62,{f:'g',a2s:12,a2e:8},'io'],[.9,{f:'h'},'io']]});
+ const app=C(0,0,8,'r')+L('M0 -8q2-5 5-5','g',2)+S_('M0 -8q4-5 8-2q-3 4-8 2z','g');
+ const ap=q.pr('ap',app,{k:[[0,{x:136,y:88,o:1,s:1},'l'],[.3,{x:112,y:86},'io'],[.48,{x:92,y:88},'io'],[.56,{x:80,y:98,s:1},'io'],[.62,{o:0},'io'],[.99,{o:0}],[.995,{x:136,y:88,o:1}]]});
+ const coin=q.pr('cn',coinM(),{k:[[0,{x:80,y:100,o:0,s:.4}],[.4,{o:0,s:.4},'l'],[.44,{o:1,s:1},'o'],[.56,{x:110,y:92},'io'],[.7,{x:130,y:98,o:1},'io'],[.76,{o:0,s:.4},'io'],[.99,{o:0}]]});
+ const stall=R(118,92,60,6,'k',2)+R(122,98,6,28,'k',1)+R(168,98,6,28,'k',1)+S_('M110 60h76l-8 18h-60z','r')+L('M122 60l-2 18M140 60v18M158 60v18M176 60l2 18','w',3);
+ return stall+c1+c2+ap+coin+q.pr('sgn',R(0,0,36,14,'w',3)+TX(18,11,'$5',10,'g'),{k:[[0,{x:20,y:60}]]})}) ;
+D('send','b',3.6,.5,q=>{
+ const ic=IK(60,97,'R',90,78);
+ const p=q.ch('p',60,97,{c:'v',k:[[0,{f:'h',a2s:60,a2e:90},'io'],[.1,{a2s:60,a2e:90,f:'f'},'io'],[.28,{a2s:ic[0],a2e:ic[1],f:'f'},'io'],[.36,{a2s:ic[0]+6,a2e:ic[1],f:'g'},'o'],[.5,{a2s:30,a2e:40,f:'g'},'io'],[.7,{a2s:12,a2e:8,f:'g'},'io'],[.88,{f:'h'},'io']]});
+ const env=q.pr('ev',R(-12,-8,24,16,'w',2)+L('M-12 -8l12 9 12-9','m',1.8)+R(-12,-8,24,16,'none',2),{px:0,py:0,k:[...q.follow('p','R',0,.3,6,-4,8,0).map(([t,o,e])=>[t,{...o,s:1,o:1},e]),[.36,{x:92,y:78,s:1,o:1},'io'],[.46,{x:116,y:68,r:-8,s:1},'io'],[.58,{x:140,y:60,r:12},'io'],[.64,{x:150,y:80,r:0,s:.6},'i'],[.66,{o:0},'h'],[.99,{o:0}],[.995,{o:1}]]});
+ const mb=R(150,70,28,22,'r',8)+R(158,92,12,34,'k',2)+R(154,78,16,6,'n',2)+q.pr('fg',R(0,0,12,6,'y',1),{px:0,py:3,k:[[0,{x:176,y:74,r:-80}],[.64,{r:-80},'io'],[.7,{r:0},'sp'],[.88,{r:0},'io'],[.95,{r:-80},'io']]});
+ const tr=q.pr('tr',L('M0 0h10M-8 6h14M-4 12h8','m',2.4),{k:[[0,{x:70,y:60,o:0}],[.34,{o:0},'l'],[.4,{o:.9},'o'],[.6,{x:100,o:0},'io'],[.99,{o:0}]]});
+ const ok=q.pr('ok',C(0,0,9,'g')+L('M-4 0l3 3 5-6','w',2.6),{k:[[0,{x:164,y:56,o:0,s:0}],[.68,{s:0,o:0},'b'],[.76,{s:1.1,o:1},'b'],[.9,{o:1},'io'],[.96,{o:0},'io'],[.99,{o:0}]]});
+ return p+tr+mb+env+ok}) ;
+/* ===== دسته‌ی ۷: set … speak ===== */
+D('set','y',4,.7,q=>{
+ const ic=IK(60,97,'R',96,86);
+ const p=q.ch('p',58,97,{c:'g',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.06,{a2s:ic[0],a2e:ic[1],f:'f'},'io'],[.2,{a2s:ic[0]-10,a2e:ic[1]+10,tr:3},'io'],[.3,{a2s:ic[0],a2e:ic[1]},'io'],[.4,{a2s:ic[0]-10,a2e:ic[1]+10},'io'],[.5,{a2s:ic[0],a2e:ic[1]},'io'],[.6,{a2s:ic[0]-10,a2e:ic[1]+10},'io'],[.7,{a2s:ic[0],a2e:ic[1]},'io'],[.8,{a2s:20,a2e:16,tr:0,f:'g'},'io'],[.92,{f:'h',a2s:12,a2e:8},'io']]});
+ const it=(id,html,x,t)=>q.pr(id,html,{k:[[0,{x:x-8,y:60,o:0,r:0}],[t-.08,{x:x-8,y:70,o:0},'l'],[t-.06,{y:74,o:1},'o'],[t,{x,y:96,r:0},'i'],[t+.03,{y:93},'o'],[t+.07,{y:96},'i'],[.9,{y:96,o:1},'io'],[.96,{o:0},'io'],[.99,{x:x-8,y:60,o:0}]]});
+ return tableM(80,100,100)+p+it('pl',E(0,0,13,3.4,'w')+E(0,-1,9,2,'#e8eef9'),110,.2)+it('cu',cupM('b'),136,.4)+it('fk',L('M0 -10v12M-3 -10v6M3 -10v6M0 -4v4','m',2),160,.6)+it('fl',C(0,-6,3,'r')+L('M0 -3v9','g',2)+S_('M0 3q6-4 8 0q-4 3-8 0z','g'),122,.8)}) ;
+D('shoot','a',3.4,.5,q=>{
+ const cam=R(-13,-8,26,16,'n',3)+C(0,0,6,'#4a6a9a')+C(0,0,3,'#1f3b66')+R(-9,-12,8,4,'r',1);
+ const ic=IK(70,97,'R',92,70);
+ const p=q.ch('p',66,97,{c:'v',hold:{R:`<g transform="rotate(-70) translate(4 2)">${cam}</g>`},k:[[0,{f:'f',a2s:10,a2e:8},'io'],[.1,{a2s:ic[0]+10,a2e:ic[1]+20,tr:3,f:'f'},'io'],[.3,{a2s:ic[0]+10,a2e:ic[1]+20,f:'f',hd:-3},'io'],[.4,{a2s:ic[0]+12,a2e:ic[1]+10,f:'z',tr:5},'o'],[.46,{f:'g',tr:2},'io'],[.7,{a2s:ic[0]+10,a2e:ic[1]+20,f:'g'},'io'],[.88,{a2s:10,a2e:8,tr:0,f:'h'},'io']]});
+ const flash=q.pr('fl',star(0,0,2.6,'w'),{k:[[0,{x:92,y:64,s:0,o:0}],[.38,{s:0,o:0},'l'],[.4,{s:1.6,o:1},'o'],[.5,{s:2.2,o:0},'o'],[.99,{o:0}]],osc:{r:[20,2,0]}});
+ const target=q.pr('tg',E(0,0,10,14,'#e8b06a')+C(0,-16,9,'s')+S_('M-9-17q-1-9 9-9t9 9q-5-2-8-5q-5 5-10 5z','n')+R(-8,14,16,16,'b',3),{k:[[0,{x:146,y:96}]],osc:{y:[1,3,0]}});
+ const ph=q.pr('ph',R(-18,-20,36,40,'w',3)+R(-14,-16,28,26,'#bfe3ff',2)+E(0,-3,6,8,'#e8b06a')+C(0,-13,5,'s')+R(-6,12,12,6,'b',1),{px:0,py:20,k:[[0,{x:100,y:30,s:0,o:0,r:0}],[.46,{s:0,o:0},'l'],[.5,{x:100,y:34,s:.5,o:1,r:-6},'o'],[.64,{x:104,y:24,s:1,r:4},'b'],[.82,{x:104,y:24,s:1,r:2,o:1},'io'],[.9,{o:0,s:.8},'io'],[.99,{o:0}]]});
+ return p+target+flash+ph}) ;
+D('show','v',3.8,.7,q=>{
+ const ic=IK(60,97,'R',112,60);
+ const p=q.ch('p',60,97,{c:'r',k:[[0,{f:'g',a2s:12,a2e:8},'io'],[.12,{a2s:ic[0]-10,a2e:ic[1]+10,f:'g',tr:2},'io'],[.3,{a2s:ic[0],a2e:ic[1]},'io'],[.5,{a2s:ic[0]+6,a2e:ic[1]},'io'],[.7,{a2s:ic[0],a2e:ic[1],f:'g'},'io'],[.86,{a2s:12,a2e:8,f:'h',tr:0},'io']]});
+ const art=R(98,34,64,46,'#fff3d6',3)+C(116,50,6,'y')+S_('M102 76l14-18 10 10 10-14 22 22z','g')+L('M104 40h18','r',3);
+ const easel=L('M110 80L98 126M150 80L162 126M130 80V126','k',4)+R(94,30,72,54,'k',3);
+ const cover=q.pr('cv',R(98,34,64,46,'#8b7bd6',3)+TX(130,64,'?',26,'w'),{px:98,py:34,k:[[0,{sx:1,o:1},'l'],[.36,{sx:1},'io'],[.5,{sx:.0},'io'],[.8,{sx:0},'io'],[.92,{sx:1},'io']]});
+ const sp=q.pr('sp',star(0,0,1.2,'y'),{k:[[0,{x:164,y:36,o:0,s:0}],[.5,{s:0,o:0},'b'],[.58,{s:1.2,o:1},'b'],[.78,{s:.4,o:0},'io'],[.99,{o:0}]],osc:{r:[16,2,0]}});
+ return easel+art+cover+p+sp}) ;
+D('shut','r',3.2,.45,q=>{
+ const p=q.ch('p',70,97,{c:'b',k:[[0,{f:'f',a2s:60,a2e:70},'io'],[.1,{a2s:100,a2e:40,tr:-4,f:'f'},'io'],[.3,{a2s:104,a2e:34,tr:-6},'io'],[.4,{a2s:80,a2e:30,tr:8,f:'o'},'o'],[.5,{tr:4,f:'f'},'io'],[.7,{tr:0,f:'f',a2s:40,a2e:60},'io'],[.9,{f:'h',a2s:12,a2e:8},'io']]});
+ const door=q.pr('dr',R(0,0,32,70,'#8a5a3a',3)+R(4,4,24,62,'#c98a52',2)+R(4,4,24,26,'#b87a42',2)+C(6,38,2.2,'y'),{px:0,py:0,k:[[0,{x:120,y:56,sx:.3},'io'],[.1,{sx:.3},'io'],[.3,{sx:.3},'io'],[.4,{sx:1},'i'],[.43,{sx:.96},'o'],[.47,{sx:1},'io'],[.9,{sx:1},'io'],[.96,{sx:.3},'io']]});
+ const fr=R(114,50,44,80,'n',4);
+ const shock=q.pr('sk',L('M0 0l-8-8M0 0h-12M0 0l-8 8','y',3),{k:[[0,{x:114,y:90,o:0}],[.4,{o:0},'l'],[.42,{o:1},'o'],[.56,{o:0,x:108},'io'],[.99,{o:0}]]});
+ const bam=q.pr('bm',TX(0,0,'BAM!',13,'r'),{k:[[0,{x:150,y:36,o:0,s:.3}],[.4,{o:0,s:.3},'l'],[.44,{o:1,s:1.3},'b'],[.7,{o:1,s:1},'io'],[.8,{o:0},'io'],[.99,{o:0}]]});
+ return R(110,46,52,84,'#6b7aa0',3)+fr+q.pr('dk',R(0,0,0,0,'w'),{})+door+p+shock+bam}) ;
+D('sing','v',3.6,.5,q=>{
+ const mic=R(-1.4,-14,2.8,26,'k',1)+C(0,-16,6,'m')+L('M-5 -16h10','n',1.2);
+ const ic=IK(80,97,'R',92,66);
+ const p=q.ch('p',80,97,{c:'r',hold:{R:`<g transform="rotate(-20)">${mic}</g>`},k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{a2s:ic[0],a2e:ic[1],f:'t',tr:-3,hd:-6,a1s:60},'io'],[.2,{f:'o',hd:-8},'io'],[.3,{f:'t',hd:-4},'io'],[.4,{f:'o',hd:-8,tr:-5},'io'],[.5,{f:'t',hd:-4,tr:-2},'io'],[.6,{f:'o',hd:-8,tr:-5},'io'],[.7,{f:'g',hd:-4,a1s:130,a2s:ic[0]-20},'io'],[.84,{a1s:12,a2s:12,a2e:8,f:'h',hd:0,tr:0},'io']]});
+ const nt=(d,c,t)=>q.pr('n'+d,TX(0,0,t,16,c),{k:[[0,{x:104,y:56,o:0}],[d,{o:0},'l'],[d+.03,{o:1,x:106},'o'],[d+.34,{x:140+(d*40),y:12+d*30,o:0},'io'],[.99,{o:0}]],osc:{x:[4,2,d*9]}});
+ return p+nt(.12,'r','♪')+nt(.26,'b','♫')+nt(.4,'y','♪')+nt(.54,'g','♫')+nt(.68,'v','♪')+q.pr('spt',C(0,0,50,'rgba(255,240,150,.25)'),{k:[[0,{x:100,y:70,o:.5}]],osc:{s:[.04,2,0]}})}) ;
+D('sink','b',4,.6,q=>{
+ const ship=q.pr('sp',S_('M-34 0h68l-10 18h-48z','#8a5a3a')+R(-22,-16,44,16,'w',3)+R(-14,-12,8,8,'a',1)+R(0,-12,8,8,'a',1)+R(-2,-34,4,20,'n',1)+S_('M2 -34h18l-4 8 4 8h-18z','r')+R(6,-24,10,2,'w',0),{px:0,py:12,k:[[0,{x:100,y:84,r:0},'io'],[.2,{y:82,r:-3},'io'],[.35,{y:84,r:4},'io'],[.45,{y:88,r:-12},'io'],[.6,{y:104,r:-34},'i'],[.75,{y:128,r:-60},'i'],[.85,{y:150,r:-76,o:1},'i'],[.9,{o:0},'io'],[.99,{o:0},'l'],[.995,{x:100,y:84,r:0,o:1}]],osc:{y:[1.2,2,0]}});
+ const wv=(y,f,s)=>q.pr('w'+y,waterM(0,f),{k:[[0,{x:0,y},'l'],[.9999,{x:-60,y},'l']]});
+ const bub=i=>q.pr('bb'+i,`<circle r="${2.5+i%2*1.5}" fill="none" stroke="#fff" stroke-width="1.4"/>`,{k:[[0,{x:90+i*6,y:130,o:0}],[.5+i*.04,{o:0},'l'],[.52+i*.04,{o:.9},'o'],[.9,{x:90+i*6+(i%2?6:-6),y:90,o:0},'o'],[.99,{o:0}]]});
+ const sos=q.pr('so',TX(0,0,'SOS',11,'r'),{k:[[0,{x:150,y:44,o:0}],[.4,{o:0},'l'],[.44,{o:1},'o'],[.54,{o:0},'h'],[.58,{o:1},'h'],[.66,{o:0},'h'],[.99,{o:0}]]});
+ const gull=q.pr('gl',L('M-7 0q3.5-5 7 0q3.5-5 7 0','n',2),{k:[[0,{x:20,y:30},'l'],[.9999,{x:190,y:22},'l']],osc:{y:[3,3,0]}});
+ return gull+sos+ship+q.pr('ww',waterM(86,'#4a8ee0'),{k:[[0,{x:0},'l'],[.9999,{x:-60},'l']]})+q.pr('w2',waterM(100,'#3b78c8'),{k:[[0,{x:-30},'l'],[.9999,{x:30},'l']]})+R(0,112,200,30,'#2f64ac',0)+bub(0)+bub(1)+bub(2)+bub(3)}) ;
+D('sleep','#2f3566',4.4,.5,q=>{
+ const LIE={l1h:88,l2h:88,l1k:0,l2k:0,tr:-88,by:3};
+ const p=q.ch('p',70,100,{c:'b',k:[[0,{...LIE,f:'z',hd:2}],[.5,{...LIE,f:'z',hd:-2},'io']]});
+ const z=(d,s)=>q.pr('z'+d,TX(0,0,'Z',s,'w'),{k:[[0,{x:50,y:84,o:0,s:.4}],[d,{o:0,s:.4},'l'],[d+.04,{o:1},'o'],[d+.34,{x:74+d*30,y:36-d*10,o:0,s:1.3},'io'],[.99,{o:0}]],osc:{x:[3,2,d*8]}});
+ return C(30,26,2,'y')+C(70,18,1.5,'y')+C(178,66,2,'y')+q.pr('mn',S_('M168 20a16 16 0 1 0 14 24a13 13 0 0 1-14-24z','y'),{px:175,py:32,osc:{r:[4,1,0]}})
+ +R(18,100,10,26,'k',2)+R(20,106,136,6,'k',2)+R(150,98,6,28,'k',2)+R(26,94,24,12,'w',5)+p+q.pr('bl',R(56,92,96,18,'v',9)+L('M64 98h80','#6f46c8',2),{px:100,py:110,osc:{sy:[.06,1,0]}})+z(.1,10)+z(.36,13)+z(.62,16)}) ;
+D('speak','b',3.8,.5,q=>{
+ const p=q.ch('p',84,97,{c:'v',k:[[0,{f:'g',a2s:12,a2e:8},'io'],[.1,{f:'t',a2s:90,a2e:70,a1s:12},'io'],...[.16,.26,.36,.46,.56,.66].map((t,i)=>[t,{f:i%2?'o':'t',a2s:90+(i%3)*14,a2e:50+(i%2)*20,hd:i%2?-3:2,tr:i%2?-2:2},'io']),[.78,{f:'g',a2s:12,a2e:8,tr:0,hd:0},'io'],[.9,{f:'h'},'io']]});
+ const pod=R(60,78,48,48,'#8a5a3a',3)+R(56,74,56,8,'#a8714a',3)+q.pr('mc',R(-1.4,-14,2.8,18,'n',1)+C(0,-15,3.6,'n'),{k:[[0,{x:84,y:76}]]});
+ const au=(x,c,d)=>q.pr('au'+x,C(0,0,9,'s')+S_('M-9 -2q0-9 9-9t9 9q-5-3-9-3t-9 3z',c)+R(-8,8,16,16,c==='n'?'b':'g',5),{k:[[0,{x,y:112},'io'],[.2+d,{y:110},'io'],[.3+d,{y:112},'io'],[.9,{y:112},'io']],osc:{y:[1,3,d*5]}});
+ const clap=q.pr('cl',TX(0,0,'👏',1,'n'),{k:[[0,{o:0}],[.99,{o:0}]]});
+ const bub=q.pr('bb',R(0,0,60,24,'w',10)+S_('M10 22l-4 9 14-8z','w')+TX(30,17,'Today…',12,'b'),{px:10,py:30,k:[[0,{x:116,y:26,s:0,o:0}],[.1,{s:0,o:0},'b'],[.2,{s:1,o:1},'b'],[.7,{s:1,o:1},'io'],[.8,{s:.6,o:0},'io'],[.99,{o:0}]]});
+ const hh=i=>q.pr('hh'+i,heart(0,0,.8,'r'),{k:[[0,{x:150+i*14,y:92,o:0,s:0}],[.76+i*.03,{s:0,o:0},'b'],[.8+i*.03,{o:1,s:1},'io'],[.97,{y:68,o:0},'io'],[.99,{o:0}]]});
+ return pod+p+au(150,'#5a3324',0)+au(176,'n',.05)+au(124,'#8a4a2a',.1)+bub+hh(0)+hh(1)}) ;
+/* ===== دسته‌ی ۸: spend … wake ===== */
+D('spend','y',3.8,.5,q=>{
+ const ic=IK(76,97,'R',100,84);
+ const p=q.ch('p',76,97,{c:'b',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{a2s:60,a2e:90,f:'f'},'io'],[.2,{a2s:ic[0],a2e:ic[1],f:'f'},'io'],[.5,{a2s:ic[0],a2e:ic[1]},'io'],[.62,{a2s:60,a2e:90,f:'s'},'io'],[.8,{f:'s',tr:2},'io'],[.92,{f:'h',a2s:12,a2e:8,tr:0},'io']]});
+ const wal=q.pr('wl',R(-14,-9,28,18,'#8a5a3a',4)+R(-14,-3,28,3,'#6b4429',0)+C(8,2,2,'y'),{px:0,py:0,k:[[0,{x:88,y:90,o:1,r:0},'l'],[.1,{x:92,y:90},'io'],[.2,{x:104,y:84},'io'],[.5,{x:104,y:84,r:-14},'io'],[.62,{x:96,y:92,r:0},'io'],[.7,{o:1},'io'],[.8,{o:1},'io'],[.9,{o:.0},'io'],[.99,{o:0}],[.995,{o:1}]]});
+ const coin=i=>q.pr('c'+i,coinM(),{k:[[0,{x:104,y:84,o:0,s:.6}],[.22+i*.06,{o:0},'l'],[.23+i*.06,{o:1,s:.8,x:104,y:84},'o'],[.36+i*.06,{x:140+i*3,y:100,o:1,r:200},'i'],[.42+i*.06,{x:150+i*3,y:112,o:0,s:.8},'i'],[.99,{o:0}]]});
+ const bag=q.pr('bg',bagM('v'),{px:0,py:13,k:[[0,{x:152,y:112,sy:1}],[.34,{sy:1},'io'],[.4,{sy:.9},'io'],[.46,{sy:1.05},'io'],[.52,{sy:.95},'io'],[.6,{sy:1},'io']]});
+ const sad=q.pr('sd',TX(0,0,'💸',1,'n'),{});
+ const empty=q.pr('em',TX(0,0,'$0',12,'r'),{k:[[0,{x:90,y:60,o:0}],[.66,{o:0},'l'],[.7,{o:1,y:56},'o'],[.9,{o:0},'io'],[.99,{o:0}]]});
+ return p+wal+[0,1,2,3].map(coin).join('')+bag+empty}) ;
+D('stand','b',3.4,.5,q=>{
+ const SIT={by:13,l1h:88,l2h:88,l1k:88,l2k:88};
+ const p=q.ch('p',78,97,{c:'g',k:[[0,{...SIT,f:'f',tr:2,a1s:50,a2s:50,a1e:80,a2e:80},'io'],[.2,{...SIT,tr:14,hd:6,a1s:60,a2s:60},'io'],[.34,{by:6,l1h:60,l2h:60,l1k:70,l2k:70,tr:24,a1s:70,a2s:70,f:'o'},'io'],[.48,{by:0,l1h:0,l2h:0,l1k:0,l2k:0,tr:-4,a1s:120,a2s:120,a1e:20,a2e:20,f:'g'},'o'],[.58,{tr:0,a1s:10,a2s:10,a1e:8,a2e:8,hd:0},'io'],[.72,{f:'g',by:-3},'io'],[.8,{by:0},'io'],[.92,{f:'f'},'io']]});
+ const chair=R(44,100,40,5,'k',2)+R(46,105,4,20,'k',1)+R(78,105,4,20,'k',1)+R(44,76,5,28,'k',2);
+ const ar=q.pr('ar',L('M0 20V0m-8 8l8-8 8 8','b',4),{k:[[0,{x:112,y:60,o:0}],[.3,{o:0},'l'],[.36,{o:1},'o'],[.56,{y:52,o:0},'io'],[.99,{o:0}]]});
+ return chair+p+ar}) ;
+D('steal','n',4,.5,q=>{
+ const t=q.ch('t',-24,97,{c:'n',h:'#111',acc:`<g>${R(-12,-20,24,7,'n',2)}</g>`,k:[...WK(4,{t0:0,t1:.58,arm:8,ae:50,lean:8,amp:14,kn:44,bob:1.2,pre:false,post:false}),[0,{bx:0,f:'f',tr:10},'l'],[.34,{bx:78,tr:10},'l'],[.42,{bx:96,tr:10,f:'f'},'io'],[.5,{bx:106,tr:10,hd:-8},'io'],[.56,{bx:106,hd:8},'io'],[.62,{f:'g',a2s:80,a2e:50,tr:8},'io'],[.78,{bx:106,f:'g'},'io'],[.84,{bx:106,tr:0},'io'],[.9,{bx:240,tr:10},'l'],[.99,{bx:240},'l'],[.995,{bx:0}]],hold:{L:''}});
+ const loot=q.pr('lt',C(0,0,0,'w'),{});
+ const gem=q.pr('gm',S_('M-8 -4l4-6h8l4 6-8 10z','#5ad0f0')+L('M-4 -10l4 6 4-6','w',1),{px:0,py:0,k:[[0,{x:150,y:100,o:1},'l'],[.62,{y:100},'io'],[.7,{x:110,y:86,o:1},'io'],[.78,{x:88,y:88,o:0,s:.4},'io'],[.99,{o:0}],[.995,{x:150,y:100,o:1,s:1}]]});
+ const mn=q.pr('mn',C(0,0,16,'#fff7c4'),{k:[[0,{x:170,y:26}]]});
+ return mn+R(140,104,28,22,'#7a4a2a',3)+R(140,104,28,6,'y',0)+t+gem+q.pr('sh',TX(0,0,'shh',9,'m'),{k:[[0,{x:70,y:40,o:0}],[.5,{o:0},'l'],[.54,{o:1},'o'],[.7,{o:0,y:34},'io'],[.99,{o:0}]]})}) ;
+D('swim','a',3.4,.5,q=>{
+ const p=q.ch('p',100,92,{c:'r',shadow:false,gy:120,k:[[0,{tr:-70,a1s:50,a2s:150,a1e:10,a2e:10,l1h:12,l2h:-12,l1k:20,l2k:0,f:'g',by:12,hd:60},'io'],...[0,1,2,3,4,5,6,7].map(i=>{const ph=i/8*Math.PI*2;return[i/8,{tr:-76,a1s:110+Math.cos(ph)*120-30,a2s:110-Math.cos(ph)*120-30,a1e:10,a2e:10,l1h:Math.sin(ph*2)*16,l2h:-Math.sin(ph*2)*16,l1k:14,l2k:14,by:14+Math.sin(ph*2)*1.6,hd:62,f:'g'},'l']})]});
+ const sp=i=>q.pr('sp'+i,C(0,0,2.4,'w'),{k:[[0,{x:76+i*8,y:98,o:0}],[.1+i*.1,{o:0},'l'],[.12+i*.1,{o:1,x:76+i*8,y:98},'o'],[.24+i*.1,{x:70+i*8,y:80-i*2,o:0},'o'],[.99,{o:0}]]});
+ return R(0,0,200,140,'#bfe6ff',0)+q.pr('sn',sunM(11,1),{k:[[0,{x:172,y:28}]],osc:{r:[6,1,0]}})+p+q.pr('w1',waterM(96,'rgba(59,130,224,.75)'),{k:[[0,{x:0},'l'],[.9999,{x:-60},'l']],osc:{y:[1,3,0]}})+q.pr('w2',waterM(110,'#2f64ac'),{k:[[0,{x:-30},'l'],[.9999,{x:30},'l']]})+R(0,124,200,20,'#1f4f8c',0)+sp(0)+sp(1)+sp(2)+sp(3)}) ;
+D('swing','g',3.2,.5,q=>{
+ const rope=L('M-14 0L-12 52M14 0L12 52','#6b4e22',2);
+ const sw=q.pr('sw',rope+R(-18,52,36,5,'k',2)+q.ch('p',0,50,{c:'v',shadow:false,gy:120,k:[[0,{l1h:80,l2h:80,l1k:0,l2k:0,tr:0,a1s:30,a2s:30,a1e:30,a2e:30,f:'g'},'io']],base:{l1h:80,l2h:80}}),{px:0,py:0,k:[[0,{x:100,y:30,r:-30},'io'],[.25,{r:0},'o'],[.5,{r:30},'i'],[.75,{r:0},'o'],[.9999,{r:-30},'i']]});
+ return L('M60 126L100 24L140 126','k',5)+R(88,20,24,6,'k',3)+R(0,0,0,0,'w')+sw+tree(20,126,.9)+tree(180,126,.8)}) ;
+D('take','y',3.6,.5,q=>{
+ const ic=IK(70,97,'R',96,82);
+ const p=q.ch('p',68,97,{c:'v',k:[[0,{f:'h',a2s:12,a2e:8},'io'],[.1,{a2s:ic[0]-20,a2e:ic[1]+20,f:'f'},'io'],[.26,{a2s:ic[0],a2e:ic[1],f:'g',tr:4},'io'],[.34,{a2s:ic[0],a2e:ic[1]},'io'],[.5,{a2s:70,a2e:90,tr:0,f:'g'},'io'],[.64,{a2s:70,a2e:90,f:'g'},'io'],[.76,{by:-8,a2s:120,a1s:100,f:'g'},'o'],[.86,{by:0},'i'],[.94,{a2s:12,a2e:8,f:'h'},'io']]});
+ const bag=q.pr('bg',bagM('r'),{px:0,py:0,k:[[0,{x:108,y:96,r:0,o:1},'l'],[.34,{x:108,y:96},'io'],[.4,{x:104,y:92,r:-6},'io'],[.5,...[{x:90,y:84,r:-4}],'io'],[.64,{x:94,y:86,r:0},'io'],[.9,{o:1},'io'],[.96,{x:108,y:96,r:0,o:0},'io'],[.99,{o:0}],[.995,{o:1}]]});
+ return tableM(96,106,60)+p+bag+q.pr('sp',star(0,0,.8,'y'),{k:[[0,{x:92,y:70,o:0,s:0}],[.32,{o:0,s:0},'b'],[.38,{o:1,s:1},'b'],[.52,{o:0,s:.3},'io'],[.99,{o:0}]],osc:{r:[16,2,0]}})}) ;
+D('teach','g',4,.5,q=>{
+ const ic=IK(62,97,'R',108,50);
+ const p=q.ch('p',62,97,{c:'r',hold:{R:`<g transform="rotate(-10)">${R(-1.2,-4,2.4,36,'y',1.2)}</g>`},k:[[0,{f:'t',a2s:90,a2e:80},'io'],[.1,{a2s:ic[0],a2e:ic[1],f:'t',tr:2},'io'],[.3,{a2s:ic[0]-12,a2e:ic[1]+24},'io'],[.5,{a2s:ic[0]+4,a2e:ic[1]-6,f:'g'},'io'],[.7,{a2s:ic[0]-12,a2e:ic[1]+24,f:'t'},'io'],[.88,{a2s:90,a2e:80,f:'g'},'io']]});
+ const board=R(84,28,100,64,'#2f5d4a',3)+R(84,28,100,64,'none',3)+L('M84 92h100','k',3);
+ const txt=(id,html,t0)=>q.pr(id,html,{k:[[0,{o:0}],[t0,{o:0},'l'],[t0+.04,{o:1},'o'],[.92,{o:1},'io'],[.97,{o:0},'io'],[.99,{o:0}]]});
+ const stu=(x)=>q.pr('st'+x,C(0,0,8,'s')+S_('M-8 -2q0-9 8-9t8 9q-4-3-8-3t-8 3z','n')+R(-7,7,14,14,x%2?'b':'r',4),{k:[[0,{x,y:118}]],osc:{y:[1,2,x*.1]}});
+ return board+txt('t1',TX(110,52,'A + B',14,'w'),.1)+txt('t2',TX(150,52,'= C',14,'y'),.3)+txt('t3',L('M100 70h72','w',2)+L('M100 80h50','w',2),.5)+p+stu(150)+stu(170)+q.pr('ck',C(0,0,8,'g')+L('M-4 0l3 3 5-6','w',2.4),{k:[[0,{x:190,y:100,o:0,s:0}],[.7,{o:0,s:0},'b'],[.78,{o:1,s:1},'b'],[.92,{o:0},'io'],[.99,{o:0}]]})}) ;
+D('tell','v',3.8,.5,q=>{
+ const p=q.ch('p',72,97,{c:'b',k:[[0,{f:'t',a2s:12,a2e:8},'io'],[.1,{a2s:100,a2e:50,f:'t'},'io'],...[.16,.26,.36,.46,.56].map((t,i)=>[t,{a2s:100+(i%2?12:-6),a2e:50+(i%2?-14:10),hd:i%2?-3:2},'io']),[.7,{a2s:12,a2e:8,f:'g',hd:0},'io'],[.9,{f:'h'},'io']]});
+ const cloud=q.pr('cd',R(0,0,86,54,'w',20)+C(14,2,12,'w')+C(40,-6,16,'w')+C(68,0,13,'w')+S_('M10 50l-4 12 18-10z','w')+q.pr('ic',C(0,0,0,'w'),{}),{px:10,py:60,k:[[0,{x:90,y:16,s:0,o:0}],[.1,{s:0,o:0},'b'],[.2,{s:1,o:1},'b'],[.76,{s:1,o:1},'io'],[.86,{s:.6,o:0},'io'],[.99,{o:0}]]});
+ const sc=(id,html,t0,cx,cy)=>q.pr(id,html,{px:cx,py:cy,k:[[0,{o:0,s:.3}],[t0,{o:0,s:.3},'l'],[t0+.05,{o:1,s:1},'b'],[.74,{o:1},'io'],[.8,{o:0},'io'],[.99,{o:0}]]});
+ return p+cloud+sc('s1',M('translate(114 38)',sunM(8,1)),.24,114,38)+sc('s2',M('translate(142 58) scale(.8)',tree(0,0,.9)),.4,142,44)+sc('s3',heart(162,42,1.3,'r'),.56,162,42)}) ;
+D('think','v',3.6,.5,q=>{
+ const p=q.ch('p',78,97,{c:'b',k:[[0,{f:'f',a2s:150,a2e:130,hd:-4},'io'],[.2,{f:'f',hd:-8,tr:2},'io'],[.4,{f:'o',hd:-6},'io'],[.6,{f:'f',hd:-10},'io'],[.8,{f:'g',a2s:12,a2e:8,hd:0,tr:0},'io']]});
+ const gear=(x,y,r,dir)=>q.pr('g'+x,C(0,0,r,'m')+C(0,0,r*.4,'#e8eef9')+[0,1,2,3,4,5].map(i=>`<rect x="${-r*.2}" y="${-r-3}" width="${r*.4}" height="6" fill="${col('m')}" transform="rotate(${i*60})"/>`).join(''),{px:0,py:0,spin:0,k:[[0,{x,y,r:0},'l'],[.9999,{x,y,r:dir*360},'l']]});
+ const cloud=q.pr('tc',R(-4,0,80,50,'w',22)+C(10,4,12,'w')+C(36,-6,16,'w')+C(62,2,13,'w'),{px:0,py:50,k:[[0,{x:100,y:30,s:0,o:0}],[.1,{s:0},'b'],[.2,{s:1,o:1},'b'],[.76,{s:1,o:1},'io'],[.86,{s:0,o:0},'io'],[.99,{o:0}]]});
+ const d1=q.pr('d1',C(0,0,3,'w'),{k:[[0,{x:96,y:70,o:0,s:0}],[.08,{o:0,s:0},'b'],[.14,{o:1,s:1},'b'],[.76,{o:1}],[.86,{o:0},'io'],[.99,{o:0}]]});
+ const d2=q.pr('d2',C(0,0,4.4,'w'),{k:[[0,{x:104,y:60,o:0,s:0}],[.12,{o:0,s:0},'b'],[.18,{o:1,s:1},'b'],[.76,{o:1}],[.86,{o:0},'io'],[.99,{o:0}]]});
+ const g=q.pr('gs',gear(128,56,11,1)+gear(148,66,8,-1),{k:[[0,{o:0}],[.2,{o:0},'l'],[.24,{o:1},'o'],[.76,{o:1},'io'],[.86,{o:0},'io'],[.99,{o:0}]]});
+ return p+cloud+d1+d2+g+q.pr('qm',qmM('v',14),{k:[[0,{x:118,y:50,o:0}],[.2,{o:0},'l'],[.4,{o:1},'o'],[.7,{o:0},'io'],[.99,{o:0}]]})}) ;
+D('understand','v',3.8,.55,q=>{
+ const p=q.ch('p',70,97,{c:'g',k:[[0,{f:'f',a2s:60,a2e:100,hd:-4,br:.6},'io'],[.2,{f:'o',hd:-8},'io'],[.4,{f:'f',hd:4},'io'],[.55,{f:'o',by:-8,a1s:140,a2s:140,a1e:20,a2e:20,br:-.8},'o'],[.64,{f:'g',by:0},'i'],[.8,{a1s:12,a2s:12,a1e:8,a2e:8,f:'g'},'io'],[.92,{f:'h'},'io']]});
+ const pz=(id,html,from,to,t0,t1)=>q.pr(id,html,{k:[[0,{x:from[0],y:from[1],r:from[2],o:1},'io'],[t0,{x:from[0],y:from[1],r:from[2]},'io'],[t1,{x:to[0],y:to[1],r:0},'o'],[t1+.03,{x:to[0],y:to[1],s:1.08},'io'],[t1+.07,{s:1},'io'],[.9,{o:1},'io'],[.95,{o:0},'io'],[.99,{x:from[0],y:from[1],r:from[2],o:0}],[.995,{o:1}]]});
+ const A=S_('M0 0h22v8q6-4 6 2t-6 2v8h-22z','b'),B=S_('M0 0h22v8q6-4 6 2t-6 2v8h-22z','y');
+ const ck=q.pr('ck',C(0,0,11,'g')+L('M-5 0l4 4 7-8','w',3),{k:[[0,{x:136,y:46,o:0,s:0}],[.58,{o:0,s:0},'b'],[.66,{o:1,s:1.1},'b'],[.82,{o:1},'io'],[.92,{o:0},'io'],[.99,{o:0}]]});
+ return R(100,56,54,34,'#e8eef9',6)+pz('pa',A,[160,24,40],[104,60,0],.2,.4)+pz('pb',M('translate(0 0)',B),[170,100,-30],[126,60,0],.3,.5)+q.pr('qm',qmM('v',20),{k:[[0,{x:96,y:44,o:1}],[.4,{o:1},'io'],[.5,{o:0},'io'],[.99,{o:0}],[.995,{o:1}]],osc:{y:[2,2,0]}})+p+ck+q.pr('bl',C(0,0,0,'w'),{})}) ;
+D('wake','#ffe3b0',4,.5,q=>{
+ const LIE={l1h:88,l2h:88,l1k:0,l2k:0,tr:-88,by:3};
+ const p=q.ch('p',70,100,{c:'v',k:[[0,{...LIE,f:'z',hd:2},'io'],[.34,{...LIE,f:'z'},'io'],[.42,{...LIE,f:'o',hd:6},'io'],[.52,{l1h:88,l2h:88,l1k:20,l2k:20,tr:-20,by:8,f:'f',hd:6,a1s:60,a2s:60},'io'],[.62,{l1h:88,l2h:88,l1k:70,l2k:70,tr:0,by:12,f:'c',a1s:170,a2s:170,a1e:10,a2e:10,hd:-6},'o'],[.78,{tr:0,by:12,a1s:170,a2s:170,f:'g'},'io'],[.9,{a1s:20,a2s:20,a1e:20,a2e:20,f:'g',hd:0},'io'],[.97,{...LIE,f:'z',hd:2},'io']]});
+ const clock=q.pr('ck',C(0,0,11,'r')+C(0,0,8,'w')+L('M0 0v-5M0 0l4 2','n',1.6)+L('M-8 -10l-4-4M8 -10l4-4','m',3)+L('M-8 12l-2 4M8 12l2 4','n',2),{k:[[0,{x:130,y:84,r:0}],[.12,{r:0}]],osc:{r:[0,1,0]}});
+ const ring=(d)=>q.pr('rg'+d,L('M-14 0q-5-8 0-16M14 0q5-8 0-16','r',2.6),{k:[[0,{x:130,y:80,o:0,s:.6}],[d,{o:0,s:.6},'l'],[d+.02,{o:1},'o'],[d+.1,{o:0,s:1.6},'o'],[.99,{o:0}]]});
+ const sun=q.pr('sn',sunM(11,1),{k:[[0,{x:172,y:30,s:.6,o:0}],[.3,{s:.6,o:0},'io'],[.5,{s:1,o:1},'o'],[.9,{o:1},'io'],[.97,{o:0},'io']]});
+ return sun+R(18,100,10,26,'k',2)+R(20,106,136,6,'k',2)+R(150,98,6,28,'k',2)+R(26,94,24,12,'w',5)+q.pr('bz',R(56,92,96,18,'#e8788a',9),{px:100,py:110,k:[[0,{o:1,sy:1}],[.5,{sy:1},'io'],[.6,{sy:.8,o:.0},'io'],[.9,{o:0},'io'],[.97,{o:1,sy:1},'io']]})+q.pr('tbl',R(0,0,0,0,'w'),{})+p+q.pr('cs',R(0,0,0,0,'w'),{})+clock+ring(.0)+ring(.1)+ring(.2)+ring(.3)+ring(.4)+q.pr('yw',TX(0,0,'Yaaawn',9,'m'),{k:[[0,{x:104,y:50,o:0}],[.6,{o:0},'l'],[.65,{o:1},'o'],[.8,{y:42,o:0},'io'],[.99,{o:0}]]})}) ;
+return{art,SC:TR,drawAt}})();
 
 /* ---- تصویرهای بخش‌ها ---- */
 Object.assign(ART,{cards:art('learn'),pencil:art('write'),star:art('win'),phones:art('seek')});
+/* جمله‌ی مثال هر فعل — با حرکت تصویرش هماهنگه. فرم فعل داخل { } بولد می‌شه */
+const EX={
+be:['She {is} so happy today.','اون امروز خیلی خوشحاله.'],
+become:['The caterpillar {became} a butterfly.','کرم ابریشم به پروانه تبدیل شد.'],
+begin:['The race {began} at noon.','مسابقه ظهر شروع شد.'],
+bite:['The dog {bit} the apple.','سگ سیب رو گاز زد.'],
+bleed:['His finger {bled} a little.','انگشتش یه کم خون اومد.'],
+blow:['She {blew} the dandelion.','اون به قاصدک فوت کرد.'],
+break:['He {broke} the vase.','اون گلدون رو شکست.'],
+bring:['She {brought} a cake to the party.','اون برای مهمونی کیک آورد.'],
+broadcast:['They {broadcast} the news live.','اونا خبر رو زنده پخش کردن.'],
+build:['We {built} a small house.','ما یه خونه‌ی کوچیک ساختیم.'],
+burn:['The candle {burned} all night.','شمع تمام شب سوخت.'],
+buy:['He {bought} a new bag.','اون یه کیف جدید خرید.'],
+catch:['She {caught} the ball with one hand.','اون توپ رو با یه دست گرفت.'],
+choose:['I {chose} the red one.','من اونی که قرمز بود رو انتخاب کردم.'],
+come:['He {came} home at six.','اون ساعت شش اومد خونه.'],
+cost:['This watch {costs} ten dollars.','این ساعت ده دلار قیمت داره.'],
+cut:['She {cut} the paper in half.','اون کاغذ رو از وسط برید.'],
+do:['I {did} my homework.','من تکلیفم رو انجام دادم.'],
+draw:['He {drew} a picture of the sea.','اون یه نقاشی از دریا کشید.'],
+dream:['She {dreamed} about the stars.','اون درباره‌ی ستاره‌ها خواب دید.'],
+drive:['My dad {drives} to work.','بابام با ماشین میره سر کار.'],
+drink:['He {drank} a glass of water.','اون یه لیوان آب نوشید.'],
+eat:['She {ate} a slice of pizza.','اون یه تکه پیتزا خورد.'],
+fall:['He {fell} over the rock.','اون روی سنگ افتاد.'],
+feed:['She {fed} the cat.','اون به گربه غذا داد.'],
+feel:['I {feel} so much love.','من حس عشق زیادی دارم.'],
+fight:['The boxers {fought} hard.','بوکسورا سخت جنگیدن.'],
+find:['He {found} the lost key.','اون کلید گم‌شده رو پیدا کرد.'],
+fly:['The bird {flew} over the clouds.','پرنده بالای ابرها پرواز کرد.'],
+forget:['I {forgot} his name.','من اسمش رو فراموش کردم.'],
+forgive:['She {forgave} her friend.','اون دوستش رو بخشید.'],
+freeze:['The lake {froze} last night.','دریاچه دیشب یخ زد.'],
+get:['She {got} a gift today.','اون امروز یه هدیه گرفت.'],
+give:['He {gave} her a flower.','اون یه گل بهش داد.'],
+go:['They {went} to school.','اونا رفتن مدرسه.'],
+grow:['The flower {grew} fast.','گل سریع رشد کرد.'],
+hang:['He {hung} the picture on the wall.','اون تابلو رو به دیوار آویزون کرد.'],
+hear:['I {heard} music from the radio.','من صدای موسیقی رو از رادیو شنیدم.'],
+hide:['The boy {hid} behind the box.','پسر پشت جعبه قایم شد.'],
+hit:['He {hit} the ball hard.','اون محکم به توپ زد.'],
+hold:['She {holds} her teddy bear.','اون خرس عروسکیش رو بغل کرده.'],
+hurt:['He {hurt} his hand.','دستش آسیب دید.'],
+keep:['I {keep} my treasure in a box.','من گنجم رو توی یه جعبه نگه می‌دارم.'],
+know:['Now I {know} the answer!','حالا جواب رو می‌دونم!'],
+learn:['She {learned} a new word.','اون یه کلمه‌ی جدید یاد گرفت.'],
+leave:['He {left} the room.','اون از اتاق رفت بیرون.'],
+lend:['I {lent} him some money.','من یه کم پول بهش قرض دادم.'],
+let:['She {let} the dog out.','اون سگ رو بیرون گذاشت.'],
+lie:['He {lay} on the grass.','اون روی چمن دراز کشید.'],
+lose:['I {lost} my key.','من کلیدم رو گم کردم.'],
+make:['She {made} a cake.','اون یه کیک درست کرد.'],
+mean:['"Hola" {means} "hello".','«Hola» یعنی «سلام».'],
+meet:['We {met} in the park.','ما توی پارک همدیگه رو دیدیم.'],
+pay:['He {paid} by card.','اون با کارت پرداخت کرد.'],
+put:['She {put} the book on the table.','اون کتاب رو روی میز گذاشت.'],
+read:['She {read} a book.','اون یه کتاب خوند.'],
+ride:['He {rode} his bike to school.','اون با دوچرخه رفت مدرسه.'],
+ring:['The bell {rang} loudly.','زنگ بلند به صدا در اومد.'],
+rise:['The sun {rose} over the hills.','خورشید از پشت تپه‌ها بالا اومد.'],
+run:['He {ran} very fast.','اون خیلی سریع دوید.'],
+say:['She {said} hello.','اون سلام کرد.'],
+see:['I {saw} a bright star.','من یه ستاره‌ی درخشان دیدم.'],
+seek:['He {sought} the hidden treasure.','اون دنبال گنج پنهان گشت.'],
+sell:['She {sold} apples at the market.','اون توی بازار سیب فروخت.'],
+send:['He {sent} a letter to his friend.','اون برای دوستش نامه فرستاد.'],
+set:['She {set} the table for dinner.','اون میز شام رو چید.'],
+shoot:['He {shot} a photo of her.','اون ازش عکس گرفت.'],
+show:['She {showed} us her painting.','اون نقاشیش رو بهمون نشون داد.'],
+shut:['He {shut} the door.','اون در رو بست.'],
+sing:['She {sang} a lovely song.','اون یه آهنگ قشنگ خوند.'],
+sink:['The ship {sank} slowly.','کشتی آروم غرق شد.'],
+sit:['He {sat} on the chair.','اون روی صندلی نشست.'],
+sleep:['The baby {slept} all night.','بچه تمام شب خوابید.'],
+speak:['She {spoke} to the class.','اون با کلاس صحبت کرد.'],
+spend:['He {spent} all his money.','اون تمام پولش رو خرج کرد.'],
+stand:['She {stood} up quickly.','اون سریع بلند شد.'],
+steal:['The thief {stole} a diamond.','دزد یه الماس دزدید.'],
+swim:['He {swam} across the lake.','اون از عرض دریاچه شنا کرد.'],
+swing:['The child {swung} high.','بچه بالا تاب خورد.'],
+take:['She {took} the bag from the table.','اون کیف رو از روی میز برداشت.'],
+teach:['He {taught} us math.','اون به ما ریاضی یاد داد.'],
+tell:['Grandma {told} us a story.','مادربزرگ برامون یه قصه گفت.'],
+think:['She {thought} about the problem.','اون درباره‌ی مسئله فکر کرد.'],
+throw:['He {threw} the ball far.','اون توپ رو دور پرت کرد.'],
+understand:['Now I {understand}!','حالا فهمیدم!'],
+wake:['He {woke} up at seven.','اون ساعت هفت از خواب بیدار شد.'],
+win:['She {won} the race.','اون مسابقه رو برد.'],
+write:['He {wrote} a letter.','اون یه نامه نوشت.']};
+const exH=b=>{const e=EX[b];return e?`<p class="ex"><span dir="ltr">${e[0].replace(/\{([^}]*)\}/g,'<b>$1</b>')}</span><small>${e[1]}</small></p>`:''};
+
 const byB=b=>V.find(v=>v.b===b);
-const detail=v=>`<div class="vd">${art(v.b)}<div class="vf">${F.map(f=>`<button class="sp f-${f}" data-b="${v.b}" data-f="${f}"><small>${FN[f]}</small><b>${v[f]}</b><span>🔊</span></button>`).join('')}<div class="ctr">${v.m}</div></div></div>`;
+const detail=v=>`<div class="vd">${art(v.b)}<div class="vf">${F.map(f=>`<button class="sp f-${f}" data-b="${v.b}" data-f="${f}"><small>${FN[f]}</small><b>${v[f]}</b><span>🔊</span></button>`).join('')}<div class="ctr">${v.m}</div>${exH(v.b)}</div></div>`;
 function modal(title,body){let o=$('#tour');if(o)o.remove();o=document.createElement('div');o.id='tour';o.className='ov';
  o.innerHTML=`<div class="pn0" role="dialog" aria-modal="true"><header><h2>${title}</h2><button data-x>بستن</button></header>${body}</div>`;document.body.appendChild(o);
  o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-x]'))closeM()});return o}
@@ -917,57 +1726,75 @@ document.addEventListener('click',e=>{const s=e.target.closest('.sp[data-b]');if
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();else if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.v)openVerb(e.target.dataset.v)});
 function lesson(k){const d=dk(k);vw('sl',['sh','sl','sf']);
  $('#sl').innerHTML=`<button id="bk">بازگشت</button><div class="card"><h3>${d.n}</h3><p class="mut">${d.d}</p><p class="mut">روی هر فعل بزن تا سه شکلش و تصویر متحرکش رو ببینی.</p><div class="row"><button class="go" id="fl">فلش‌کارت</button><button id="ts">آزمون همین درس</button></div></div>
- <div class="vg">${d.l.map(v=>`<div class="vc"><button class="vh" aria-expanded="false" data-b="${v.b}">${art(v.b)}<b>${v.b}</b><span>${v.m}</span></button></div>`).join('')}</div>`;
+ <div class="vg">${d.l.map(v=>`<div class="vc"><button class="vh" aria-expanded="false" data-b="${v.b}">${art(v.b,'st')}<b>${v.b}</b><span>${v.m}</span></button></div>`).join('')}</div>`;
  $('#bk').onclick=home;$('#fl').onclick=()=>flash(d.l,k);$('#ts').onclick=()=>{tab('exam');setup(k)};
  $$('#sl .vh').forEach(h=>h.onclick=()=>{const c=h.parentNode,was=c.classList.contains('open');
   $$('#sl .vc.open').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false');x.querySelector('.vd').remove()});
   if(!was){c.insertAdjacentHTML('beforeend',detail(byB(h.dataset.b)));c.classList.add('open');h.setAttribute('aria-expanded','true');say(byB(h.dataset.b),'b');c.scrollIntoView({behavior:'smooth',block:'center'})}})}
 function lst(){$('#list').innerHTML=`<div class="card"><h3>فهرست همه‌ی افعال</h3><p class="mut">روی هر فعل بزن تا تصویر و تلفظ‌هاش باز بشه.</p><input id="q" placeholder="جست‌وجو به انگلیسی یا فارسی..."><div id="lt"></div></div>`;
  const r=()=>{const q=norm($('#q').value),l=V.filter(v=>!q||norm([v.b,v.p,v.pp,v.m].join(' ')).includes(q));
-  $('#lt').innerHTML=l.map(v=>`<button class="lr" data-v="${v.b}">${art(v.b)}<span><i class="n0">${v.b}</i> · <i class="n1">${v.p}</i> · <i class="n2">${v.pp}</i><br><em>${v.m}</em></span></button>`).join('')||'<p class="mut">فعلی پیدا نشد. یه املای دیگه رو امتحان کن.</p>'};
+  $('#lt').innerHTML=l.map(v=>`<button class="lr" data-v="${v.b}">${art(v.b,'st')}<span><i class="n0">${v.b}</i> · <i class="n1">${v.p}</i> · <i class="n2">${v.pp}</i><br><em>${v.m}</em>${exH(v.b)}</span></button>`).join('')||'<p class="mut">فعلی پیدا نشد. یه املای دیگه رو امتحان کن.</p>'};
  $('#q').oninput=r;r()}
 /* ---- سردر (بدون انیمیشن) ---- */
 function board(){const v=V[(day()*37)%V.length],kn=V.filter(known).length,ln=V.filter(x=>cd(x).s===1).length;
  const act=S.act||{};let d=day(),run=0;if(!act[d])d--;while(act[d--])run++;
  const top=S.hist.length?Math.max(...S.hist):null;
- const study=document.body.dataset.tab==='study',due=mkq(V).length;
+ const study=document.body.dataset.tab==='study',due=dueN();
  const vod=`<section class="vod"><div class="vt"><span>فعل امروز</span><button class="lk" data-v="${v.b}">تصویرش رو ببین</button></div>
- <div class="chain">${F.map(f=>`<button class="stp s-${f} sp" data-b="${v.b}" data-f="${f}"><small>${FN[f]}</small><b>${v[f].replace(/ \/ /g,'/')}</b></button>`).join('')}</div>
+ <div class="chain">${F.map(f=>`<button class="stp s-${f} sp" data-b="${v.b}" data-f="${f}"><small>${FN[f]}</small><b class="${v[f].length>12?'xs':v[f].length>8?'sm':''}">${v[f].replace(/ \/ /g,'/')}</b></button>`).join('')}</div>
  <p>${v.m}<i>برای شنیدن، روی هر شکل بزن</i></p></section>`;
  const stats=`<section class="stats"><div><b>${fa(kn)}<small> از ${fa(V.length)}</small></b><span>فعل بلدی</span></div><div><b>${fa(run)}<small> روز</small></b><span>تمرین پشت سر هم</span></div><div><b>${top==null?'—':fa(top)+'٪'}</b><span>بهترین آزمون</span></div>
  <div class="seg" role="img" aria-label="${fa(kn)} بلد، ${fa(ln)} در حال یادگیری"><i class="g1" style="width:${kn/V.length*100}%"></i><i class="g2" style="width:${ln/V.length*100}%"></i></div></section>`;
  const review=`<section class="rvw"><div class="rtop">${ring(kn/V.length)}<div><b>${fa(kn)} از ${fa(V.length)} فعل رو بلدی</b><span>${due?fa(due)+' کارت منتظر توئه':'برای امروز کارتی نمونده'}</span></div></div>
  <button id="rv" ${due?'':'disabled'}>مرور امروز <em>${fa(due)}</em></button>
- <div class="rbot"><span>🔥 ${fa(run)} روز پشت سر هم</span><span>بهترین آزمون: ${top==null?'—':fa(top)+'٪'}</span><label>کارت جدید در روز <select id="lim">${[5,10,20,30].map(x=>`<option value="${x}" ${x===LIM?'selected':''}>${fa(x)}</option>`).join('')}</select></label></div>
+ ${goalHtml()}<div class="rbot"><span>🔥 ${fa(run)} روز پشت سر هم</span><span>بهترین آزمون: ${top==null?'—':fa(top)+'٪'}</span><label>کارت جدید در روز <select id="lim">${[5,10,20,30].map(x=>`<option value="${x}" ${x===LIM?'selected':''}>${fa(x)}</option>`).join('')}</select></label></div>
  <div class="seg"><i class="g1" style="width:${kn/V.length*100}%"></i><i class="g2" style="width:${ln/V.length*100}%"></i></div></section>`;
  $('#hb').innerHTML=study?review+vod:vod+stats;
- if(study){$('#rv').onclick=()=>flash(V);$('#lim').onchange=e=>{S.lim=LIM=+e.target.value;save();board()}}}
+ if(study){bindGoal();$('#rv').onclick=()=>flash(V);$('#lim').onchange=e=>{S.lim=LIM=+e.target.value;save();board()}}}
 /* ---- راهنما ---- */
 const li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,H3=(t,a)=>`<h3>${t}</h3>${li(a)}`;
 const GUIDE=[
-['شروع',()=>art('begin')+`<p>اینجا ${fa(V.length)} فعل بی‌قاعده‌ی انگلیسی رو یاد می‌گیری، مرور می‌کنی و از خودت امتحان می‌گیری. هر فعل سه شکل داره: <bdi>Base Form</bdi> (شکل ساده)، <bdi>Past Simple</bdi> (گذشته) و <bdi>Past Participle</bdi> (قسمت سوم).</p>`+
- H3('بالای صفحه',['<b>بالای هر بخش فرق می‌کنه:</b> «یادگیری» مرور امروز داره، «آزمون» سردر نداره تا تمرکزت به هم نریزه، و «فهرست» آمارت رو نشون می‌ده. دکمه‌های «؟» و تم توی «یادگیری» و «فهرست» هستن.','<b>فعل امروز:</b> هر روز یه فعل. روی هر شکل بزن تا تلفظش رو بشنوی؛ «تصویرش رو ببین» تصویر متحرکش رو باز می‌کنه.','<b>آمار:</b> چندتا فعل بلدی، چند روز پشت سر هم تمرین کردی و بهترین نمره‌ی آزمونت. نوار سبز یعنی بلد، نارنجی یعنی در حال یادگیری.','<b>دکمه‌ی «؟»:</b> همین راهنما.','<b>دکمه‌ی دایره‌ی نیمه‌پر:</b> تم رو عوض می‌کنه. پیش‌فرض تیره‌ست.'])+
- H3('سه بخش اصلی',['<b>یادگیری:</b> درس‌ها، فلش‌کارت و پیشرفتت.','<b>آزمون:</b> سنجیدن خودت با حالت هوشمند و هفت حالت دیگه.','<b>فهرست:</b> همه‌ی فعل‌ها با جست‌وجو.'])+
- H3('یه مسیر پیشنهادی',['یه درس رو باز کن و فعل‌هاش رو یکی‌یکی ببین و بشنو.','«فلش‌کارت» همون درس رو بزن.','«آزمون همین درس» رو بده.','روزهای بعد «مرور امروز» رو انجام بده.'])],
-['یادگیری',()=>art('learn')+H3('مرور امروز (بالای صفحه)',['<b>حلقه‌ی درصد:</b> چه سهمی از فعل‌ها رو بلدی. فعلی «بلد» حساب می‌شه که توی فلش‌کارت از مرحله‌ی یادگیری رد شده باشه.','<b>کارت جدید در روز:</b> تعیین می‌کنه روزی چند فعل تازه بیاد (۵، ۱۰، ۲۰ یا ۳۰). پیش‌فرض ۱۰ تاست.','<b>مرور امروز:</b> فلش‌کارتِ فعل‌های در حال یادگیری، فعل‌هایی که وقت مرورشون رسیده و فعل‌های جدید امروز. عدد داخل پرانتز تعداد کارت‌هاست.'])+
- H3('نقشه‌ی تسلط',['هر خانه یه فعله. روش بزن تا تصویر و شکل‌هاش باز بشه.','خاکستری: هنوز شروع نکردی. نارنجی: در حال یادگیری. سبز: بلدی، و هرچی پررنگ‌تر، فاصله‌ی مرورش بیشتره.'])+
- H3('درس‌ها',['فعل‌ها دو جور دسته‌بندی شدن: <b>بر اساس نوع تغییر</b> و <b>بر اساس الگوی صدا و املا</b>. هر فعل توی هر دو دسته‌بندی هست.','نوار زیر هر درس می‌گه چندتا از فعل‌هاش رو بلدی.','داخل درس، روی هر فعل بزن تا تصویر متحرک و سه شکلش باز بشه. با زدن روی هر شکل، تلفظش رو می‌شنوی. با زدن دوباره روی عنوان فعل بسته می‌شه.','<b>فلش‌کارت:</b> فقط فعل‌های همین درس. <b>آزمون همین درس:</b> صفحه‌ی آزمون رو با محدوده‌ی همین درس باز می‌کنه.'])+
- H3('نکته‌های گیج‌کننده',['پایین صفحه‌ی یادگیری، تفاوت‌هایی که بیشتر اشتباه می‌شن (مثل <bdi>lie</bdi> و <bdi>rise</bdi>) توضیح داده شدن.'])],
-['فلش‌کارت',()=>art('think')+H3('چطور کار می‌کنه',['اول فقط شکل ساده رو می‌بینی. توی ذهنت دو شکل دیگه و معنی رو بگو.','روی کارت بزن (یا کلید فاصله / Enter) تا برگرده و تصویر، سه شکل و معنی رو ببینی.','بعد صادقانه یکی از چهار دکمه رو بزن. روی کامپیوتر کلیدهای ۱ تا ۴ هم کار می‌کنن.'])+
- H3('چهار دکمه',['<b>Again</b> (یادم نبود): از اول. توی همین جلسه دوباره میاد.','<b>Hard</b> (سخت بود): کارت تازه توی همون مرحله می‌مونه؛ کارت مروری فاصله‌اش کمی بیشتر می‌شه.','<b>Good</b> (بلد بودم): کارت تازه با دوبار Good می‌ره برای فردا؛ کارت مروری فاصله‌اش چند برابر می‌شه.','<b>Easy</b> (خیلی راحت): کارت تازه می‌ره برای ۴ روز بعد؛ کارت مروری از همه دیرتر برمی‌گرده.','عدد بالای هر دکمه می‌گه موعد بعدی کیه. بیشترین فاصله ۹۰ روزه. کارت‌های در حال یادگیری منتظر ساعت نمی‌مونن و آخر صف همین جلسه برمی‌گردن.'])+
- H3('بقیه‌ی دکمه‌ها',['<b>شمارنده‌ی بالا:</b> تعداد کارت‌های جدید، در حال یادگیری و مرور.','<b>برگردون:</b> آخرین امتیازی که دادی رو لغو می‌کنه (فقط یک قدم).','<b>خروج:</b> جلسه رو می‌بنده؛ امتیازهایی که دادی ذخیره شدن.','<b>⚠ کارت مشکل‌دار:</b> فعلی که سه بار یا بیشتر بعد از یادگرفتن فراموشش کردی.','اگه نوشت «جلسه تموم شد»، یعنی فعلاً کارتی نوبتش نیست یا سهم کارت جدید امروز پر شده.'])],
-['آزمون',()=>art('write')+H3('حالت‌های آزمون',['<b>هوشمند (پیشنهادی):</b> برای فعل‌های ضعیفت تستی، متوسط‌ها جای‌خالی، غلط‌یابی یا تستی، و قوی‌ها تایپی می‌ده؛ حتی گاهی فقط معنی فارسی رو می‌گه و هر سه شکل رو ازت می‌خواد.','<b>تایپی:</b> یه شکل داده می‌شه، دو شکل دیگه رو تایپ می‌کنی. برای <bdi>burned / burnt</bdi> یکی کافیه، ولی برای گذشته‌ی <bdi>be</bdi> هر دو رو بنویس: <bdi>was, were</bdi>.','<b>تستی:</b> از بین گزینه‌ها شکل خواسته‌شده رو انتخاب کن.','<b>غلطش رو پیدا کن:</b> یکی از شکل‌ها غلطه. روش بزن و درستش رو بنویس. هر کدوم نصف نمره داره.','<b>وصل‌کردنی:</b> پنج جفت. اول یکی از ستون راست، بعد جفتش از ستون چپ. برای باز کردن یه جفت، دوباره روش بزن.','<b>جمله‌ی جای‌خالی:</b> جمله‌ی انگلیسی رو با شکل درست فعلِ داخل پرانتز کامل کن.','<b>سرعتی ۶۰ ثانیه‌ای:</b> تستی پشت سر هم با زنجیره‌ی جواب‌های درست و رکورد. کلیدهای ۱ تا ۴ هم کار می‌کنن.','<b>ترکیبی:</b> مخلوطی از تایپی، تستی، غلط‌یابی، وصل‌کردنی و جای‌خالی.'])+
- H3('سؤال‌ها چطور انتخاب می‌شن',['فعل‌هایی که بیشتر غلط زدی، توی دفتر اشتباهاتن، تا حالا امتحان نشدن یا مدتیه سراغشون نرفتی، بیشتر میان.','توی آزمون اگه فعلی رو که بلد بودی غلط بزنی، دوباره برمی‌گرده توی فلش‌کارت‌ها.','نوشتن‌های درستِ دیگه هم قبوله، مثل <bdi>got</bdi> برای قسمت سوم <bdi>get</bdi>.'])+
- H3('تنظیمات',['<b>چی داده بشه:</b> فقط برای حالت تایپی؛ «معنی فارسی» سخت‌ترینشه.','<b>تعداد سؤال:</b> ۱۰، ۲۰، ۴۰ یا همه. توی وصل‌کردنی هر تخته پنج فعله.','<b>تایمر:</b> ۵ یا ۱۰ دقیقه؛ وقتی تموم بشه آزمون بسته می‌شه. حالت سرعتی تعداد و تایمر خودش رو داره.','<b>محدوده:</b> همه‌ی افعال، یادنگرفته‌ها، دفتر اشتباهات یا یه درس خاص.','<b>آزمون واقعی:</b> جواب‌ها آخر کار معلوم می‌شن؛ با نوار شماره‌ها و «قبلی» می‌تونی جابه‌جا بشی و اگه سؤالی خالی مونده باشه هشدار می‌گیری.','<b>تمرین:</b> همون لحظه درست و غلط و دلیلش رو می‌بینی، «بلد نیستم» داری، و سؤالی که غلط زدی چند سؤال بعد دوباره میاد (تکرارش توی نمره حساب نمی‌شه).'])+
- H3('نتیجه و دفتر اشتباهات',['کارنامه نمره (با نمره‌ی نیمه برای جواب نصفه‌درست)، مرور تک‌تک اشتباه‌ها با دلیلش، ضعیف‌ترین الگو و دقت هر مدل سؤال رو نشون می‌ده.','هر فعلی که غلط بزنی می‌ره توی دفتر اشتباهات و با سه پاسخ درست پشت سر هم ازش خارج می‌شه.','<b>تمرین فقط اشتباه‌ها</b>، <b>آزمون دوباره</b> و <b>تنظیمات</b> زیر نمره‌ان. نمودار نمره‌های اخیر هم توی صفحه‌ی آزمونه.'])],
-['فهرست',()=>art('seek')+H3('فهرست',['همه‌ی فعل‌ها با تصویر کوچیک، سه شکل و معنی.','توی کادر جست‌وجو می‌تونی هر کدوم از شکل‌ها یا معنی فارسی رو بنویسی.','روی هر فعل بزن تا تصویر بزرگ و دکمه‌های تلفظ باز بشه.'])],
-['صدا و ذخیره',()=>art('hear')+H3('تلفظ',['از موتور صدای خود گوشی یا کامپیوترت استفاده می‌شه. اگه صدا نیومد، حالت بی‌صدا و تنظیمات «تبدیل متن به گفتار» رو بررسی کن یا با Chrome امتحان کن.'])+
- H3('ذخیره‌ی پیشرفت',['پیشرفت، نمره‌ها و تم فقط توی همین مرورگر روی همین دستگاه ذخیره می‌شن.','اگه داده‌های مرورگر رو پاک کنی یا دستگاه رو عوض کنی، از اول شروع می‌شه.'])]];
-function guide(i){const o=modal('راهنمای کامل',`<div class="gt">${GUIDE.map((g,j)=>`<button data-g="${j}">${g[0]}</button>`).join('')}</div><div class="gb"></div><div class="gf"><button data-d="-1">قبلی</button><button class="go" data-d="1">بعدی</button></div>`);
- const go=j=>{i=j;o.querySelector('.gb').innerHTML=GUIDE[j][1]();o.querySelector('.gb').scrollTop=0;o.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('on',+b.dataset.g===j));o.querySelector('[data-g="'+j+'"]').scrollIntoView({block:'nearest',inline:'nearest'});o.querySelector('[data-d="-1"]').disabled=!j;o.querySelector('[data-d="1"]').textContent=j<GUIDE.length-1?'بعدی':'بزن بریم'};
+['یادگیری',()=>H3('یادگیری',['یه درس رو باز کن و روی فعل‌ها بزن؛ ببین چی نشونت می‌دن.'])],
+['فلش‌کارت',()=>H3('فلش‌کارت',['اول خودت حدس بزن، بعد کارت رو برگردون.'])],
+['آزمون',()=>H3('آزمون',['«هوشمند» رو امتحان کن؛ خودش با تو جلو می‌ره.'])],
+['فهرست',()=>H3('فهرست',['هر فعلی رو جست‌وجو کن و روش بزن.'])]];
+const NUDGE={study:'یه درس رو باز کن و روی یه فعل بزن؛ ببین چه اتفاقی می‌افته 👀',exam:'اول «هوشمند» رو امتحان کن؛ بعد از هر سؤال می‌فهمی چرا درست یا غلط بود.',list:'یه فعل رو جست‌وجو کن و روش بزن؛ بعد صداشو هم بشنو.'};
+function nudge(k){S.nd=S.nd||{};if(S.nd[k]||!NUDGE[k]||$('#tour'))return;S.nd[k]=1;save();let n=$('#nudge');if(!n){n=document.createElement('div');n.id='nudge';document.body.appendChild(n)}
+ n.textContent=NUDGE[k];n.classList.add('on');clearTimeout(n._t);n._t=setTimeout(()=>n.classList.remove('on'),6500);n.onclick=()=>n.classList.remove('on')}
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)setTimeout(()=>nudge(b.dataset.t),500)});
+setTimeout(()=>nudge('study'),1500);
+function guide(i){const o=modal('راهنما',`<div class="gt">${GUIDE.map((g,j)=>`<button data-g="${j}">${g[0]}</button>`).join('')}</div><div class="gb"></div><div class="gf"><button data-d="-1">قبلی</button><button class="go" data-d="1">بعدی</button></div>`);
+ const go=j=>{i=j;o.querySelector('.gb').innerHTML=GUIDE[j][1]();o.querySelector('.gb').scrollTop=0;o.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('on',+b.dataset.g===j));o.querySelector('[data-g="'+j+'"]').scrollIntoView({block:'nearest',inline:'nearest'});o.querySelector('[data-d="-1"]').disabled=!j;o.querySelector('[data-d="1"]').textContent=j<GUIDE.length-1?'بعدی':'بستن'};
  o.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>go(+b.dataset.g));
  o.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const j=i+ +b.dataset.d;j>=GUIDE.length?closeM():go(j)});go(i)}
 $('#hp').onclick=()=>guide(0);
 
-home();board();if(S.guide!==2)setTimeout(()=>guide(0),600);
+/* ---- هدف روزانه، چالش هفتگی، مسیر درس‌ها، مرور هوشمند ---- */
+const APP_VER='3.0.0';
+const wkStart=()=>{const d=day();return d-(((d-2)%7)+7)%7};
+function syncKnown(){if(!S.kd){S.kd={};V.forEach(v=>{if(known(v))S.kd[v.b]=-1});return}
+ V.forEach(v=>{if(known(v)){if(!(v.b in S.kd))S.kd[v.b]=day()}else if(v.b in S.kd)delete S.kd[v.b]})}
+function dg(){const d=day();if(!S.dg||S.dg.d!==d)S.dg={d,n:0,g:(S.dg&&S.dg.g)||10,ok:0};return S.dg}
+function weekInfo(){const ws=wkStart(),act=S.act||{};let days=0;for(let i=0;i<7;i++)if(act[ws+i])days++;
+ const nk=Object.values(S.kd||{}).filter(x=>x>=ws).length,best=S.hw&&S.hw.w===ws?S.hw.max:0;return{ws,days,nk,best,left:Math.max(1,ws+7-day())}}
+const WT=[['۵ روز تمرین',i=>i.days,5],['۱۰ فعل جدید بلد شو',i=>i.nk,10],['یه آزمون با نمره‌ی ۸۰٪ یا بیشتر',i=>i.best>=80?1:0,1]];
+const weekDone=()=>{const i=weekInfo();return WT.every(t=>t[1](i)>=t[2])};
+function gAdd(n=1){const g=dg(),was=g.n>=g.g;g.n+=n;syncKnown();
+ if(!was&&g.n>=g.g&&!g.ok){g.ok=1;toast('هدف امروز کامل شد 🎉');boom()}
+ else if(weekDone()&&S.wc!==wkStart()){S.wc=wkStart();toast('چالش این هفته رو تموم کردی 🏆');boom()}
+ save()}
+function roundQ(list){const q=mkq(list),ids=new Set(q.map(v=>v.b));return[...list.filter(v=>v.b in S.mist&&!ids.has(v.b)),...q]}
+const dueN=()=>roundQ(V).length;
+const miniRing=p=>{const c=2*Math.PI*15;return`<svg class="mr" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" class="rb"/><circle cx="20" cy="20" r="15" class="rf" stroke-dasharray="${Math.min(1,p)*c} ${c}"/></svg>`};
+function goalHtml(){const g=dg(),p=g.n/g.g;
+ return`<div class="goal ${g.n>=g.g?'ok':''}">${miniRing(p)}<div><b>هدف امروز</b><span>${g.n>=g.g?'کامل شد 🎉':fa(Math.min(g.n,g.g))+' از '+fa(g.g)+' کارت و سؤال'}</span></div><select id="gsel" aria-label="هدف روزانه">${[5,10,20,30].map(x=>`<option value="${x}" ${x===g.g?'selected':''}>${fa(x)}</option>`).join('')}</select></div>`}
+function bindGoal(){const s=$('#gsel');if(s)s.onchange=e=>{dg().g=+e.target.value;save();board()}}
+function weekHtml(){const i=weekInfo(),all=weekDone();
+ return`<section class="card wk"><div class="wkh"><h3>${all?'🏆 چالش این هفته':'چالش این هفته'}</h3><span>${all?'تموم شد':fa(i.left)+' روز مونده'}</span></div>${WT.map(t=>{const v=Math.min(t[1](i),t[2]);return`<div class="wt ${v>=t[2]?'ok':''}"><span>${t[0]}</span><i><u style="width:${v/t[2]*100}%"></u></i><b>${t[2]>1?fa(v)+' / '+fa(t[2]):(v?'✓':'—')}</b></div>`}).join('')}</section>`}
+function pathHtml(l){const cur=l.findIndex(d=>d.l.filter(known).length<d.l.length);
+ return`<div class="lpth">${l.map((d,i)=>{const k=d.l.filter(known).length,p=k/d.l.length,done=k===d.l.length,c=i===cur,off=[0,-30,0,30][i%4];
+ return`<div class="lpn ${done?'done':''} ${c?'cur':''}" style="--o:${off}px"><button data-l="${d.k}" aria-label="${d.n}"><svg viewBox="0 0 80 80"><circle class="rb" cx="40" cy="40" r="34"/><circle class="rf" cx="40" cy="40" r="34" pathLength="100" stroke-dasharray="${p*100} 100" ${p?"":"stroke-opacity=\"0\""}/></svg><span>${done?'★':fa(i+1)}</span>${c?`<em>${k?'ادامه':'شروع'}</em>`:''}</button><div class="lpl"><b>${d.n}</b><small>${fa(k)} از ${fa(d.l.length)} فعل</small></div></div>`}).join('')}</div>`}
+syncKnown();
+
+home();board();
 </script></body></html>
